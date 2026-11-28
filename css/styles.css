@@ -1458,6 +1458,92 @@ main:focus {
     background: var(--khaki-2);
 }
 
+/* ---- Case-study clip -------------------------------------------------
+   A silent loop that shows the real interface working. The frame is the
+   same bordered plate as .shot; the difference is that the picture moves
+   and there is one control to stop it (WCAG 2.2.2).
+   ---------------------------------------------------------------------- */
+.case-video {
+    margin: 1rem 0;
+}
+
+.case-video__frame {
+    padding: 0.45rem;
+    border: 1px solid var(--ink);
+    background: var(--surface-raised);
+}
+
+.case-video__media {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: var(--khaki-3);
+}
+
+/* The still exists for print, where the video would be a blank box. On
+   screen the video's own poster does the same job. */
+.case-video__still {
+    display: none;
+    width: 100%;
+    height: auto;
+}
+
+.case-video__toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex: 0 0 auto;
+    min-width: 44px;
+    min-height: 44px;
+    margin-top: 0.1rem;
+    padding: 0.5rem 0.85rem;
+    border: 1px solid var(--ink);
+    background: transparent;
+    color: var(--ink);
+    font-family: var(--font-display);
+    font-size: 0.56rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.case-video__toggle:hover {
+    background: var(--ink);
+    color: var(--bg);
+}
+
+/* The transport sits in the caption row, under the frame. Nothing is drawn
+   over the clip, so no part of the picture or its own caption is covered. */
+.case-video figcaption {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1.25rem;
+}
+
+/* One flex item, so the caption reads as a paragraph instead of each text
+   run being spread across the row. */
+.case-video__text {
+    flex: 1 1 auto;
+}
+
+/* A triangle while stopped, two bars while playing. */
+.case-video__icon {
+    display: inline-block;
+    width: 0.6rem;
+    height: 0.7rem;
+    border-style: solid;
+    border-width: 0.35rem 0 0.35rem 0.6rem;
+    border-color: transparent transparent transparent currentColor;
+}
+
+[data-video-state="playing"] .case-video__icon {
+    border: 0;
+    border-left: 0.19rem solid currentColor;
+    border-right: 0.19rem solid currentColor;
+}
+
 figcaption {
     margin-top: 0.5rem;
     padding-top: 0.45rem;

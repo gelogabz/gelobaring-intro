@@ -330,8 +330,79 @@ test("contents drawer opens, locks scroll, closes, and returns focus", async () 
   await context.close();
 });
 
-test("the picture desk lays the nine plates out as a 3x3 grid", async () => {
-  const { context, page } = await open("photography.html", {
+test("case-study clips play in view, pause on request, and pause off screen", async () => {
+  const { context, page } = await open("case-studies.html", {
+    viewport: { width: 1280, height: 900 },
+  });
+  const clips = page.locator("[data-case-video]");
+  assert.equal(await clips.count(), 4, "one clip per case study");
+
+  const first = clips.first();
+  const state = () => first.getAttribute("data-video-state");
+
+  /* Nothing plays before it is on screen. */
+  assert.equal(await state(), "paused");
+
+  await first.scrollIntoViewIfNeeded();
+  await page.waitForTimeout(600);
+  assert.equal(await state(), "playing", "plays once half of it is visible");
+
+  await first.locator("[data-video-toggle]").click();
+  await page.waitForTimeout(200);
+  assert.equal(await state(), "paused", "the transport stops it");
+  assert.equal(
+    await first.locator("[data-video-toggle]").getAttribute("aria-label"),
+    "Play the clip",
+  );
+
+  await first.locator("[data-video-toggle]").click();
+  await page.waitForTimeout(400);
+  assert.equal(await state(), "playing", "and starts it again");
+
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await page.waitForTimeout(600);
+  assert.equal(await state(), "paused", "pauses when it leaves the screen");
+
+  await context.close();
+});
+
+test("clips stay still when the reader asked for reduced motion", async () => {
+  const { context, page } = await open("case-studies.html", {
+    viewport: { width: 1280, height: 900 },
+    reducedMotion: "reduce",
+  });
+  const first = page.locator("[data-case-video]").first();
+  await first.scrollIntoViewIfNeeded();
+  await page.waitForTimeout(700);
+  assert.equal(await first.getAttribute("data-video-state"), "paused");
+  const playing = await first.locator("video").evaluate((node) => !node.paused);
+  assert.equal(playing, false, "no frame moves without a press");
+  await context.close();
+});
+
+test("a clip never draws its transport over the picture", async () => {
+  const { context, page } = await open("case-studies.html", {
+    viewport: { width: 1280, height: 900 },
+  });
+  const overlaps = await page.evaluate(() =>
+    [...document.querySelectorAll("[data-case-video]")].flatMap((clip) => {
+      const frame = clip.querySelector(".case-video__frame").getBoundingClientRect();
+      const toggle = clip
+        .querySelector("[data-video-toggle]")
+        .getBoundingClientRect();
+      const inside =
+        toggle.left >= frame.left &&
+        toggle.right <= frame.right &&
+        toggle.top >= frame.top &&
+        toggle.bottom <= frame.bottom;
+      return inside ? [clip.className] : [];
+    }),
+  );
+  assert.deepEqual(overlaps, [], "the transport sits outside the frame");
+  await context.close();
+});
+
+test("the picture desk lays the nine plates out as a 3x3 grid", async () => {  const { context, page } = await open("photography.html", {
     viewport: { width: 1280, height: 900 },
   });
   const tops = await page.evaluate(() =>

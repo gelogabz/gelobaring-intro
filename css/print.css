@@ -365,9 +365,24 @@
         max-height: 340px;
     }
 
+    /* ---- Case-study clip ------------------------------------------------
+       Paper cannot play a clip, so the frame prints its still and the
+       transport control is dropped.
+       -------------------------------------------------------------------- */
+    .case-video__media,
+    .case-video__toggle {
+        display: none !important;
+    }
+
+    .case-video__still {
+        display: block !important;
+        max-height: 300px;
+        object-fit: contain;
+        object-position: top;
+    }
+
     /* ---- Picture desk --------------------------------------------------- */
-    .plates-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+    .plates-grid {        grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 6mm;
     }
 
@@ -516,6 +531,7 @@
     .layer,
     .notes,
     .shot,
+    .case-video,
     .code-wrap,
     .table-wrap,
     .paths,

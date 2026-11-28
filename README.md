@@ -36,14 +36,17 @@ npm test
 ```
 
 The suite starts its own server and checks links, assets, semantic structure, responsive
-overflow, accessibility, the theme toggle, the contents drawer, the lightbox, the
-no-JavaScript fallback, and print styles.
+overflow, accessibility, the theme toggle, the contents drawer, the lightbox, clip playback,
+the no-JavaScript fallback, and print styles.
 
 ## Notes
 
 - Employers are anonymized. Client sites are named and linked because they are public work.
 - Repository links are not published; the footer says links are shared on request.
 - The palette, type families, and newspaper structure are intentional.
+- Each 2026 case study opens with a ten-second silent clip of the interface working. Clips
+  autoplay only while in view, stop off screen, and stay still for readers who asked for
+  reduced motion. The stills and diagrams open in the same viewer.
 - Off the Clock links out to **LeaveNothing** (<https://gelogabz.github.io/leavenothing-blog/>),
   a separate Astro site that holds the full photo archive and the essays. The portfolio page is
   a curated front door; the journal is the archive. The journal links back in its footer.

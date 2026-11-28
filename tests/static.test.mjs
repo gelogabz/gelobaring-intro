@@ -20,7 +20,13 @@ const DATA_FILES = [
   "km-standards-alignment.js",
   "photography.js",
 ];
-const SCRIPT_FILES = ["contents.js", "render.js", "main.js", "photography.js"];
+const SCRIPT_FILES = [
+  "contents.js",
+  "render.js",
+  "lightbox.js",
+  "video.js",
+  "main.js",
+];
 
 const read = (path) => readFile(join(ROOT, path), "utf8");
 const texts = Object.fromEntries(
@@ -41,6 +47,41 @@ function dataContext() {
 
 const site = dataContext();
 
+test("case-study clips are silent, loopable, and never autoplay", () => {
+  const blocks = [...texts["data/case-studies.js"].matchAll(
+    /<figure class="case-video"[\s\S]*?<\/figure>/g,
+  )].map((match) => match[0]);
+  assert.equal(blocks.length, 4, "one clip per case study");
+
+  for (const block of blocks) {
+    const video = block.match(/<video\b[^>]*>/);
+    assert.ok(video, "clip has a video element");
+    const tag = video[0];
+    assert.match(tag, /\bmuted\b/, "clips are muted so they may autoplay");
+    assert.match(tag, /\bloop\b/, "clips loop");
+    assert.match(tag, /\bplaysinline\b/, "clips play inline on iOS");
+    assert.match(tag, /\bpreload="none"/, "nothing is fetched until it plays");
+    assert.match(tag, /\bposter="assets\/video\//, "clip has a poster");
+    assert.match(tag, /\bwidth="\d+"/, "clip reserves its width");
+    assert.match(tag, /\bheight="\d+"/, "clip reserves its height");
+    assert.doesNotMatch(tag, /\bautoplay\b/, "the script decides when to play");
+    assert.doesNotMatch(tag, /\bcontrols\b/, "the transport is our own button");
+
+    assert.match(block, /type="video\/webm"/, "clip ships WebM");
+    assert.match(block, /type="video\/mp4"/, "clip ships MP4");
+    assert.match(
+      block,
+      /<button class="case-video__toggle"[^>]*data-video-toggle/,
+      "clip has a pause control",
+    );
+    assert.match(
+      block,
+      /<img class="case-video__still"/,
+      "clip prints its still on paper",
+    );
+  }
+});
+
 test("every local asset reference resolves", () => {
   const missing = [];
   /* The picture desk builds its plates in data/photography.js, so scan the
@@ -53,7 +94,7 @@ test("every local asset reference resolves", () => {
     site.PAGES.photography.parts.join(""),
   ]);
   for (const [path, source] of sources) {
-    for (const match of source.matchAll(/(?:src|href|srcset)="([^"]+)"/g)) {
+    for (const match of source.matchAll(/(?:src|href|srcset|poster)="([^"]+)"/g)) {
       for (const candidate of match[1].split(",")) {
         const reference = candidate.trim().split(/\s+/)[0];
         if (!reference || /^(?:https?:|mailto:|tel:|data:|#)/.test(reference)) {

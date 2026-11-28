@@ -373,24 +373,26 @@ window.PAGES["case-studies"] = {
                             </ul>
                         </header>
 
-                        <figure class="mb-4">
-                            <div class="shot shot--tall">
-                                <picture>
-                                    <source srcset="
-                                            assets/01-glossary-720.webp  720w,
-                                            assets/01-glossary.webp     1440w
-                                        " sizes="(min-width: 1180px) 1100px, 100vw" type="image/webp">
-                                    <img src="assets/01-glossary.png" srcset="
-                                            assets/01-glossary-720.png  720w,
-                                            assets/01-glossary.png     1440w
-                                        " sizes="(min-width: 1180px) 1100px, 100vw" width="1440" height="1500" loading="lazy" decoding="async" alt="Glossary page: a left sidebar of platform and category filters, an A–Z index, and a list of term cards with difficulty badges and related-term links.">
-                                </picture>
+                        <figure class="case-video" data-case-video>
+                            <div class="case-video__frame">
+                                <video class="case-video__media" poster="assets/video/case-a-poster.webp" width="1600" height="900" muted loop playsinline preload="none" aria-label="A ten-second loop of the glossary being searched and opened.">
+                                    <source src="assets/video/case-a.webm" type="video/webm">
+                                    <source src="assets/video/case-a.mp4" type="video/mp4">
+                                </video>
+                                <img class="case-video__still" src="assets/video/case-a-poster.webp" width="1600" height="900" alt="" loading="eager" decoding="async">
                             </div>
                             <figcaption>
-                                <b>Glossary.</b> 507 terms, faceted filtering,
-                                fuzzy search with a subsequence fallback (<a href="#code-snippets">code ↓</a>), and a detail panel. Difficulty is assigned
-                                per term against a rubric and exposed as a
-                                filter.
+                                <span class="case-video__text">
+                                    <b>Search, in motion.</b> A typo with no hyphen —
+                                    <code>privte offer</code> — finds no exact match, so the
+                                    subsequence fallback runs and lands on <b>Private
+                                    Offer — AWS</b> anyway (<a href="#code-snippets">code ↓</a>).
+                                    Ten-second loop, no sound.
+                                </span>
+                                <button class="case-video__toggle" type="button" data-video-toggle aria-label="Pause the clip">
+                                    <span class="case-video__icon" data-video-icon aria-hidden="true"></span>
+                                    <span data-video-label>Pause</span>
+                                </button>
                             </figcaption>
                         </figure>
 
@@ -517,16 +519,18 @@ window.PAGES["case-studies"] = {
                             <div class="grid-2">
                                 <figure>
                                     <div class="shot">
-                                        <picture>
-                                            <source srcset="
-                                                    assets/02-compare-720.webp  720w,
-                                                    assets/02-compare.webp     1440w
-                                                " sizes="(min-width: 900px) 45vw, 100vw" type="image/webp">
-                                            <img src="assets/02-compare.png" srcset="
-                                                    assets/02-compare-720.png  720w,
-                                                    assets/02-compare.png     1440w
-                                                " sizes="(min-width: 900px) 45vw, 100vw" width="1440" height="1500" loading="lazy" decoding="async" alt="Cross-platform comparison table with a concept column and one column per platform, showing equivalent product names or a dash where no equivalent exists.">
-                                        </picture>
+                                        <a class="shot__link" data-lightbox data-lightbox-group="case-a" href="assets/02-compare.png">
+                                            <picture>
+                                                <source srcset="
+                                                        assets/02-compare-720.webp  720w,
+                                                        assets/02-compare.webp     1440w
+                                                    " sizes="(min-width: 900px) 45vw, 100vw" type="image/webp">
+                                                <img src="assets/02-compare.png" srcset="
+                                                        assets/02-compare-720.png  720w,
+                                                        assets/02-compare.png     1440w
+                                                    " sizes="(min-width: 900px) 45vw, 100vw" width="1440" height="1500" loading="lazy" decoding="async" alt="Cross-platform comparison table with a concept column and one column per platform, showing equivalent product names or a dash where no equivalent exists.">
+                                            </picture>
+                                        </a>
                                     </div>
                                     <figcaption>
                                         <b>Comparison.</b> The same concept
@@ -536,16 +540,18 @@ window.PAGES["case-studies"] = {
                                 </figure>
                                 <figure>
                                     <div class="shot">
-                                        <picture>
-                                            <source srcset="
-                                                    assets/03-paths-720.webp  720w,
-                                                    assets/03-paths.webp     1440w
-                                                " sizes="(min-width: 900px) 45vw, 100vw" type="image/webp">
-                                            <img src="assets/03-paths.png" srcset="
-                                                    assets/03-paths-720.png  720w,
-                                                    assets/03-paths.png     1440w
-                                                " sizes="(min-width: 900px) 45vw, 100vw" width="1440" height="1500" loading="lazy" decoding="async" alt="Learning paths hub with a role selector at the top and path cards showing difficulty, term count, estimated time, and prerequisite chips.">
-                                        </picture>
+                                        <a class="shot__link" data-lightbox data-lightbox-group="case-a" href="assets/03-paths.png">
+                                            <picture>
+                                                <source srcset="
+                                                        assets/03-paths-720.webp  720w,
+                                                        assets/03-paths.webp     1440w
+                                                    " sizes="(min-width: 900px) 45vw, 100vw" type="image/webp">
+                                                <img src="assets/03-paths.png" srcset="
+                                                        assets/03-paths-720.png  720w,
+                                                        assets/03-paths.png     1440w
+                                                    " sizes="(min-width: 900px) 45vw, 100vw" width="1440" height="1500" loading="lazy" decoding="async" alt="Learning paths hub with a role selector at the top and path cards showing difficulty, term count, estimated time, and prerequisite chips.">
+                                            </picture>
+                                        </a>
                                     </div>
                                     <figcaption>
                                         <b>Learning paths.</b> Role-based entry
@@ -558,16 +564,18 @@ window.PAGES["case-studies"] = {
 
                             <figure>
                                 <div class="shot shot--tall">
-                                    <picture>
-                                        <source srcset="
-                                                assets/04-whats-new-720.webp  720w,
-                                                assets/04-whats-new.webp     1440w
-                                            " sizes="(min-width: 1180px) 1100px, 100vw" type="image/webp">
-                                        <img src="assets/04-whats-new.png" srcset="
-                                                assets/04-whats-new-720.png  720w,
-                                                assets/04-whats-new.png     1440w
-                                            " sizes="(min-width: 1180px) 1100px, 100vw" width="1440" height="1400" loading="lazy" decoding="async" alt="What's New feed with platform and type filters, entries grouped by month, and a second column listing monitored documentation sources.">
-                                    </picture>
+                                    <a class="shot__link" data-lightbox data-lightbox-group="case-a" href="assets/04-whats-new.png">
+                                        <picture>
+                                            <source srcset="
+                                                    assets/04-whats-new-720.webp  720w,
+                                                    assets/04-whats-new.webp     1440w
+                                                " sizes="(min-width: 1180px) 1100px, 100vw" type="image/webp">
+                                            <img src="assets/04-whats-new.png" srcset="
+                                                    assets/04-whats-new-720.png  720w,
+                                                    assets/04-whats-new.png     1440w
+                                                " sizes="(min-width: 1180px) 1100px, 100vw" width="1440" height="1400" loading="lazy" decoding="async" alt="What's New feed with platform and type filters, entries grouped by month, and a second column listing monitored documentation sources.">
+                                        </picture>
+                                    </a>
                                 </div>
                                 <figcaption>
                                     <b>What’s New.</b> A scheduled
@@ -602,19 +610,43 @@ window.PAGES["case-studies"] = {
                             </ul>
                         </header>
 
+                        <figure class="case-video" data-case-video>
+                            <div class="case-video__frame">
+                                <video class="case-video__media" poster="assets/video/case-b-poster.webp" width="1600" height="900" muted loop playsinline preload="none" aria-label="A ten-second loop of the briefing feed reordering when the reader changes.">
+                                    <source src="assets/video/case-b.webm" type="video/webm">
+                                    <source src="assets/video/case-b.mp4" type="video/mp4">
+                                </video>
+                                <img class="case-video__still" src="assets/video/case-b-poster.webp" width="1600" height="900" alt="" loading="eager" decoding="async">
+                            </div>
+                            <figcaption>
+                                <span class="case-video__text">
+                                    <b>The same feed, two readers.</b> Switching the reader
+                                    from <b>All</b> to <b>Explorer</b> moves the deep-dive
+                                    section above what's new. Same edition, same cards,
+                                    different order. Ten-second loop, no sound.
+                                </span>
+                                <button class="case-video__toggle" type="button" data-video-toggle aria-label="Pause the clip">
+                                    <span class="case-video__icon" data-video-icon aria-hidden="true"></span>
+                                    <span data-video-label>Pause</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+
                         <div class="grid-2 mb-4">
                             <figure>
                                 <div class="shot">
-                                    <picture>
-                                        <source srcset="
-                                                assets/05-feed-720.webp  720w,
-                                                assets/05-feed.webp     1440w
-                                            " sizes="(min-width: 900px) 45vw, 100vw" type="image/webp">
-                                        <img src="assets/05-feed.png" srcset="
-                                                assets/05-feed-720.png  720w,
-                                                assets/05-feed.png     1440w
-                                            " sizes="(min-width: 900px) 45vw, 100vw" width="1440" height="1500" loading="lazy" decoding="async" alt="Newsletter feed page with an edition title, persona filter pills, a What's New section of cards, a Deep Dive section, and quick links.">
-                                    </picture>
+                                    <a class="shot__link" data-lightbox data-lightbox-group="case-b" href="assets/05-feed.png">
+                                        <picture>
+                                            <source srcset="
+                                                    assets/05-feed-720.webp  720w,
+                                                    assets/05-feed.webp     1440w
+                                                " sizes="(min-width: 900px) 45vw, 100vw" type="image/webp">
+                                            <img src="assets/05-feed.png" srcset="
+                                                    assets/05-feed-720.png  720w,
+                                                    assets/05-feed.png     1440w
+                                                " sizes="(min-width: 900px) 45vw, 100vw" width="1440" height="1500" loading="lazy" decoding="async" alt="Newsletter feed page with an edition title, persona filter pills, a What's New section of cards, a Deep Dive section, and quick links.">
+                                        </picture>
+                                    </a>
                                 </div>
                                 <figcaption>
                                     <b>Feed.</b> Discovery layer: edition
@@ -625,16 +657,18 @@ window.PAGES["case-studies"] = {
                             </figure>
                             <figure>
                                 <div class="shot">
-                                    <picture>
-                                        <source srcset="
-                                                assets/06-edition-720.webp  720w,
-                                                assets/06-edition.webp     1440w
-                                            " sizes="(min-width: 900px) 45vw, 100vw" type="image/webp">
-                                        <img src="assets/06-edition.png" srcset="
-                                                assets/06-edition-720.png  720w,
-                                                assets/06-edition.png     1440w
-                                            " sizes="(min-width: 900px) 45vw, 100vw" width="1440" height="1500" loading="lazy" decoding="async" alt="Edition page showing a full topic with a numbered heading, platform tags, an intro, and per-platform analysis sections with source links.">
-                                    </picture>
+                                    <a class="shot__link" data-lightbox data-lightbox-group="case-b" href="assets/06-edition.png">
+                                        <picture>
+                                            <source srcset="
+                                                    assets/06-edition-720.webp  720w,
+                                                    assets/06-edition.webp     1440w
+                                                " sizes="(min-width: 900px) 45vw, 100vw" type="image/webp">
+                                            <img src="assets/06-edition.png" srcset="
+                                                    assets/06-edition-720.png  720w,
+                                                    assets/06-edition.png     1440w
+                                                " sizes="(min-width: 900px) 45vw, 100vw" width="1440" height="1500" loading="lazy" decoding="async" alt="Edition page showing a full topic with a numbered heading, platform tags, an intro, and per-platform analysis sections with source links.">
+                                        </picture>
+                                    </a>
                                 </div>
                                 <figcaption>
                                     <b>Edition.</b> Reading layer: topic-first,
@@ -791,9 +825,33 @@ window.PAGES["case-studies"] = {
                             </ul>
                         </header>
 
+                        <figure class="case-video" data-case-video>
+                            <div class="case-video__frame">
+                                <video class="case-video__media" poster="assets/video/case-c-poster.webp" width="1600" height="900" muted loop playsinline preload="none" aria-label="A ten-second loop of the curriculum map and drafting process being drawn.">
+                                    <source src="assets/video/case-c.webm" type="video/webm">
+                                    <source src="assets/video/case-c.mp4" type="video/mp4">
+                                </video>
+                                <img class="case-video__still" src="assets/video/case-c-poster.webp" width="1600" height="900" alt="" loading="eager" decoding="async">
+                            </div>
+                            <figcaption>
+                                <span class="case-video__text">
+                                    <b>The map, drawn in order.</b> Seven weeks, then the
+                                    eight steps each module is drafted through. Thirteen
+                                    modules and thirteen quizzes, 146 questions between
+                                    them. Ten-second loop, no sound.
+                                </span>
+                                <button class="case-video__toggle" type="button" data-video-toggle aria-label="Pause the clip">
+                                    <span class="case-video__icon" data-video-icon aria-hidden="true"></span>
+                                    <span data-video-label>Pause</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+
                         <figure class="mb-4">
                             <div class="shot diagram" tabindex="0" role="region" aria-label="Curriculum map">
-                                <img src="assets/curriculum-map.svg" width="1200" height="560" loading="lazy" decoding="async" alt="Curriculum map: six content weeks moving from marketplace concepts through integrations, CRM, co-sell, customer success, and BizOps case studies, followed by a graduation week and a skills-verification capstone. Weeks 1 to 4 are drafted; weeks 5 and 6 are mapped.">
+                                <a class="shot__link" data-lightbox data-lightbox-group="case-c" href="assets/curriculum-map.svg">
+                                    <img src="assets/curriculum-map.svg" width="1200" height="560" loading="lazy" decoding="async" alt="Curriculum map: six content weeks moving from marketplace concepts through integrations, CRM, co-sell, customer success, and BizOps case studies, followed by a graduation week and a skills-verification capstone. Weeks 1 to 4 are drafted; weeks 5 and 6 are mapped.">
+                                </a>
                             </div>
                             <figcaption>
                                 <b>Curriculum map.</b> Six content weeks, a
@@ -966,9 +1024,33 @@ window.PAGES["case-studies"] = {
                             </ul>
                         </header>
 
+                        <figure class="case-video" data-case-video>
+                            <div class="case-video__frame">
+                                <video class="case-video__media" poster="assets/video/case-d-poster.webp" width="1600" height="900" muted loop playsinline preload="none" aria-label="A ten-second loop of a pipeline run report, an agent's reasoning, and the writing guide.">
+                                    <source src="assets/video/case-d.webm" type="video/webm">
+                                    <source src="assets/video/case-d.mp4" type="video/mp4">
+                                </video>
+                                <img class="case-video__still" src="assets/video/case-d-poster.webp" width="1600" height="900" alt="" loading="eager" decoding="async">
+                            </div>
+                            <figcaption>
+                                <span class="case-video__text">
+                                    <b>A run leaves a paper trail.</b> Six sources scanned,
+                                    72 entries fetched, five candidates kept — then every
+                                    agent's reasoning is written down, because that is what
+                                    the first gate reads. Ten-second loop, no sound.
+                                </span>
+                                <button class="case-video__toggle" type="button" data-video-toggle aria-label="Pause the clip">
+                                    <span class="case-video__icon" data-video-icon aria-hidden="true"></span>
+                                    <span data-video-label>Pause</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+
                         <figure class="mb-4">
                             <div class="shot diagram" tabindex="0" role="region" aria-label="Two-gate review pipeline">
-                                <img src="assets/agent-gate.svg" width="1200" height="420" loading="lazy" decoding="async" alt="Pipeline diagram: sources feed a discovery agent, which writes a reasoning report. Gate 1 is a human review of the reasoning before a draft is opened. The draft then goes through Gate 2, which verifies claims and sources before publishing.">
+                                <a class="shot__link" data-lightbox data-lightbox-group="case-d" href="assets/agent-gate.svg">
+                                    <img src="assets/agent-gate.svg" width="1200" height="420" loading="lazy" decoding="async" alt="Pipeline diagram: sources feed a discovery agent, which writes a reasoning report. Gate 1 is a human review of the reasoning before a draft is opened. The draft then goes through Gate 2, which verifies claims and sources before publishing.">
+                                </a>
                             </div>
                             <figcaption>
                                 <b>Review gates.</b> The reasoning report is
@@ -1180,16 +1262,18 @@ window.PAGES["case-studies"] = {
                         <div class="site-grid">
                             <article class="site">
                                 <figure class="site__shot">
-                                    <picture>
-                                        <source type="image/webp" srcset="
-                                                assets/sites/hyeg-400.webp 400w,
-                                                assets/sites/hyeg-800.webp 800w
-                                            " sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 92vw">
-                                        <img src="assets/sites/hyeg-400.jpg" srcset="
-                                                assets/sites/hyeg-400.jpg 400w,
-                                                assets/sites/hyeg-800.jpg 800w
-                                            " sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 92vw" width="800" height="500" alt="Screenshot of the HYEG home page." loading="lazy" decoding="async">
-                                    </picture>
+                                    <a class="shot__link" data-lightbox data-lightbox-group="sites" href="assets/sites/hyeg-400.jpg">
+                                        <picture>
+                                            <source type="image/webp" srcset="
+                                                    assets/sites/hyeg-400.webp 400w,
+                                                    assets/sites/hyeg-800.webp 800w
+                                                " sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 92vw">
+                                            <img src="assets/sites/hyeg-400.jpg" srcset="
+                                                    assets/sites/hyeg-400.jpg 400w,
+                                                    assets/sites/hyeg-800.jpg 800w
+                                                " sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 92vw" width="800" height="500" alt="Screenshot of the HYEG home page." loading="lazy" decoding="async">
+                                        </picture>
+                                    </a>
                                 </figure>
                                 <span class="site-when">Mar 2023</span>
                                 <h4>HYEG</h4>
@@ -1206,16 +1290,18 @@ window.PAGES["case-studies"] = {
 
                             <article class="site">
                                 <figure class="site__shot">
-                                    <picture>
-                                        <source type="image/webp" srcset="
-                                                assets/sites/lifesuppo-400.webp 400w,
-                                                assets/sites/lifesuppo-800.webp 800w
-                                            " sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 92vw">
-                                        <img src="assets/sites/lifesuppo-400.jpg" srcset="
-                                                assets/sites/lifesuppo-400.jpg 400w,
-                                                assets/sites/lifesuppo-800.jpg 800w
-                                            " sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 92vw" width="800" height="500" alt="Screenshot of the Life Support Center Tomonokai home page." loading="lazy" decoding="async">
-                                    </picture>
+                                    <a class="shot__link" data-lightbox data-lightbox-group="sites" href="assets/sites/lifesuppo-400.jpg">
+                                        <picture>
+                                            <source type="image/webp" srcset="
+                                                    assets/sites/lifesuppo-400.webp 400w,
+                                                    assets/sites/lifesuppo-800.webp 800w
+                                                " sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 92vw">
+                                            <img src="assets/sites/lifesuppo-400.jpg" srcset="
+                                                    assets/sites/lifesuppo-400.jpg 400w,
+                                                    assets/sites/lifesuppo-800.jpg 800w
+                                                " sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 92vw" width="800" height="500" alt="Screenshot of the Life Support Center Tomonokai home page." loading="lazy" decoding="async">
+                                        </picture>
+                                    </a>
                                 </figure>
                                 <span class="site-when">Apr – May 2023</span>
                                 <h4>Life Support Center Tomonokai</h4>
@@ -1233,16 +1319,18 @@ window.PAGES["case-studies"] = {
 
                             <article class="site">
                                 <figure class="site__shot">
-                                    <picture>
-                                        <source type="image/webp" srcset="
-                                                assets/sites/maedachiro-400.webp 400w,
-                                                assets/sites/maedachiro-800.webp 800w
-                                            " sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 92vw">
-                                        <img src="assets/sites/maedachiro-400.jpg" srcset="
-                                                assets/sites/maedachiro-400.jpg 400w,
-                                                assets/sites/maedachiro-800.jpg 800w
-                                            " sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 92vw" width="800" height="500" alt="Screenshot of the Maeda Chiropractic home page." loading="lazy" decoding="async">
-                                    </picture>
+                                    <a class="shot__link" data-lightbox data-lightbox-group="sites" href="assets/sites/maedachiro-400.jpg">
+                                        <picture>
+                                            <source type="image/webp" srcset="
+                                                    assets/sites/maedachiro-400.webp 400w,
+                                                    assets/sites/maedachiro-800.webp 800w
+                                                " sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 92vw">
+                                            <img src="assets/sites/maedachiro-400.jpg" srcset="
+                                                    assets/sites/maedachiro-400.jpg 400w,
+                                                    assets/sites/maedachiro-800.jpg 800w
+                                                " sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 92vw" width="800" height="500" alt="Screenshot of the Maeda Chiropractic home page." loading="lazy" decoding="async">
+                                        </picture>
+                                    </a>
                                 </figure>
                                 <span class="site-when">May 2023</span>
                                 <h4>Maeda Chiropractic</h4>
@@ -1259,16 +1347,18 @@ window.PAGES["case-studies"] = {
 
                             <article class="site">
                                 <figure class="site__shot">
-                                    <picture>
-                                        <source type="image/webp" srcset="
-                                                assets/sites/morinosion-400.webp 400w,
-                                                assets/sites/morinosion-800.webp 800w
-                                            " sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 92vw">
-                                        <img src="assets/sites/morinosion-400.jpg" srcset="
-                                                assets/sites/morinosion-400.jpg 400w,
-                                                assets/sites/morinosion-800.jpg 800w
-                                            " sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 92vw" width="800" height="500" alt="Screenshot of the Mori No Shion home page." loading="lazy" decoding="async">
-                                    </picture>
+                                    <a class="shot__link" data-lightbox data-lightbox-group="sites" href="assets/sites/morinosion-400.jpg">
+                                        <picture>
+                                            <source type="image/webp" srcset="
+                                                    assets/sites/morinosion-400.webp 400w,
+                                                    assets/sites/morinosion-800.webp 800w
+                                                " sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 92vw">
+                                            <img src="assets/sites/morinosion-400.jpg" srcset="
+                                                    assets/sites/morinosion-400.jpg 400w,
+                                                    assets/sites/morinosion-800.jpg 800w
+                                                " sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 92vw" width="800" height="500" alt="Screenshot of the Mori No Shion home page." loading="lazy" decoding="async">
+                                        </picture>
+                                    </a>
                                 </figure>
                                 <span class="site-when">May 2023</span>
                                 <h4>Mori No Shion</h4>
@@ -1285,16 +1375,18 @@ window.PAGES["case-studies"] = {
 
                             <article class="site">
                                 <figure class="site__shot">
-                                    <picture>
-                                        <source type="image/webp" srcset="
-                                                assets/sites/aladdin-400.webp 400w,
-                                                assets/sites/aladdin-800.webp 800w
-                                            " sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 92vw">
-                                        <img src="assets/sites/aladdin-400.jpg" srcset="
-                                                assets/sites/aladdin-400.jpg 400w,
-                                                assets/sites/aladdin-800.jpg 800w
-                                            " sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 92vw" width="800" height="500" alt="Screenshot of the Aladdin home page." loading="lazy" decoding="async">
-                                    </picture>
+                                    <a class="shot__link" data-lightbox data-lightbox-group="sites" href="assets/sites/aladdin-400.jpg">
+                                        <picture>
+                                            <source type="image/webp" srcset="
+                                                    assets/sites/aladdin-400.webp 400w,
+                                                    assets/sites/aladdin-800.webp 800w
+                                                " sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 92vw">
+                                            <img src="assets/sites/aladdin-400.jpg" srcset="
+                                                    assets/sites/aladdin-400.jpg 400w,
+                                                    assets/sites/aladdin-800.jpg 800w
+                                                " sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 92vw" width="800" height="500" alt="Screenshot of the Aladdin home page." loading="lazy" decoding="async">
+                                        </picture>
+                                    </a>
                                 </figure>
                                 <span class="site-when">Jun 2023</span>
                                 <h4>Aladdin</h4>
@@ -1311,16 +1403,18 @@ window.PAGES["case-studies"] = {
 
                             <article class="site">
                                 <figure class="site__shot">
-                                    <picture>
-                                        <source type="image/webp" srcset="
-                                                assets/sites/hanamizuki-400.webp 400w,
-                                                assets/sites/hanamizuki-800.webp 800w
-                                            " sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 92vw">
-                                        <img src="assets/sites/hanamizuki-400.jpg" srcset="
-                                                assets/sites/hanamizuki-400.jpg 400w,
-                                                assets/sites/hanamizuki-800.jpg 800w
-                                            " sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 92vw" width="800" height="500" alt="Screenshot of the Hanamizuki Chiropractic home page." loading="lazy" decoding="async">
-                                    </picture>
+                                    <a class="shot__link" data-lightbox data-lightbox-group="sites" href="assets/sites/hanamizuki-400.jpg">
+                                        <picture>
+                                            <source type="image/webp" srcset="
+                                                    assets/sites/hanamizuki-400.webp 400w,
+                                                    assets/sites/hanamizuki-800.webp 800w
+                                                " sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 92vw">
+                                            <img src="assets/sites/hanamizuki-400.jpg" srcset="
+                                                    assets/sites/hanamizuki-400.jpg 400w,
+                                                    assets/sites/hanamizuki-800.jpg 800w
+                                                " sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 92vw" width="800" height="500" alt="Screenshot of the Hanamizuki Chiropractic home page." loading="lazy" decoding="async">
+                                        </picture>
+                                    </a>
                                 </figure>
                                 <span class="site-when">Jul 2023</span>
                                 <h4>Hanamizuki Chiropractic</h4>

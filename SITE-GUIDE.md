@@ -4,7 +4,9 @@ Architecture, content map, design system, publishing, and maintenance notes for
 [The AGB Gazette](README.md). The README is the short introduction; this file is the reference.
 
 The site is four pages of plain HTML, CSS, and JavaScript. No framework, no build step, no
-runtime dependencies.
+runtime dependencies. Each 2026 case study opens with a ten-second silent clip of the real
+interface working; the clips are shipped files under `assets/video/`, built from a HyperFrames
+project kept out of the repo.
 
 - `index.html` is the portfolio: nine highlights, a five-role career timeline, skills,
   a toolkit, training, and contact.
@@ -61,14 +63,16 @@ gelobaring-intro/
 ├── js/
 │   ├── contents.js         renders the contents drawer from data/contents.js
 │   ├── render.js           builds <main> from the page's data module
-│   ├── main.js             reading progress, drawer controls, pager, print, dateline
-│   └── photography.js      keyboard-accessible lightbox for the picture desk
+│   ├── lightbox.js         shared image viewer: case-study stills and picture-desk plates
+│   ├── video.js            case-study clip playback: play in view, pause off screen
+│   └── main.js             reading progress, drawer controls, pager, print, dateline
 ├── assets/
 │   ├── 01–06.png           anonymized product screenshots (1440w fallback)
 │   ├── 01–06.webp          same screenshots, smaller
 │   ├── 01–06-720.*         responsive 720w variants used by srcset
 │   ├── curriculum-map.svg  Case C curriculum map
 │   ├── agent-gate.svg      Case D review-gate diagram
+│   ├── video/              four case-study clips: MP4 + WebM + WebP poster at 1600×900
 │   ├── og-card.png         1200×630 social card
 │   ├── og-card.svg         social-card source
 │   ├── og-photography.png  1200×630 picture-desk social card
@@ -84,12 +88,13 @@ gelobaring-intro/
 │   ├── gelo-portrait-640.* contact portrait, 2x
 │   └── signature.png       personal mark
 ├── .gitignore              excludes local/private material from the repo
+├── video/                  HyperFrames source for the clips; gitignored, not deployed
 ├── README.md               short introduction to the site
 └── SITE-GUIDE.md           this reference
 ```
 
-The private briefing lives **outside** this folder, at `../SHOWCASE-BRIEFING.md`. The
-interview-prep notes live at `../SHOWCASE-COMMENTS.md`. Do not move either back into
+The private briefing lives **outside** this folder, at `../private/SHOWCASE-BRIEFING.md`. The
+interview-prep notes live at `../private/SHOWCASE-COMMENTS.md`. Do not move either back into
 `gelobaring-intro/`; anything tracked in this folder is deployable.
 
 ## View it
@@ -116,8 +121,8 @@ The suite starts its own server, so no separate process is needed. It checks eve
 asset and anchor, the four-link navigation, contents/section parity, native list and figure
 markup, image alt text and dimensions, safe external links, horizontal overflow at
 320/390/1280px, axe WCAG A/AA in light and dark themes, the theme toggle, the contents drawer,
-the lightbox, the no-JavaScript fallback, and print-only controls. `npm test` does not modify
-the site.
+the lightbox, clip playback (in view, on request, and off screen), reduced-motion handling,
+the no-JavaScript fallback, and print-only controls. `npm test` does not modify the site.
 
 ## Edit it
 
@@ -147,7 +152,11 @@ the site.
 | Journal handoff copy                | `data/photography.js` — the `#journal` part                                                      |
 | Photo files                         | `assets/photography/` — nine plates, resized from `old/assets/images/`                           |
 | LeaveNothing journal URL            | `data/photography.js` — three places: hero CTA, notice box, journal section                       |
-| Lightbox                            | `js/photography.js`                                                                              |
+| Lightbox                            | `js/lightbox.js` (stills, diagrams, and picture-desk plates)                                     |
+| Case-study clips                    | `data/case-studies.js` — the four `case-video` figures                                           |
+| Clip playback                       | `js/video.js` — play in view, pause off screen, honour reduced motion                            |
+| Clip files                          | `assets/video/` — four clips, MP4 + WebM + WebP poster                                           |
+| Clip source project                 | `video/` — the gitignored HyperFrames project that renders them                                  |
 | Favicon                             | `assets/favicon-32.png`, `favicon-180.png`, `favicon-512.png`                                    |
 | Colors, fonts, spacing              | `css/tokens.css` only                                                                            |
 | Dark theme                          | `css/tokens.css` — the `[data-theme="dark"]` block                                               |
@@ -354,9 +363,16 @@ the weights the CSS actually uses for the masthead, headlines, and labels.
   bordered figure with a plate number, title, subject, and a one-line note. Grid tiles crop to
   a uniform 4:3 with `object-fit: cover`; the lightbox and the journal show each frame
   uncropped. The crops are disabled in print.
-- `.lightbox` — the native `<dialog>` viewer opened by `js/photography.js`. Arrow keys move
-  between plates; Escape and the close button dismiss it and return focus to the plate that
-  opened it. Each plate links to the full-size JPEG; the script intercepts the click.
+- `.lightbox` — the native `<dialog>` viewer injected by `js/lightbox.js` and shared by the
+  case-study stills and the picture-desk plates. Arrow keys move within a group; Escape and
+  the close button dismiss it and return focus to the link that opened it. Each link points at
+  the full-size file; the script intercepts the click. Groups come from `data-lightbox-group`
+  (`case-a` … `case-d`, `sites`).
+- `.case-video` — a case-study clip: a bordered frame holding the `<video>`, a `figcaption`
+  row with the caption and a play/pause button, and a still that only shows in print. The
+  button sits under the frame, never over the picture. `js/video.js` starts the clip when half
+  of it is on screen, pauses it when it leaves, and leaves it still under
+  `prefers-reduced-motion: reduce`. There is no `autoplay` attribute; the script decides.
 - `.field-notes` / `.pullquote` — the after-hours essay and the ruled pull quote on the picture desk.
 - `.panel-dark` — the forest supplement that carries the pipeline, layers, and principles.
 - `.pills` — a list reset, so pill lists can use `<ul>` / `<li>` without browser markers or
@@ -405,13 +421,13 @@ to re-check them:
 | ~11k lines hand-written app code         | reference repo, excluding `data/`, `temp/`, and `scripts/`                                                                                               |
 | 5 editions, 43 topics, 15 published      | briefing-platform repo, `data/`                                                                                                                          |
 | 13 modules, 13 quizzes, 146 questions    | `lms-courses/training-modules/`, `lms-courses/quiz-content/`                                                                                             |
-| 246-row source map, weeks 1–6            | `lms-courses/claude-contexts/source-map.md`                                                                                                              |
+| 246-row source map, weeks 1–6            | `lms-courses/contexts/source-map.md`                                                                                                              |
 | 108 commits                              | `git -C lms-courses rev-list --count HEAD`                                                                                                               |
-| 7 agent specs / 554 lines                | `cloud-marketplace-news-universal-guide/claude-contexts/agents/`                                                                                         |
-| 777-line writing guide                   | `cloud-marketplace-news-universal-guide/claude-contexts/writing-guide.md`                                                                                |
-| ~170-entry decision log                  | `cloud-marketplace-news-universal-guide/claude-contexts/features.md`, `marketplaceglossary-prototype-gelobaring/TODOFORLATER.md`, and project changelogs |
+| 7 agent specs / 554 lines                | `cloud-marketplace-news-universal-guide/contexts/agents/`                                                                                         |
+| 777-line writing guide                   | `cloud-marketplace-news-universal-guide/contexts/writing-guide.md`                                                                                |
+| ~170-entry decision log                  | `cloud-marketplace-news-universal-guide/contexts/features.md`, `marketplaceglossary-prototype-gelobaring/TODOFORLATER.md`, and project changelogs |
 | 178-source inventory                     | `marketplaceglossary-prototype-gelobaring/info-sources.md` (unique URLs)                                                                                 |
-| 295-line project manual                  | `marketplaceglossary-prototype-gelobaring/CLAUDE.md`                                                                                                     |
+| 295-line project manual                  | `marketplaceglossary-prototype-gelobaring/AGENTS.md`                                                                                                     |
 | 23 lessons, 40 corrections + 3 gaps      | `aws-ccp-coursework/aws-clf-c02-flagged-content-and-changes.md`                                                                                          |
 | Furlinks: Laravel 9, six contributors    | `WD20P-Capstone-Furlinks/composer.json`; `git -C WD20P-Capstone-Furlinks shortlog -sne`                                                                  |
 | Three Boot.dev builds                    | `bootdev-projs/ai-bot/`, `bootdev-projs/asteroids-py/`, `bootdev-projs/bookbot/`                                                                         |
@@ -471,12 +487,13 @@ GitHub Pages, no build required:
    - `url` in the JSON-LD blocks on all four pages
    - `<loc>` entries in `sitemap.xml`, and the `Sitemap:` line in `robots.txt`
 3. Commit `index.html`, `case-studies.html`, `photography.html`, `robots.txt`, `sitemap.xml`,
-   `css/`, `js/`, `assets/`, `.gitignore`, `README.md`, and this guide. `package.json` and
-   `tests/` are optional in production; commit them if you want the checks to travel with the
-   repo.
+   `css/`, `js/`, `assets/` (including `assets/video/`), `.gitignore`, `README.md`, and this
+   guide. `package.json` and `tests/` are optional in production; commit them if you want the
+   checks to travel with the repo. Do **not** commit `video/`; it is the source project for the
+   clips and is already gitignored.
 4. **Do not** commit `SHOWCASE-BRIEFING.md`, `SHOWCASE-COMMENTS.md`, the `old/` folder, the
-   parent workspace, `CLAUDE.md` files, or `claude-contexts/` directories. The `.gitignore`
-   already excludes `old/`, `showcase-comments.md`, `.DS_Store`, and `*.pdf`.
+   parent workspace, `AGENTS.md` files, or `contexts/` directories. The `.gitignore`
+   already excludes `old/`, `showcase-comments.md`, `.DS_Store`, `*.pdf`, and `video/`.
 
 The work pages use `assets/og-card.png` (1200×630). The picture desk uses
 `assets/og-photography.png` (1200×630), built from the sea-of-clouds plate. If you change a
@@ -505,10 +522,10 @@ photo; re-render it the same way if the copy changes.
   says repository links are shared on request. Do not add them back without updating that
   sentence.
 - Two of the source repositories are public and still contain real brand names, internal
-  docs, and `claude-contexts/` material. Either sanitize them or do not link them from the
+  docs, and `contexts/` material. Either sanitize them or do not link them from the
   site. The exact paths are in the private briefing.
 - `showcase-comments.md` is interview-prep material and must not be tracked or deployed. It
-  has been moved to `../SHOWCASE-COMMENTS.md`.
+  has been moved to `../private/SHOWCASE-COMMENTS.md`.
 - The `old/` folder is the previous personal site and contains personal photos and the old
   employer logo. It is ignored by git and must not be deployed. The picture desk uses only
   the resized copies in `assets/photography/`.
@@ -561,6 +578,30 @@ The JPEGs use quality 72 and the WebPs use `cwebp -q 80` (800w) or `-q 78` (400w
 `loading="lazy"`, declared 800×500, and use the card grid's `sizes`. HYEG links to
 `https://www.hyeg.jp/`; the old `/s/` path now returns a 404. Re-capture a site if its home
 page changes, and keep the frame free of cookie banners, logged-in views, or personal data.
+
+### Case-study clips
+
+Each 2026 case study opens with a ten-second, silent, looping clip of the interface working,
+shot from the real prototypes. They live in `assets/video/`:
+
+- `case-{a,b,c,d}.mp4` — H.264, CRF 23, 1600×900
+- `case-{a,b,c,d}.webm` — VP9
+- `case-{a,b,c,d}-poster.webp` — the first-frame still, used as the `poster` and the print image
+
+The clips are muted and loop, so they may autoplay; `js/video.js` — not the markup — decides
+when. There is deliberately no `autoplay` attribute, so a reader with reduced motion (or no
+JavaScript) sees the poster and a Play button and nothing moves on its own. The caption text
+and the play/pause button live in the figure's `figcaption`, never over the picture.
+
+The print-only `.case-video__still` is loaded **eagerly** on purpose: it is `display: none` on
+screen, and a lazy image inside a hidden frame never loads, which would stall the browser
+test's image check. It is the same poster file, so it comes from cache.
+
+They are built from a HyperFrames project in `video/` (gitignored, not deployed). That folder
+holds four films (`video/films/case-{a,b,c,d}/`), the capture and render helpers
+(`video/tools/`), the source plates (`video/plates/`), and the renders (`video/renders/`).
+`video/tools/render-all.sh` writes the MP4/WebM/poster set; copy the output into
+`assets/video/` after a re-render. Bloat is expected here — the four clips are ~17 MB together.
 
 ### Author portrait assets
 
@@ -625,8 +666,12 @@ Plate 09 (`40-daraga-church-mayon`) was copied from the LeaveNothing repo to cov
 - [x] Theme toggle is a real `button`; its visible label and accessible name both describe the
       action
 - [x] Keyboard-visible focus on all interactive elements
-- [x] Picture-desk lightbox is a native `<dialog>` with arrow-key navigation, Escape, and a
-      close button
+- [x] Picture-desk lightbox and case-study stills share one native `<dialog>` viewer with
+      arrow-key navigation, Escape, and a close button
+- [x] Case-study clips are muted, loop, and never carry `autoplay`; `js/video.js` plays them
+      only while half in view and pauses them off screen and on tab hide
+- [x] Clips carry a labelled play/pause button, a poster, and a text alternative; reduced
+      motion shows the poster and never starts a clip on its own
 - [x] Every plate has alt text and a visible caption; the grid reflows to one column on phones
 - [x] Contrast measured for every text/background pair
 - [x] `prefers-reduced-motion` respected
@@ -647,15 +692,16 @@ Plate 09 (`40-daraga-church-mayon`) was copied from the LeaveNothing repo to cov
   standards page is 8 pages; the picture desk is 4 pages.
 - The lead collapses to one column, with the stat/index and notice boxes side by side beneath.
 - Screenshots cap at 260px; tall screenshots at 340px; client-site captures cap at 150px and
-  stay top-aligned; diagrams stop scrolling and shrink to the page width.
-- `.case` is allowed to break across pages; individual figures, notes, flow steps, layers,
-  roles, projects, client-site cards, highlight cards, skills, and toolkit cards stay intact.
-  Headings never split from their following content.
+  stay top-aligned; diagrams stop scrolling and shrink to the page width. A case-study clip
+  prints its poster still (capped at 300px) and drops the play/pause button.
+- `.case` is allowed to break across pages; individual figures, clips, notes, flow steps,
+  layers, roles, projects, client-site cards, highlight cards, skills, and toolkit cards stay
+  intact. Headings never split from their following content.
 - The highlights, skills, toolkit, outcomes, projects, client-site, flow, layer, path, and
   principle grids collapse to a single column for print. The picture-desk grid prints in
   three columns, and each plate stays whole.
 - The theme toggle, page nav, contents drawer and trigger, section pager, back-to-top link,
-  progress bar, hero CTAs, and lightbox are hidden.
+  progress bar, hero CTAs, clip transport controls, and lightbox are hidden.
 - The small byline avatar is hidden; the 160×200 contact portrait prints with its caption.
 - Print from any page's **Print / save as PDF** button, or `Ctrl/Cmd + P`.
 
@@ -683,5 +729,5 @@ Plate 09 (`40-daraga-church-mayon`) was copied from the LeaveNothing repo to cov
 
 ## Internal docs
 
-- `../SHOWCASE-BRIEFING.md` — private prep notes, evidence index, interview talking points,
+- `../private/SHOWCASE-BRIEFING.md` — private prep notes, evidence index, interview talking points,
   and claims to avoid. **Not for publication.**
