@@ -34,8 +34,16 @@
     index = (i + links.length) % links.length;
     var link = links[index];
     var source = link.querySelector("img");
+    var webp = link.querySelector('source[type="image/webp"]');
+    var src = link.getAttribute("href");
 
-    image.src = link.getAttribute("href");
+    if (webp && webp.getAttribute("srcset")) {
+      var candidates = webp.getAttribute("srcset").split(",");
+      var largest = candidates[candidates.length - 1].trim().split(/\s+/)[0];
+      if (largest) src = largest;
+    }
+
+    image.src = src;
     image.alt = source ? source.alt : "";
     if (source) {
       image.width = source.width;

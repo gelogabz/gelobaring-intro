@@ -330,10 +330,30 @@ test("contents drawer opens, locks scroll, closes, and returns focus", async () 
   await context.close();
 });
 
+test("the picture desk lays the nine plates out as a 3x3 grid", async () => {
+  const { context, page } = await open("photography.html", {
+    viewport: { width: 1280, height: 900 },
+  });
+  const tops = await page.evaluate(() =>
+    [...document.querySelectorAll(".plates-grid .plate")].map((plate) =>
+      Math.round(plate.getBoundingClientRect().top),
+    ),
+  );
+  assert.equal(tops.length, 9);
+  for (const row of [tops.slice(0, 3), tops.slice(3, 6), tops.slice(6, 9)]) {
+    assert.equal(new Set(row).size, 1, `row tops: ${row.join(", ")}`);
+  }
+  assert.ok(tops[3] > tops[0] && tops[6] > tops[3], "rows stack");
+  await context.close();
+});
+
 test("lightbox opens, navigates, closes, and returns focus", async () => {
   const { context, page } = await open("photography.html");
   const plate = page.locator("[data-lightbox]").first();
-  const firstHref = await plate.getAttribute("href");
+  const webpSrcset = await plate
+    .locator('source[type="image/webp"]')
+    .getAttribute("srcset");
+  const firstWebp = webpSrcset.split(",").pop().trim().split(/\s+/)[0];
 
   await plate.focus();
   await page.keyboard.press("Enter");
@@ -348,7 +368,7 @@ test("lightbox opens, navigates, closes, and returns focus", async () => {
     overflow: getComputedStyle(document.documentElement).overflow,
   }));
   assert.equal(state.open, true);
-  assert.equal(state.src, firstHref);
+  assert.equal(state.src, firstWebp);
   assert.ok(state.alt.length > 0, "lightbox image has alt text");
   assert.match(state.caption, /^P\. 01/);
   assert.equal(state.count, "1 / 9");
@@ -360,7 +380,7 @@ test("lightbox opens, navigates, closes, and returns focus", async () => {
     src: document.querySelector("[data-lightbox-img]").getAttribute("src"),
     count: document.querySelector("[data-lightbox-count]").textContent,
   }));
-  assert.notEqual(state.src, firstHref);
+  assert.notEqual(state.src, firstWebp);
   assert.equal(state.count, "2 / 9");
 
   await page.keyboard.press("Escape");

@@ -15,7 +15,7 @@ Live site: <https://gelogabz.github.io/gelobaring-intro/>
 | [Portfolio](index.html)                     | Highlights, career, skills, toolkit, training, and contact                                        |
 | [Case Studies](case-studies.html)           | Four 2026 knowledge-system projects, earlier client work, engineering notes, evidence, and limits |
 | [KM Standards](km-standards-alignment.html) | ISO 30401, CKM/MCKM, ITIL 4, KCS, and APQC mapped against the work, with limits stated up front   |
-| [Off the Clock](photography.html)           | Nine photographs, one per subject, plus a handoff to the field journal and an after-hours essay   |
+| [Off the Clock](photography.html)           | Nine photographs, one from each of nine subjects, plus a handoff to the field journal and an after-hours essay |
 
 ## Run it
 

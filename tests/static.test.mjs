@@ -43,7 +43,16 @@ const site = dataContext();
 
 test("every local asset reference resolves", () => {
   const missing = [];
-  for (const [path, source] of Object.entries(texts)) {
+  /* The picture desk builds its plates in data/photography.js, so scan the
+     rendered parts instead of the source file. */
+  const sources = Object.entries(texts).filter(
+    ([path]) => path !== "data/photography.js",
+  );
+  sources.push([
+    "data/photography.js (rendered)",
+    site.PAGES.photography.parts.join(""),
+  ]);
+  for (const [path, source] of sources) {
     for (const match of source.matchAll(/(?:src|href|srcset)="([^"]+)"/g)) {
       for (const candidate of match[1].split(",")) {
         const reference = candidate.trim().split(/\s+/)[0];

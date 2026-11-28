@@ -14,9 +14,9 @@ runtime dependencies.
 - `km-standards-alignment.html` is the mapping layer: ISO 30401, CKM/MCKM, ITIL 4, KCS, and
   APQC set against the work, each row linking to the case study or career entry that supports
   it, with a visible Limits section. No certifications are claimed.
-- `photography.html` is the picture desk: a 3×3 grid of nine photographs, one for each subject
-  the LeaveNothing journal covers, a handoff to that journal, and an after-hours essay. It is
-  a curated front door, not the archive; the full collection lives in the journal.
+- `photography.html` is the picture desk: a 3×3 grid of nine photographs, one from each of
+  nine subjects in the LeaveNothing journal, a handoff to that journal, and an after-hours
+  essay. It is a curated front door, not the archive; the full collection lives in the journal.
 
 Employers are anonymized throughout. Client sites are named and linked because they are public
 work.
@@ -25,9 +25,10 @@ work.
 
 Off the Clock is a curated front door. The full photo archive and the essays live in
 **LeaveNothing**, a separate Astro site at <https://gelogabz.github.io/leavenothing-blog/>,
-in its own repo (`gelogabz/leavenothing-blog`). The portfolio shows nine plates, one per
-subject in the journal's taxonomy, and links out in three places: the hero CTA, the lead
-notice box, and the `#journal` section. The journal's footer links back to the portfolio.
+in its own repo (`gelogabz/leavenothing-blog`). The portfolio shows nine plates, one from
+each of nine subjects in the journal's taxonomy, and links out in three places: the hero CTA,
+the lead notice box, and the `#journal` section. The journal's footer links back to the
+portfolio.
 Only the nine plates in `assets/photography/` are used here; the rest of the collection is
 the journal's to serve.
 
@@ -71,7 +72,7 @@ gelobaring-intro/
 │   ├── og-card.png         1200×630 social card
 │   ├── og-card.svg         social-card source
 │   ├── og-photography.png  1200×630 picture-desk social card
-│   ├── photography/        9 plates, each as JPEG + WebP at 1600w and 800w
+│   ├── photography/        9 plates as JPEG + WebP at 1600w, 800w, plus 1200w for the two portraits
 │   ├── sites/              six client home-page screenshots, JPEG + WebP at 800w and 400w
 │   ├── favicon-32.png      white GB monogram, ink background
 │   ├── favicon-180.png     apple-touch icon
@@ -200,10 +201,9 @@ the site.
 
 | #   | Section     | ID         | Role                                           |
 | --- | ----------- | ---------- | ---------------------------------------------- |
-| 01  | Plates      | `#gallery` | Nine plates in a 3×3 grid, one per journal subject |
+| 01  | Plates      | `#gallery` | Nine plates in a 3×3 grid, one from each of nine journal subjects |
 | 02  | Field journal | `#journal` | Why the archive lives in LeaveNothing, plus the CTA |
 | 03  | After hours | `#notes`   | Essay, interests, pull quote, and print note   |
-| 02  | After hours | `#notes`   | Essay, interests, pull quote, and print note   |
 | —   | Contact     | `#contact` | Email, LinkedIn, GitHub                        |
 
 Section numbers, the contents labels in `data/contents.js`, the edition index in the lead
@@ -582,14 +582,18 @@ because it turns into a dark dot; the larger contact portrait is kept.
 
 ### Photography assets
 
-The picture desk shows nine plates, one per subject in the LeaveNothing journal taxonomy
-(mountains, forest, coast, water, plants, people, built, churches, sky). They were drawn from
-the full set in `old/assets/images/` and resized into `assets/photography/`. Each plate has
-four web files:
+The picture desk shows nine plates, one from each of nine subjects in the LeaveNothing journal
+taxonomy (mountains, forest, coast, water, plants, people, built, churches, sky). They were
+drawn from the full set in `old/assets/images/` and resized into `assets/photography/`. Each
+plate has at least four web files:
 
-- `slug.jpg` and `slug.webp` — 1600px on the long edge, used by the lightbox and as the
-  high-density `srcset` candidate.
+- `slug.jpg` and `slug.webp` — 1600px on the long edge, used as the high-density `srcset`
+  candidate and, through its WebP source, by the lightbox.
 - `slug-800.jpg` and `slug-800.webp` — 800px on the long edge, the default grid image.
+
+The two portrait plates (`08-crater-lake`, `27-rain-lilies`) also ship `slug-1200.jpg` and
+`slug-1200.webp` at 1200×900. Without that middle step the browser jumps from 600w to 1200w
+on phones and downloads twice the bytes it needs.
 
 The JPEGs are made with `sips -Z 1600` (and `800`), then converted with `cwebp -q 78` (and
 `-q 72`). Strip the EXIF block from new JPEGs after resizing so location data does not ship;
@@ -597,11 +601,11 @@ The JPEGs are made with `sips -Z 1600` (and `800`), then converted with `cwebp -
 HTML equal to the 1600px file's real dimensions. The originals stay in `old/`; do not link to
 them from the site.
 
-The nine plates are the only photo assets kept in `assets/photography/`. The other 26 sets
+The nine plates are the only photo assets kept in `assets/photography/`. The other 27 sets
 were deleted when the page became a curated front door; the full collection lives in the
 LeaveNothing repo, which has its own copies under `src/assets/photography/`. To swap a plate,
-keep the same four-file pattern and update the `<picture>` `srcset`, `width`, `height`, alt
-text, and caption together.
+keep the same file pattern and update the `<picture>` `srcset`, `width`, `height`, alt text,
+and caption together.
 
 Plate 09 (`40-daraga-church-mayon`) was copied from the LeaveNothing repo to cover the
 `churches` subject, which the portfolio set did not have. It was resized to 1600×1200 and

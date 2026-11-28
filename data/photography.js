@@ -4,15 +4,181 @@
    block from the page; edit copy here, not in the HTML shell.
 
    This page is a curated front door, not the archive. It shows nine plates,
-   one per subject in the LeaveNothing journal taxonomy, then hands the reader
-   off to the journal for the full set.
+   one from each of nine subjects in the LeaveNothing journal taxonomy, then
+   hands the reader off to the journal for the full set.
    ========================================================================== */
 
 window.PAGES = window.PAGES || {};
 
-window.PAGES["photography"] = {
-  parts: [
-    `<section class="lead" aria-labelledby="lead-headline">
+(function () {
+  "use strict";
+
+  var JOURNAL = "https://gelogabz.github.io/leavenothing-blog/";
+
+  /* The grid tile is 380px wide once the sheet hits its max width. Declaring
+     30vw there makes the browser fetch the 1600w files on 2x screens. */
+  var SIZES =
+    "(min-width: 1280px) 380px, (min-width: 960px) 30vw, (min-width: 620px) 45vw, 80vw";
+
+  var PLATES = [
+    {
+      base: "01-sea-of-clouds",
+      num: "01",
+      title: "Sea of clouds",
+      topic: "Mountains",
+      year: "2017",
+      note: "The reason for the 4 a.m. start.",
+      alt: "A ridge line rising out of a sea of clouds at dawn, with grass in the foreground.",
+      width: 1600,
+      height: 1200,
+      variants: [["-800", 800], ["", 1600]],
+      eager: true,
+    },
+    {
+      base: "05-pines-in-fog",
+      num: "02",
+      title: "Pines in fog",
+      topic: "Forest",
+      year: "2018",
+      note: "The mountain kept its own weather.",
+      alt: "Pine trees emerging from fog above a grassy slope.",
+      width: 1600,
+      height: 1200,
+      variants: [["-800", 800], ["", 1600]],
+    },
+    {
+      base: "06-terraces",
+      num: "03",
+      title: "Terraces",
+      topic: "People",
+      year: "2018",
+      note: "Morning light on the steps.",
+      alt: "Terraced fields stepping down a mountainside under a beam of morning light.",
+      width: 1600,
+      height: 1200,
+      variants: [["-800", 800], ["", 1600]],
+    },
+    {
+      base: "08-crater-lake",
+      num: "04",
+      title: "Crater lake",
+      topic: "Water",
+      year: "2018",
+      note: "A long way down, a longer way out.",
+      alt: "A person sitting on a grassy slope above a green crater lake ringed by mountains.",
+      width: 1200,
+      height: 1600,
+      variants: [["-800", 600], ["-1200", 900], ["", 1200]],
+    },
+    {
+      base: "23-low-tide",
+      num: "05",
+      title: "Low tide, last light",
+      topic: "Coast",
+      year: "2025",
+      note: "The clouds did most of the work.",
+      alt: "The sun setting over a wide tidal flat, with dark clouds above and orange light reflected in the shallow water.",
+      width: 1600,
+      height: 1200,
+      variants: [["-800", 800], ["", 1600]],
+    },
+    {
+      base: "27-rain-lilies",
+      num: "06",
+      title: "Rain lilies",
+      topic: "Plants",
+      year: "2025",
+      note: "A whole border of them, just off the path.",
+      alt: "A row of white rain lilies with yellow centers growing along a stone path.",
+      width: 1200,
+      height: 1600,
+      variants: [["-800", 600], ["-1200", 900], ["", 1200]],
+    },
+    {
+      base: "28-sorsogon-capitol",
+      num: "07",
+      title: "Sorsogon Sports Arena",
+      topic: "Built",
+      year: "2025",
+      note: "Suddenly nostalgic for Gladiator.",
+      alt: "The curved facade of the Sorsogon Sports Arena, with arches and columns under heavy clouds.",
+      width: 1600,
+      height: 1200,
+      variants: [["-800", 800], ["", 1600]],
+    },
+    {
+      base: "34-branches-at-dusk",
+      num: "08",
+      title: "Branches at dusk",
+      topic: "Sky",
+      year: "2026",
+      note: "The tree did the framing.",
+      alt: "Dark branches silhouetted against a dusk sky, with pink and orange clouds behind them.",
+      width: 1600,
+      height: 1200,
+      variants: [["-800", 800], ["", 1600]],
+    },
+    {
+      base: "40-daraga-church-mayon",
+      num: "09",
+      title: "Daraga Church and Mayon",
+      topic: "Churches",
+      year: "2025",
+      note: "Stone, and the mountain it was built under.",
+      alt: "The dark volcanic-stone facade and bell tower of Daraga Church on the left, with Mayon volcano rising under heavy cloud on the right.",
+      width: 1600,
+      height: 1200,
+      variants: [["-800", 800], ["", 1600]],
+    },
+  ];
+
+  function plate(item) {
+    var num = "P. " + item.num;
+    var webp = item.variants
+      .map(function (variant) {
+        return (
+          "assets/photography/" +
+          item.base +
+          variant[0] +
+          ".webp " +
+          variant[1] +
+          "w"
+        );
+      })
+      .join(", ");
+    var jpeg = item.variants
+      .map(function (variant) {
+        return (
+          "assets/photography/" +
+          item.base +
+          variant[0] +
+          ".jpg " +
+          variant[1] +
+          "w"
+        );
+      })
+      .join(", ");
+    var loading = item.eager ? "eager" : "lazy";
+
+    return `<figure class="plate">
+                    <a class="plate__link" href="assets/photography/${item.base}.jpg" data-lightbox="" data-caption="${num} — ${item.title} · ${item.topic} · ${item.year}">
+                        <picture>
+                            <source type="image/webp" srcset="${webp}" sizes="${SIZES}">
+                            <img src="assets/photography/${item.base}-800.jpg" srcset="${jpeg}" sizes="${SIZES}" width="${item.width}" height="${item.height}" alt="${item.alt}" loading="${loading}" decoding="async">
+                        </picture>
+                    </a>
+                    <figcaption class="plate__caption">
+                        <span class="plate__num">${num}</span>
+                        <span class="plate__title">${item.title}</span>
+                        <span class="plate__meta">${item.topic} · Philippines · ${item.year}</span>
+                        <span class="plate__note">${item.note}</span>
+                    </figcaption>
+                </figure>`;
+  }
+
+  window.PAGES["photography"] = {
+    parts: [
+      `<section class="lead" aria-labelledby="lead-headline">
                     <header class="lead__main">
                         <h1 id="lead-headline">I go up for the light.</h1>
                         <p class="hero-deck">
@@ -39,7 +205,7 @@ window.PAGES["photography"] = {
                         </p>
                         <div class="hero-cta">
                             <a class="btn btn--primary" href="#gallery">Jump to the plates</a>
-                            <a class="btn" href="https://gelogabz.github.io/leavenothing-blog/" target="_blank" rel="noopener">Read the field journal<span class="visually-hidden"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
+                            <a class="btn" href="${JOURNAL}" target="_blank" rel="noopener">Read the field journal<span class="visually-hidden"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
                         </div>
                     </header>
 
@@ -73,214 +239,28 @@ window.PAGES["photography"] = {
                             </p>
                             <div class="notice-box__links">
                                 <a href="index.html">Back to the portfolio →</a>
-                                <a href="https://gelogabz.github.io/leavenothing-blog/photography/" target="_blank" rel="noopener">Photo archive<span class="visually-hidden"> (opens in a new tab)</span> →</a>
+                                <a href="${JOURNAL}photography/" target="_blank" rel="noopener">Photo archive<span class="visually-hidden"> (opens in a new tab)</span> →</a>
                             </div>
                         </div>
                     </aside>
                 </section>`,
 
-    `<section class="section" id="gallery">
+      `<section class="section" id="gallery">
                     <span class="section-num">01</span>
-                    <h2>Nine frames, one for each subject.</h2>
+                    <h2>Nine frames, nine subjects.</h2>
                     <p class="lede mb-5">
-                        One photograph per subject the journal covers: mountains,
-                        forest, coast, water, plants, people, built, churches,
-                        and sky. Tap any plate to open it full size.
+                        One photograph from each of nine of the journal's
+                        subjects: mountains, forest, coast, water, plants,
+                        people, built, churches, and sky. Tap any plate to open
+                        it full size.
                     </p>
 
                     <div class="plates-grid">
-                        <figure class="plate">
-                            <a class="plate__link" href="assets/photography/01-sea-of-clouds.jpg" data-lightbox="" data-caption="P. 01 — Sea of clouds · Mountains · 2017">
-                                <picture>
-                                    <source type="image/webp" srcset="
-                                            assets/photography/01-sea-of-clouds-800.webp  800w,
-                                            assets/photography/01-sea-of-clouds.webp     1600w
-                                        " sizes="(min-width: 960px) 30vw, (min-width: 620px) 45vw, 92vw">
-                                    <img src="assets/photography/01-sea-of-clouds-800.jpg" srcset="
-                                            assets/photography/01-sea-of-clouds-800.jpg  800w,
-                                            assets/photography/01-sea-of-clouds.jpg     1600w
-                                        " sizes="(min-width: 960px) 30vw, (min-width: 620px) 45vw, 92vw" width="1600" height="1200" alt="A ridge line rising out of a sea of clouds at dawn, with grass in the foreground." loading="eager" decoding="async">
-                                </picture>
-                            </a>
-                            <figcaption class="plate__caption">
-                                <span class="plate__num">P. 01</span>
-                                <span class="plate__title">Sea of clouds</span>
-                                <span class="plate__meta">Mountains · Philippines · 2017</span>
-                                <span class="plate__note">The reason for the 4 a.m. start.</span>
-                            </figcaption>
-                        </figure>
-
-                        <figure class="plate">
-                            <a class="plate__link" href="assets/photography/05-pines-in-fog.jpg" data-lightbox="" data-caption="P. 02 — Pines in fog · Forest · 2018">
-                                <picture>
-                                    <source type="image/webp" srcset="
-                                            assets/photography/05-pines-in-fog-800.webp  800w,
-                                            assets/photography/05-pines-in-fog.webp     1600w
-                                        " sizes="(min-width: 960px) 30vw, (min-width: 620px) 45vw, 92vw">
-                                    <img src="assets/photography/05-pines-in-fog-800.jpg" srcset="
-                                            assets/photography/05-pines-in-fog-800.jpg  800w,
-                                            assets/photography/05-pines-in-fog.jpg     1600w
-                                        " sizes="(min-width: 960px) 30vw, (min-width: 620px) 45vw, 92vw" width="1600" height="1200" alt="Pine trees emerging from fog above a grassy slope." loading="lazy" decoding="async">
-                                </picture>
-                            </a>
-                            <figcaption class="plate__caption">
-                                <span class="plate__num">P. 02</span>
-                                <span class="plate__title">Pines in fog</span>
-                                <span class="plate__meta">Forest · Philippines · 2018</span>
-                                <span class="plate__note">The mountain kept its own weather.</span>
-                            </figcaption>
-                        </figure>
-
-                        <figure class="plate">
-                            <a class="plate__link" href="assets/photography/06-terraces.jpg" data-lightbox="" data-caption="P. 03 — Terraces · People · 2018">
-                                <picture>
-                                    <source type="image/webp" srcset="
-                                            assets/photography/06-terraces-800.webp  800w,
-                                            assets/photography/06-terraces.webp     1600w
-                                        " sizes="(min-width: 960px) 30vw, (min-width: 620px) 45vw, 92vw">
-                                    <img src="assets/photography/06-terraces-800.jpg" srcset="
-                                            assets/photography/06-terraces-800.jpg  800w,
-                                            assets/photography/06-terraces.jpg     1600w
-                                        " sizes="(min-width: 960px) 30vw, (min-width: 620px) 45vw, 92vw" width="1600" height="1200" alt="Terraced fields stepping down a mountainside under a beam of morning light." loading="lazy" decoding="async">
-                                </picture>
-                            </a>
-                            <figcaption class="plate__caption">
-                                <span class="plate__num">P. 03</span>
-                                <span class="plate__title">Terraces</span>
-                                <span class="plate__meta">People · Philippines · 2018</span>
-                                <span class="plate__note">Morning light on the steps.</span>
-                            </figcaption>
-                        </figure>
-
-                        <figure class="plate">
-                            <a class="plate__link" href="assets/photography/08-crater-lake.jpg" data-lightbox="" data-caption="P. 04 — Crater lake · Water · 2018">
-                                <picture>
-                                    <source type="image/webp" srcset="
-                                            assets/photography/08-crater-lake-800.webp  600w,
-                                            assets/photography/08-crater-lake.webp     1200w
-                                        " sizes="(min-width: 960px) 30vw, (min-width: 620px) 45vw, 92vw">
-                                    <img src="assets/photography/08-crater-lake-800.jpg" srcset="
-                                            assets/photography/08-crater-lake-800.jpg  600w,
-                                            assets/photography/08-crater-lake.jpg     1200w
-                                        " sizes="(min-width: 960px) 30vw, (min-width: 620px) 45vw, 92vw" width="1200" height="1600" alt="A person sitting on a grassy slope above a green crater lake ringed by mountains." loading="lazy" decoding="async">
-                                </picture>
-                            </a>
-                            <figcaption class="plate__caption">
-                                <span class="plate__num">P. 04</span>
-                                <span class="plate__title">Crater lake</span>
-                                <span class="plate__meta">Water · Philippines · 2018</span>
-                                <span class="plate__note">A long way down, a longer way out.</span>
-                            </figcaption>
-                        </figure>
-
-                        <figure class="plate">
-                            <a class="plate__link" href="assets/photography/23-low-tide.jpg" data-lightbox="" data-caption="P. 05 — Low tide, last light · Coast · 2025">
-                                <picture>
-                                    <source type="image/webp" srcset="
-                                            assets/photography/23-low-tide-800.webp  800w,
-                                            assets/photography/23-low-tide.webp     1600w
-                                        " sizes="(min-width: 960px) 30vw, (min-width: 620px) 45vw, 92vw">
-                                    <img src="assets/photography/23-low-tide-800.jpg" srcset="
-                                            assets/photography/23-low-tide-800.jpg  800w,
-                                            assets/photography/23-low-tide.jpg     1600w
-                                        " sizes="(min-width: 960px) 30vw, (min-width: 620px) 45vw, 92vw" width="1600" height="1200" alt="The sun setting over a wide tidal flat, with dark clouds above and orange light reflected in the shallow water." loading="lazy" decoding="async">
-                                </picture>
-                            </a>
-                            <figcaption class="plate__caption">
-                                <span class="plate__num">P. 05</span>
-                                <span class="plate__title">Low tide, last light</span>
-                                <span class="plate__meta">Coast · Philippines · 2025</span>
-                                <span class="plate__note">The clouds did most of the work.</span>
-                            </figcaption>
-                        </figure>
-
-                        <figure class="plate">
-                            <a class="plate__link" href="assets/photography/27-rain-lilies.jpg" data-lightbox="" data-caption="P. 06 — Rain lilies · Plants · 2025">
-                                <picture>
-                                    <source type="image/webp" srcset="
-                                            assets/photography/27-rain-lilies-800.webp  600w,
-                                            assets/photography/27-rain-lilies.webp     1200w
-                                        " sizes="(min-width: 960px) 30vw, (min-width: 620px) 45vw, 92vw">
-                                    <img src="assets/photography/27-rain-lilies-800.jpg" srcset="
-                                            assets/photography/27-rain-lilies-800.jpg  600w,
-                                            assets/photography/27-rain-lilies.jpg     1200w
-                                        " sizes="(min-width: 960px) 30vw, (min-width: 620px) 45vw, 92vw" width="1200" height="1600" alt="A row of white rain lilies with yellow centers growing along a stone path." loading="lazy" decoding="async">
-                                </picture>
-                            </a>
-                            <figcaption class="plate__caption">
-                                <span class="plate__num">P. 06</span>
-                                <span class="plate__title">Rain lilies</span>
-                                <span class="plate__meta">Plants · Philippines · 2025</span>
-                                <span class="plate__note">A whole border of them, just off the path.</span>
-                            </figcaption>
-                        </figure>
-
-                        <figure class="plate">
-                            <a class="plate__link" href="assets/photography/28-sorsogon-capitol.jpg" data-lightbox="" data-caption="P. 07 — Sorsogon Sports Arena · Built · 2025">
-                                <picture>
-                                    <source type="image/webp" srcset="
-                                            assets/photography/28-sorsogon-capitol-800.webp  800w,
-                                            assets/photography/28-sorsogon-capitol.webp     1600w
-                                        " sizes="(min-width: 960px) 30vw, (min-width: 620px) 45vw, 92vw">
-                                    <img src="assets/photography/28-sorsogon-capitol-800.jpg" srcset="
-                                            assets/photography/28-sorsogon-capitol-800.jpg  800w,
-                                            assets/photography/28-sorsogon-capitol.jpg     1600w
-                                        " sizes="(min-width: 960px) 30vw, (min-width: 620px) 45vw, 92vw" width="1600" height="1200" alt="The curved facade of the Sorsogon Sports Arena, with arches and columns under heavy clouds." loading="lazy" decoding="async">
-                                </picture>
-                            </a>
-                            <figcaption class="plate__caption">
-                                <span class="plate__num">P. 07</span>
-                                <span class="plate__title">Sorsogon Sports Arena</span>
-                                <span class="plate__meta">Built · Philippines · 2025</span>
-                                <span class="plate__note">Suddenly nostalgic for Gladiator.</span>
-                            </figcaption>
-                        </figure>
-
-                        <figure class="plate">
-                            <a class="plate__link" href="assets/photography/34-branches-at-dusk.jpg" data-lightbox="" data-caption="P. 08 — Branches at dusk · Sky · 2026">
-                                <picture>
-                                    <source type="image/webp" srcset="
-                                            assets/photography/34-branches-at-dusk-800.webp  800w,
-                                            assets/photography/34-branches-at-dusk.webp     1600w
-                                        " sizes="(min-width: 960px) 30vw, (min-width: 620px) 45vw, 92vw">
-                                    <img src="assets/photography/34-branches-at-dusk-800.jpg" srcset="
-                                            assets/photography/34-branches-at-dusk-800.jpg  800w,
-                                            assets/photography/34-branches-at-dusk.jpg     1600w
-                                        " sizes="(min-width: 960px) 30vw, (min-width: 620px) 45vw, 92vw" width="1600" height="1200" alt="Dark branches silhouetted against a dusk sky, with pink and orange clouds behind them." loading="lazy" decoding="async">
-                                </picture>
-                            </a>
-                            <figcaption class="plate__caption">
-                                <span class="plate__num">P. 08</span>
-                                <span class="plate__title">Branches at dusk</span>
-                                <span class="plate__meta">Sky · Philippines · 2026</span>
-                                <span class="plate__note">The tree did the framing.</span>
-                            </figcaption>
-                        </figure>
-
-                        <figure class="plate">
-                            <a class="plate__link" href="assets/photography/40-daraga-church-mayon.jpg" data-lightbox="" data-caption="P. 09 — Daraga Church and Mayon · Churches · 2025">
-                                <picture>
-                                    <source type="image/webp" srcset="
-                                            assets/photography/40-daraga-church-mayon-800.webp  800w,
-                                            assets/photography/40-daraga-church-mayon.webp     1600w
-                                        " sizes="(min-width: 960px) 30vw, (min-width: 620px) 45vw, 92vw">
-                                    <img src="assets/photography/40-daraga-church-mayon-800.jpg" srcset="
-                                            assets/photography/40-daraga-church-mayon-800.jpg  800w,
-                                            assets/photography/40-daraga-church-mayon.jpg     1600w
-                                        " sizes="(min-width: 960px) 30vw, (min-width: 620px) 45vw, 92vw" width="1600" height="1200" alt="The dark volcanic-stone facade and bell tower of Daraga Church on the left, with Mayon volcano rising under heavy cloud on the right." loading="lazy" decoding="async">
-                                </picture>
-                            </a>
-                            <figcaption class="plate__caption">
-                                <span class="plate__num">P. 09</span>
-                                <span class="plate__title">Daraga Church and Mayon</span>
-                                <span class="plate__meta">Churches · Philippines · 2025</span>
-                                <span class="plate__note">Stone, and the mountain it was built under.</span>
-                            </figcaption>
-                        </figure>
+                        ${PLATES.map(plate).join("\n\n                        ")}
                     </div>
                 </section>`,
 
-    `<section class="section" id="journal">
+      `<section class="section" id="journal">
                     <span class="section-num">02</span>
                     <h2>The rest live in the field journal.</h2>
                     <p class="lede mb-4">
@@ -302,8 +282,9 @@ window.PAGES["photography"] = {
                                 deploy.
                             </p>
                             <p class="small muted">
-                                One-way for now. The journal is the photo and
-                                essay home; the portfolio is the work.
+                                The journal links back here from its footer.
+                                The journal is the photo and essay home; the
+                                portfolio is the work.
                             </p>
                         </div>
                         <div>
@@ -315,12 +296,12 @@ window.PAGES["photography"] = {
                                 <li class="pill">Resources</li>
                                 <li class="pill">RSS</li>
                             </ul>
-                            <a class="btn btn--primary mt-3" href="https://gelogabz.github.io/leavenothing-blog/" target="_blank" rel="noopener">Read the field journal<span class="visually-hidden"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
+                            <a class="btn btn--primary mt-3" href="${JOURNAL}" target="_blank" rel="noopener">Read the field journal<span class="visually-hidden"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
                         </div>
                     </div>
                 </section>`,
 
-    `<section class="section" id="notes">
+      `<section class="section" id="notes">
                     <span class="section-num">03</span>
                     <h2>The rest of the daylight.</h2>
                     <p class="lede mb-4">
@@ -392,7 +373,7 @@ window.PAGES["photography"] = {
                                     All photographs are mine. Taken in the
                                     Philippines between 2017 and 2026. The full
                                     archive lives in the
-                                    <a href="https://gelogabz.github.io/leavenothing-blog/photography/" target="_blank" rel="noopener">field journal<span class="visually-hidden"> (opens in a new tab)</span></a>.
+                                    <a href="${JOURNAL}photography/" target="_blank" rel="noopener">field journal<span class="visually-hidden"> (opens in a new tab)</span></a>.
                                 </p>
                             </div>
                             <div>
@@ -407,5 +388,6 @@ window.PAGES["photography"] = {
                         </div>
                     </div>
                 </section>`,
-  ],
-};
+    ],
+  };
+})();
