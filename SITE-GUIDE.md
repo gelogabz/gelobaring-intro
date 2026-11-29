@@ -489,11 +489,15 @@ GitHub Pages, no build required:
 3. Commit `index.html`, `case-studies.html`, `photography.html`, `robots.txt`, `sitemap.xml`,
    `css/`, `js/`, `assets/` (including `assets/video/`), `.gitignore`, `README.md`, and this
    guide. `package.json` and `tests/` are optional in production; commit them if you want the
-   checks to travel with the repo. Do **not** commit `video/`; it is the source project for the
-   clips and is already gitignored.
+   checks to travel with the repo. Do **not** commit `video/` (the HyperFrames source); it is
+   gitignored as `/video/`.
 4. **Do not** commit `SHOWCASE-BRIEFING.md`, `SHOWCASE-COMMENTS.md`, the `old/` folder, the
    parent workspace, `AGENTS.md` files, or `contexts/` directories. The `.gitignore`
-   already excludes `old/`, `showcase-comments.md`, `.DS_Store`, `*.pdf`, and `video/`.
+   already excludes `old/`, `showcase-comments.md`, `.DS_Store`, `*.pdf`, and `/video/`.
+
+   > **The `/video/` slash is load-bearing.** An unanchored `video/` pattern also matches
+   > `assets/video/`, which silently keeps the shipped clips out of the repo — they 404 on the
+   > live site while every local test still passes. `assets/video/` **must** be committed.
 
 The work pages use `assets/og-card.png` (1200×630). The picture desk uses
 `assets/og-photography.png` (1200×630), built from the sea-of-clouds plate. If you change a
