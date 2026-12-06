@@ -294,6 +294,54 @@
     );
   }
 
+  /* ---- 8. Code tabs (case studies) ----------------------------------- */
+  Array.prototype.forEach.call(
+    document.querySelectorAll("[data-code-tabs]"),
+    function (root) {
+      var tabs = Array.prototype.slice.call(
+        root.querySelectorAll('[role="tab"]'),
+      );
+      if (!tabs.length) return;
+
+      var panels = tabs.map(function (tab) {
+        return document.getElementById(tab.getAttribute("aria-controls"));
+      });
+
+      function select(index, moveFocus) {
+        tabs.forEach(function (tab, i) {
+          var active = i === index;
+          tab.setAttribute("aria-selected", active ? "true" : "false");
+          tab.tabIndex = active ? 0 : -1;
+          if (panels[i]) panels[i].hidden = !active;
+        });
+        if (moveFocus) tabs[index].focus();
+      }
+
+      tabs.forEach(function (tab, i) {
+        tab.addEventListener("click", function () {
+          select(i, false);
+        });
+        tab.addEventListener("keydown", function (event) {
+          var next = null;
+          if (event.key === "ArrowRight" || event.key === "ArrowDown") {
+            next = (i + 1) % tabs.length;
+          } else if (event.key === "ArrowLeft" || event.key === "ArrowUp") {
+            next = (i - 1 + tabs.length) % tabs.length;
+          } else if (event.key === "Home") {
+            next = 0;
+          } else if (event.key === "End") {
+            next = tabs.length - 1;
+          }
+          if (next === null) return;
+          event.preventDefault();
+          select(next, true);
+        });
+      });
+
+      select(0, false);
+    },
+  );
+
   /* ---- Boot ----------------------------------------------------------- */
   if (progress) {
     window.addEventListener("scroll", onScroll, { passive: true });

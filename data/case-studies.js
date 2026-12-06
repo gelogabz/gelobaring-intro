@@ -12,11 +12,11 @@ window.PAGES["case-studies"] = {
                     <header class="lead__main">
                         <h1 id="lead-headline">The work in detail.</h1>
                         <p class="hero-deck">
-                            Four knowledge-system projects from 2026, plus
-                            earlier help center, client site, and internal tool
-                            work. Each case covers the problem, what I built,
-                            the decisions behind it, and the limits of the
-                            evidence.
+                            Seven projects, from a knowledge-system reference to
+                            two full-stack applications and a grounded AI
+                            assistant. Each case covers the problem, what I
+                            built, the decisions behind it, and the limits of
+                            the evidence.
                         </p>
                         <p class="lead__byline">
                             <picture class="byline-avatar">
@@ -73,7 +73,7 @@ window.PAGES["case-studies"] = {
                         <div class="notice-box">
                             <p class="box-label">Scope</p>
                             <p>
-                                Four 2026 cases, earlier work, training, and the
+                                Seven cases, earlier work, training, and the
                                 evidence behind them.
                             </p>
                             <div class="notice-box__links">
@@ -86,31 +86,35 @@ window.PAGES["case-studies"] = {
 
     `<section class="section" id="problem">
                     <span class="section-num">01</span>
-                    <h2>The same concept, five different names.</h2>
+                    <h2>Complex work, badly documented.</h2>
 
                     <div class="measure">
                         <p class="lede">
-                            Cloud marketplaces are where software companies
-                            list, price, and sell through AWS, Microsoft,
-                            Google, Snowflake, and Oracle. The rules are
-                            contractual, regional, and different on every
-                            platform.
+                            The knowledge that runs a business is usually
+                            real, load-bearing, and scattered across six
+                            documentation sites, three internal docs, and one
+                            person who happens to know. I have spent eleven
+                            years making that knowledge legible, teachable,
+                            and current.
                         </p>
 
                         <p>
-                            A sales team has to answer questions like
-                            <em>“can this customer pay from their
-                                committed cloud spend?”</em>
-                            and
+                            The clearest example is cloud marketplaces. They
+                            are where software companies list, price, and
+                            sell through AWS, Microsoft, Google, Snowflake,
+                            and Oracle, and the rules are contractual,
+                            regional, and different on every platform. A
+                            sales team has to answer
+                            <em>“can this customer pay from their committed
+                                cloud spend?”</em>
+                            or
                             <em>“who authorizes a channel resale in
                                 EMEA?”</em>
-                            The answer is usually spread across six
-                            documentation sites, three internal docs, and one
-                            person who happens to know. The same concept is
-                            called a <strong>CPPO</strong> on AWS, an
+                            and the same concept is called a
+                            <strong>CPPO</strong> on AWS, an
                             <strong>MPO</strong> on Azure, and an
-                            <strong>MCPO</strong> on Google. Searching any of
-                            those acronyms returns marketing pages, not
+                            <strong>MCPO</strong> on Google. Searching any
+                            of those acronyms returns marketing pages, not
                             definitions.
                         </p>
                     </div>
@@ -162,22 +166,28 @@ window.PAGES["case-studies"] = {
                     </div>
 
                     <p class="muted small mt-3 measure-narrow">
-                        The gap was not a lack of documentation. It was the
-                        absence of <em>one place</em> where the vocabulary, the
-                        mechanics, and the next action lived together and stayed
-                        current.
+                        That is one instance of a pattern I keep meeting: a
+                        help center built for cases instead of readers, a
+                        curriculum that does not exist, an internal tool
+                        nobody maintains. The fix is never more
+                        documentation. It is <em>one place</em> where the
+                        vocabulary, the mechanics, and the next action live
+                        together and stay current.
                     </p>
                 </section>`,
 
     `<section class="section" id="system">
                     <div class="panel-dark">
                         <span class="section-num">02</span>
-                        <h2>How the 2026 system fits together.</h2>
+                        <h2>How the work fits together.</h2>
                         <p class="lede">
-                            I did not write a one-off handbook. I built a loop:
-                            capture what changed, decide what matters, publish
-                            it, and fold the durable parts back into a permanent
-                            reference.
+                            Most of what I build follows one loop: capture
+                            what changed, decide what matters, publish
+                            something a reader can act on, and fold the
+                            durable parts back into a permanent source. At
+                            Suger that loop ran as a content pipeline.
+                            Elsewhere it ran as a migration, a curriculum, or
+                            an application.
                         </p>
 
                         <ol class="flow" aria-label="Content pipeline: capture, score, review, publish">
@@ -290,45 +300,29 @@ window.PAGES["case-studies"] = {
                                 </li>
                             </ol>
                         </div>
+
+                        <p class="flow-note">
+                            Cases A–D are that system. Cases E–G are the same
+                            instinct applied elsewhere: a help center moved
+                            and rewritten, two applications built end to end,
+                            and an assistant that answers only from what it
+                            retrieved.
+                        </p>
                     </div>
                 </section>`,
 
     `<section class="section" id="work">
                     <span class="section-num">03</span>
-                    <h2>Four projects from the 2026 system.</h2>
+                    <h2>Seven projects, from a reference to a full-stack app.</h2>
                     <p class="lede mb-4">
-                        Each project solved a different problem for a different
-                        reader. Together they cover the path from “what
-                        does this word mean” to “what changed this
-                        month, what should I do about it, and how do I teach it
-                        to a new hire.”
+                        Four are the 2026 knowledge system: a reference, a
+                        briefing, a curriculum, and an AI content model. Three
+                        more show the rest of the range: a help center moved
+                        between platforms, two Laravel applications built end to
+                        end, and a grounded assistant that answers only from its
+                        sources.
                     </p>
 
-                    <ul class="outcomes" aria-label="Outputs">
-                        <li class="outcome">
-                            <b>One definition per term</b>
-                            <span>507 terms resolve to a canonical definition, an
-                                alias set, and a source URL. Not six
-                                documentation sites and a person who happens to
-                                know.</span>
-                        </li>
-                        <li class="outcome">
-                            <b>A seven-week path where none existed</b>
-                            <span>13 modules and 146 quiz questions sequence the
-                                domain from concepts to co-sell judgment.</span>
-                        </li>
-                        <li class="outcome">
-                            <b>Four errors caught before publication</b>
-                            <span>The verification pass stopped a bad CAGR
-                                figure, a press release from the wrong year, and
-                                two wrong product versions.</span>
-                        </li>
-                        <li class="outcome">
-                            <b>1,607 records protected</b>
-                            <span>A zero-parse guard now aborts the ingestion job
-                                instead of overwriting the archive.</span>
-                        </li>
-                    </ul>
 
                     <nav class="paths" aria-label="Jump to a case">
                         <p class="eyebrow">Jump to a case</p>
@@ -348,6 +342,18 @@ window.PAGES["case-studies"] = {
                             <li>
                                 <a href="#case-d">AI content model</a>
                                 <span>Case D · review gates and agent specs</span>
+                            </li>
+                            <li>
+                                <a href="#case-e">Full-stack applications</a>
+                                <span>Case E · Laravel, schema, and tests</span>
+                            </li>
+                            <li>
+                                <a href="#case-f">Help-center migration</a>
+                                <span>Case F · knowledge management</span>
+                            </li>
+                            <li>
+                                <a href="#case-g">Grounded assistant</a>
+                                <span>Case G · retrieval and citations</span>
                             </li>
                         </ul>
                     </nav>
@@ -383,8 +389,8 @@ window.PAGES["case-studies"] = {
                             </div>
                             <figcaption>
                                 <span class="case-video__text">
-                                    <b>Search, in motion.</b> A typo with no hyphen —
-                                    <code>privte offer</code> — finds no exact match, so the
+                                    <b>Search, in motion.</b> A typo with no hyphen
+                                    (<code>privte offer</code>) finds no exact match, so the
                                     subsequence fallback runs and lands on <b>Private
                                     Offer — AWS</b> anyway (<a href="#code-snippets">code ↓</a>).
                                     Ten-second loop, no sound.
@@ -450,7 +456,7 @@ window.PAGES["case-studies"] = {
                                 </section>
 
                                 <section class="block">
-                                    <h4>Key decisions</h4>
+                                    <h4>Decisions</h4>
                                     <p class="decision">
                                         <strong>No framework, no build.</strong>
                                         Vanilla ES modules and one CSS file. A
@@ -734,7 +740,7 @@ window.PAGES["case-studies"] = {
                                 </section>
 
                                 <section class="block">
-                                    <h4>Key decisions</h4>
+                                    <h4>Decisions</h4>
                                     <p class="decision">
                                         <strong>Topic-first, not
                                             platform-first.</strong>
@@ -924,7 +930,7 @@ window.PAGES["case-studies"] = {
                                 </section>
 
                                 <section class="block">
-                                    <h4>Key decisions</h4>
+                                    <h4>Decisions</h4>
                                     <p class="decision">
                                         <strong>Source map before prose.</strong>
                                         The first artifact was a two-column
@@ -1035,7 +1041,7 @@ window.PAGES["case-studies"] = {
                             <figcaption>
                                 <span class="case-video__text">
                                     <b>A run leaves a paper trail.</b> Six sources scanned,
-                                    72 entries fetched, five candidates kept — then every
+                                    72 entries fetched, five candidates kept, then every
                                     agent's reasoning is written down, because that is what
                                     the first gate reads. Ten-second loop, no sound.
                                 </span>
@@ -1117,7 +1123,7 @@ window.PAGES["case-studies"] = {
                                 </section>
 
                                 <section class="block">
-                                    <h4>Key decisions</h4>
+                                    <h4>Decisions</h4>
                                     <p class="decision">
                                         <strong>Review the reasoning first.</strong>
                                         Reviewing the reasoning report first
@@ -1188,79 +1194,555 @@ window.PAGES["case-studies"] = {
                             </aside>
                         </div>
                     </article>
+
+                    <!-- CASE E -->
+                    <article class="case" id="case-e" aria-labelledby="case-fullstack">
+                        <header class="case-head">
+                            <span class="case-kicker">Case E · Full-stack web development</span>
+                            <h3 id="case-fullstack">
+                                Two Laravel applications, built end to end.
+                            </h3>
+                            <p class="case-summary">
+                                A Japanese billing workspace and a dog-adoption platform.
+                                Server-rendered Laravel with Blade, a relational schema, PHP enums
+                                for every state, money handled as integers, and a test suite on
+                                each. No single-page app.
+                            </p>
+                            <ul class="pills">
+                                <li class="pill pill--accent">Laravel 13</li>
+                                <li class="pill">PHP 8.6</li>
+                                <li class="pill">Blade</li>
+                                <li class="pill">Tailwind 4</li>
+                                <li class="pill">SQLite</li>
+                            </ul>
+                        </header>
+
+                        <div class="case-grid">
+                            <div class="blocks">
+                                <section class="block">
+                                    <h4>Problem</h4>
+                                    <p>
+                                        The rest of this site shows front ends. The harder half of
+                                        the work lives behind a server: a schema, an auth
+                                        model, a state machine, and money that has to round
+                                        the same way twice. These two applications carry that half: one rebuilt
+                                        from a real internal tool, one rebuilt from a team capstone.
+                                    </p>
+                                </section>
+
+                                <section class="block">
+                                    <h4>What I built</h4>
+                                    <ul>
+                                        <li>
+                                            <strong>A billing workspace</strong> for a small web
+                                            studio: invoices and estimates with line items, clients
+                                            with lifetime totals, a dashboard for the month
+                                            (billed, collected, outstanding, overdue), and an A4
+                                            PDF for each document with an embedded Japanese serif
+                                            face.
+                                        </li>
+                                        <li>
+                                            <strong>A dog-adoption platform:</strong> searchable
+                                            listings, one application per adopter per dog, a foster
+                                            workspace that approves or declines, and a public
+                                            rehoming record for every dog placed.
+                                        </li>
+                                        <li>
+                                            <strong>State as types.</strong> Dog status
+                                            (<code>available → under review → adopted →
+                                            rehomed</code>) and application status are PHP enums,
+                                            not magic integers, so an illegal transition is caught
+                                            before it runs.
+                                        </li>
+                                        <li>
+                                            <strong>65 tests</strong> across the two apps
+                                            (PHPUnit), with Laravel Pint on both.
+                                        </li>
+                                    </ul>
+                                </section>
+
+                                <section class="block">
+                                    <h4>Decisions</h4>
+                                    <p class="decision">
+                                        <strong>Server-rendered, not a single-page app.</strong>
+                                        Blade and Tailwind, with Alpine only where a form needed
+                                        live arithmetic. Two apps with no shared client state did
+                                        not need a JavaScript framework, and the simpler stack is
+                                        easier to test and to hand over.
+                                    </p>
+                                    <p class="decision">
+                                        <strong>Money is an integer.</strong> Yen, in integers, with
+                                        tax computed server-side in one service class and mirrored
+                                        in the form, so the live preview never disagrees with the
+                                        saved record.
+                                    </p>
+                                    <p class="decision">
+                                        <strong>Approving one applicant closes the rest.</strong>
+                                        The cascade runs in a transaction: one approval marks the dog
+                                        adopted and closes every other pending application for it, so
+                                        two fosters can never promise the same dog twice.
+                                    </p>
+                                    <p class="decision">
+                                        <strong>Soft deletes keep the ledger.</strong> Deleting a
+                                        document never destroys it, and a deleted invoice keeps its
+                                        number reserved instead of letting the next one reuse it.
+                                    </p>
+                                </section>
+
+                                <section class="block">
+                                    <h4>Scope and limits</h4>
+                                    <p>
+                                        Both are portfolio rebuilds, not production deployments.
+                                        SQLite is the default database; nothing here is load-tested
+                                        or behind a CDN. The billing workspace is anonymized: the
+                                        original was an internal tool for a Japanese web studio, and
+                                        the screenshots use invented companies.
+                                    </p>
+                                    <p class="small muted mb-0">
+                                        <a href="#limits">See the full limits list ↓</a>
+                                    </p>
+                                </section>
+                            </div>
+
+                            <aside class="sidebar" aria-label="Project facts: Full-stack applications">
+                                <h4>At a glance</h4>
+                                <dl>
+                                    <dt>Role</dt>
+                                    <dd>Sole developer (2026 rebuilds)</dd>
+                                    <dt>Span</dt>
+                                    <dd>2026</dd>
+                                    <dt>Stack</dt>
+                                    <dd>Laravel 13, PHP 8.6, Blade, Tailwind 4, Alpine, SQLite</dd>
+                                    <dt>PDF</dt>
+                                    <dd>dompdf with a registered Japanese face</dd>
+                                    <dt>Tests</dt>
+                                    <dd>65 (PHPUnit), Pint</dd>
+                                    <dt>Deployed</dt>
+                                    <dd>No — local, seeded demo data</dd>
+                                </dl>
+                            </aside>
+                        </div>
+
+                        <div class="stack">
+                            <div class="grid-2">
+                                <figure>
+                        <div class="shot">
+                            <a class="shot__link" data-lightbox data-lightbox-group="case-e" href="assets/projects/billing-dashboard-1200.jpg">
+                                <picture>
+                                    <source srcset="
+                                            assets/projects/billing-dashboard-600.webp 600w,
+                                            assets/projects/billing-dashboard-1200.webp 1200w
+                                        " sizes="(min-width: 900px) 45vw, 100vw" type="image/webp">
+                                    <img src="assets/projects/billing-dashboard-1200.jpg" srcset="
+                                            assets/projects/billing-dashboard-600.jpg 600w,
+                                            assets/projects/billing-dashboard-1200.jpg 1200w
+                                        " sizes="(min-width: 900px) 45vw, 100vw" width="1200" height="1036" loading="lazy" decoding="async" alt="Billing dashboard with billed, collected, outstanding and overdue totals for the month, a twelve-month billing chart, an overdue queue, and an open estimate pipeline.">
+                                </picture>
+                            </a>
+                        </div>
+                        <figcaption>
+                            <b>The billing workspace.</b> Billed, collected, outstanding, and overdue for the month, a twelve-month chart, and an overdue queue.
+                        </figcaption>
+                    </figure>
+                                <figure>
+                        <div class="shot">
+                            <a class="shot__link" data-lightbox data-lightbox-group="case-e" href="assets/projects/billing-invoices-1200.jpg">
+                                <picture>
+                                    <source srcset="
+                                            assets/projects/billing-invoices-600.webp 600w,
+                                            assets/projects/billing-invoices-1200.webp 1200w
+                                        " sizes="(min-width: 900px) 45vw, 100vw" type="image/webp">
+                                    <img src="assets/projects/billing-invoices-1200.jpg" srcset="
+                                            assets/projects/billing-invoices-600.jpg 600w,
+                                            assets/projects/billing-invoices-1200.jpg 1200w
+                                        " sizes="(min-width: 900px) 45vw, 100vw" width="1200" height="1066" loading="lazy" decoding="async" alt="Invoice ledger with status and issue-month filters and a row per invoice showing client, number, amount, and status.">
+                                </picture>
+                            </a>
+                        </div>
+                        <figcaption>
+                            <b>Invoices.</b> Filter by status or issue month; mark paid; download the A4 PDF.
+                        </figcaption>
+                    </figure>
+                            </div>
+                            <div class="grid-2">
+                                <figure>
+                        <div class="shot">
+                            <a class="shot__link" data-lightbox data-lightbox-group="case-e" href="assets/projects/adoption-search-1200.jpg">
+                                <picture>
+                                    <source srcset="
+                                            assets/projects/adoption-search-600.webp 600w,
+                                            assets/projects/adoption-search-1200.webp 1200w
+                                        " sizes="(min-width: 900px) 45vw, 100vw" type="image/webp">
+                                    <img src="assets/projects/adoption-search-1200.jpg" srcset="
+                                            assets/projects/adoption-search-600.jpg 600w,
+                                            assets/projects/adoption-search-1200.jpg 1200w
+                                        " sizes="(min-width: 900px) 45vw, 100vw" width="1200" height="843" loading="lazy" decoding="async" alt="Adoption search page with filters for sex, size, and color and a grid of dog cards.">
+                                </picture>
+                            </a>
+                        </div>
+                        <figcaption>
+                            <b>Adoption search.</b> Filter by sex, size, color, or a text term; adopted and closed dogs drop out automatically.
+                        </figcaption>
+                    </figure>
+                                <figure>
+                        <div class="shot">
+                            <a class="shot__link" data-lightbox data-lightbox-group="case-e" href="assets/projects/adoption-detail-1200.jpg">
+                                <picture>
+                                    <source srcset="
+                                            assets/projects/adoption-detail-600.webp 600w,
+                                            assets/projects/adoption-detail-1200.webp 1200w
+                                        " sizes="(min-width: 900px) 45vw, 100vw" type="image/webp">
+                                    <img src="assets/projects/adoption-detail-1200.jpg" srcset="
+                                            assets/projects/adoption-detail-600.jpg 600w,
+                                            assets/projects/adoption-detail-1200.jpg 1200w
+                                        " sizes="(min-width: 900px) 45vw, 100vw" width="1200" height="843" loading="lazy" decoding="async" alt="A public dog profile showing breed, size, color, age, location, fee, the foster's profile, and other dogs from the same foster.">
+                                </picture>
+                            </a>
+                        </div>
+                        <figcaption>
+                            <b>A dog's profile.</b> The foster's details, the fee, and other dogs from the same foster.
+                        </figcaption>
+                    </figure>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- CASE F -->
+                    <article class="case" id="case-f" aria-labelledby="case-helpcenter">
+                        <header class="case-head">
+                            <span class="case-kicker">Case F · Knowledge management</span>
+                            <h3 id="case-helpcenter">
+                                Moving a help center without the customers noticing.
+                            </h3>
+                            <p class="case-summary">
+                                A live support knowledge base moved from Salesforce Knowledge to
+                                Intercom, every article rewritten rather than re-uploaded, and
+                                moved in reviewable steps so coverage never dropped.
+                            </p>
+                            <ul class="pills">
+                                <li class="pill pill--accent">Intercom</li>
+                                <li class="pill">Salesforce Knowledge</li>
+                                <li class="pill">Content migration</li>
+                                <li class="pill">Governance</li>
+                            </ul>
+                        </header>
+
+                        <div class="case-grid">
+                            <div class="blocks">
+                                <section class="block">
+                                    <h4>Problem</h4>
+                                    <p>
+                                        The help center had grown inside Salesforce Knowledge, which
+                                        was built for cases, not for reading. Articles were hard to
+                                        scan, search was weak, and the authoring model did not fit a
+                                        small team. The platform had to change, but the help
+                                        center is the surface customers hit the moment something
+                                        breaks, so a migration that went wrong would be the most
+                                        visible failure the team could ship.
+                                    </p>
+                                </section>
+
+                                <section class="block">
+                                    <h4>What I did</h4>
+                                    <ul>
+                                        <li>
+                                            <strong>Ran the platform before proposing to leave
+                                            it.</strong> I administered the Salesforce Knowledge base
+                                            first (permissions, article types, and the authoring
+                                            workflow), so the case for moving came from someone
+                                            who had run the current system, not from a wish for a new
+                                            one.
+                                        </li>
+                                        <li>
+                                            <strong>Rewrote rather than re-uploaded.</strong> Every
+                                            article was reworked to a consistent skeleton (why it
+                                            matters, the mechanics, the steps, a check) rather
+                                            than pasted across with the old structure intact.
+                                        </li>
+                                        <li>
+                                            <strong>Moved in reviewable steps.</strong> The work went
+                                            in ordered passes that could each be reviewed and rolled
+                                            back on their own, so the migration never depended on one
+                                            big cut-over.
+                                        </li>
+                                        <li>
+                                            <strong>Held the line on coverage.</strong> The goal was
+                                            that a customer never noticed the platform changed:
+                                            same answers, better structure, no gap in between.
+                                        </li>
+                                    </ul>
+                                </section>
+
+                                <section class="block">
+                                    <h4>Decisions</h4>
+                                    <p class="decision">
+                                        <strong>Measure before you move.</strong> The migration was
+                                        scoped by reading the whole corpus first, not by estimating
+                                        it, so the plan matched what was actually there.
+                                    </p>
+                                    <p class="decision">
+                                        <strong>The rewrite is the point.</strong> A like-for-like
+                                        platform swap would have carried the old problems across.
+                                        Treating the move as a rewrite is what made the help center
+                                        easier to read afterward.
+                                    </p>
+                                    <p class="decision">
+                                        <strong>Small, reversible steps.</strong> Content migrations
+                                        fail in the middle. Splitting the work into independently
+                                        reviewable passes is what kept a partial migration from
+                                        becoming a visible one.
+                                    </p>
+                                </section>
+
+                                <section class="block">
+                                    <h4>Scope and limits</h4>
+                                    <p>
+                                        This was staff work inside a company, so the detail here is
+                                        the public part: the platform move, the rewrite, and the
+                                        no-gap requirement. The employer is anonymized on this site.
+                                        The screenshot is the public help center as it stands.
+                                    </p>
+                                    <p class="small muted mb-0">
+                                        <a href="#limits">See the full limits list ↓</a>
+                                    </p>
+                                </section>
+                            </div>
+
+                            <aside class="sidebar" aria-label="Project facts: Help-center migration">
+                                <h4>At a glance</h4>
+                                <dl>
+                                    <dt>Role</dt>
+                                    <dd>Knowledge management specialist; Salesforce Knowledge admin</dd>
+                                    <dt>Span</dt>
+                                    <dd>Sep 2023 – Dec 2025</dd>
+                                    <dt>From</dt>
+                                    <dd>Salesforce Knowledge</dd>
+                                    <dt>To</dt>
+                                    <dd>Intercom Help Center</dd>
+                                    <dt>Content</dt>
+                                    <dd>Markdown, custom CSS/HTML</dd>
+                                    <dt>Constraint</dt>
+                                    <dd>Zero loss of customer-facing coverage</dd>
+                                </dl>
+                            </aside>
+                        </div>
+
+                        <div class="stack">
+                            <figure>
+                        <div class="shot">
+                            <a class="shot__link" data-lightbox data-lightbox-group="case-f" href="assets/projects/help-center-1200.jpg">
+                                <picture>
+                                    <source srcset="
+                                            assets/projects/help-center-600.webp 600w,
+                                            assets/projects/help-center-1200.webp 1200w
+                                        " sizes="(min-width: 900px) 45vw, 100vw" type="image/webp">
+                                    <img src="assets/projects/help-center-1200.jpg" srcset="
+                                            assets/projects/help-center-600.jpg 600w,
+                                            assets/projects/help-center-1200.jpg 1200w
+                                        " sizes="(min-width: 900px) 45vw, 100vw" width="1200" height="833" loading="lazy" decoding="async" alt="The public help center home page: a search field over a headline asking how the team can help, a getting-started row, and category cards for products and guides.">
+                                </picture>
+                            </a>
+                        </div>
+                        <figcaption>
+                            <b>The help center.</b> A search-first home page with getting-started paths and category cards, rebuilt on Intercom.
+                        </figcaption>
+                    </figure>
+                        </div>
+                    </article>
+
+                    <!-- CASE G -->
+                    <article class="case" id="case-g" aria-labelledby="case-bayan">
+                        <header class="case-head">
+                            <span class="case-kicker">Case G · AI operations</span>
+                            <h3 id="case-bayan">
+                                A grounded assistant that cites, or says it does not know.
+                            </h3>
+                            <p class="case-summary">
+                                Bayan answers questions about a public government services portal
+                                using only pages retrieved from a snapshot of the site, with a
+                                citation on every claim. Retrieval is hand-written BM25; the model
+                                never sees anything it was not given.
+                            </p>
+                            <ul class="pills">
+                                <li class="pill pill--accent">Python</li>
+                                <li class="pill">BM25 retrieval</li>
+                                <li class="pill">Grounded generation</li>
+                                <li class="pill">Citations</li>
+                            </ul>
+                        </header>
+
+                        <div class="case-grid">
+                            <div class="blocks">
+                                <section class="block">
+                                    <h4>Problem</h4>
+                                    <p>
+                                        The site it answers from is a client-rendered app with no
+                                        usable search. Pointing a model at public information is
+                                        risky in a specific way: it fills the gaps with plausible
+                                        fiction, which is the wrong failure for a government service,
+                                        where a wrong permit or a wrong office sends someone to the
+                                        wrong place.
+                                    </p>
+                                </section>
+
+                                <section class="block">
+                                    <h4>What I built</h4>
+                                    <ul>
+                                        <li>
+                                            <strong>Answers from the site, not the model.</strong>
+                                            Every reply is written from retrieved passages and carries
+                                            bracketed citations that link back to the source page.
+                                        </li>
+                                        <li>
+                                            <strong>A hand-written BM25 retriever.</strong> About
+                                            1,100 documents across two corpora (the site's
+                                            directory index and its rendered how-to guides),
+                                            ranked with BM25 and no retrieval dependency.
+                                        </li>
+                                        <li>
+                                            <strong>Says when it does not know.</strong> If the
+                                            snapshot holds no answer, it says so and points at the
+                                            nearest related service instead of inventing one.
+                                        </li>
+                                        <li>
+                                            <strong>Three backends, one path.</strong> OpenRouter
+                                            (free models, the default), a local Ollama model, or
+                                            Gemini's free tier, all through the OpenAI-compatible API.
+                                        </li>
+                                        <li>
+                                            <strong>Offline retrieval.</strong>
+                                            <code>--offline</code> prints the ranked passages without
+                                            calling a model, so the retriever can be inspected on its
+                                            own.
+                                        </li>
+                                    </ul>
+                                </section>
+
+                                <section class="block">
+                                    <h4>Decisions</h4>
+                                    <p class="decision">
+                                        <strong>Retrieval is deterministic and model-free.</strong>
+                                        The corpus is a committed snapshot, so the assistant runs with
+                                        no network access and gives the same answer twice. The model
+                                        only ever sees the passages that were retrieved, which
+                                        is what keeps the answers tied to the source.
+                                    </p>
+                                    <p class="decision">
+                                        <strong>A committed snapshot, not a live crawl.</strong>
+                                        Rendering the guides with a headless browser once and
+                                        committing the result makes the answers reproducible and the
+                                        tests hermetic.
+                                    </p>
+                                    <p class="decision">
+                                        <strong>Citations are a feature, not decoration.</strong>
+                                        Numbered chips that jump to the source list are what make a
+                                        grounded answer checkable at a glance.
+                                    </p>
+                                </section>
+
+                                <section class="block">
+                                    <h4>Scope and limits</h4>
+                                    <p>
+                                        Built out from a Boot.dev function-calling exercise into a
+                                        standalone tool: guided coursework at the start,
+                                        self-directed from there. The corpus is a point-in-time
+                                        snapshot, not a live feed, and the interface is a
+                                        single-purpose demo, not a production service.
+                                    </p>
+                                    <p class="small muted mb-0">
+                                        <a href="#limits">See the full limits list ↓</a>
+                                    </p>
+                                </section>
+                            </div>
+
+                            <aside class="sidebar" aria-label="Project facts: Grounded assistant">
+                                <h4>At a glance</h4>
+                                <dl>
+                                    <dt>Role</dt>
+                                    <dd>Sole developer</dd>
+                                    <dt>Span</dt>
+                                    <dd>2026</dd>
+                                    <dt>Stack</dt>
+                                    <dd>Python 3.11+, standard-library HTTP, openai SDK</dd>
+                                    <dt>Retrieval</dt>
+                                    <dd>Hand-written BM25, ~1,100 docs</dd>
+                                    <dt>Backends</dt>
+                                    <dd>OpenRouter, Ollama, Gemini</dd>
+                                    <dt>Tests</dt>
+                                    <dd>8 (pytest)</dd>
+                                </dl>
+                            </aside>
+                        </div>
+
+                        <div class="stack">
+                            <div class="grid-2">
+                                <figure>
+                        <div class="shot">
+                            <a class="shot__link" data-lightbox data-lightbox-group="case-g" href="assets/projects/bayan-ui-1200.jpg">
+                                <picture>
+                                    <source srcset="
+                                            assets/projects/bayan-ui-600.webp 600w,
+                                            assets/projects/bayan-ui-1200.webp 1200w
+                                        " sizes="(min-width: 900px) 45vw, 100vw" type="image/webp">
+                                    <img src="assets/projects/bayan-ui-1200.jpg" srcset="
+                                            assets/projects/bayan-ui-600.jpg 600w,
+                                            assets/projects/bayan-ui-1200.jpg 1200w
+                                        " sizes="(min-width: 900px) 45vw, 100vw" width="1200" height="1348" loading="lazy" decoding="async" alt="The Bayan web interface answering a question, with the answer text and a numbered list of source pages below it.">
+                                </picture>
+                            </a>
+                        </div>
+                        <figcaption>
+                            <b>The web interface.</b> A question answered from retrieved pages, with numbered citations that link to the source.
+                        </figcaption>
+                    </figure>
+                                <figure>
+                        <div class="shot">
+                            <a class="shot__link" data-lightbox data-lightbox-group="case-g" href="assets/projects/bayan-cli-1200.jpg">
+                                <picture>
+                                    <source srcset="
+                                            assets/projects/bayan-cli-600.webp 600w,
+                                            assets/projects/bayan-cli-1200.webp 1200w
+                                        " sizes="(min-width: 900px) 45vw, 100vw" type="image/webp">
+                                    <img src="assets/projects/bayan-cli-1200.jpg" srcset="
+                                            assets/projects/bayan-cli-600.jpg 600w,
+                                            assets/projects/bayan-cli-1200.jpg 1200w
+                                        " sizes="(min-width: 900px) 45vw, 100vw" width="1200" height="1984" loading="lazy" decoding="async" alt="The same assistant on the command line: the question, the ranked passages with their retrieval scores, then the answer.">
+                                </picture>
+                            </a>
+                        </div>
+                        <figcaption>
+                            <b>The same engine on the command line.</b> The ranked passages and their scores, then the grounded answer.
+                        </figcaption>
+                    </figure>
+                            </div>
+                        </div>
+                    </article>
                 </section>`,
 
     `<section class="section" id="earlier">
                     <span class="section-num">04</span>
                     <h2>
-                        Help center, internal tool, client sites, and side
-                        projects.
+                        Client sites, a study hub, and two builds.
                     </h2>
                     <p class="lede mb-4">
-                        Since 2015, I have worked in support, knowledge
-                        management, and web development. The work below covers a
-                        help center migration, an internal invoicing system, six
-                        client sites, a capstone, and three coursework builds.
+                        The help center migration, the Laravel applications, and
+                        the grounded assistant now have full case studies above.
+                        What is left here is the client work and the
+                        self-directed builds: six production sites, an AWS study
+                        hub, and two small Python programs.
                     </p>
 
                     <div class="divider-top">
-                        <h3 class="subhead">
-                            A help center, an internal tool, and six client
-                            sites.
-                        </h3>
-
-                        <div class="projects">
-                            <article class="project">
-                                <span class="case-kicker">Sep 2023 – Dec 2025 · Help center</span>
-                                <h4>HR SaaS Help Center</h4>
-                                <p>
-                                    A help center for an all-in-one HR SaaS
-                                    focused on restaurant teams, built on
-                                    Intercom’s Help Center product.
-                                    Content was migrated from Salesforce
-                                    Knowledge and structured in Markdown, with
-                                    custom CSS and HTML.
-                                </p>
-                                <ul class="pills">
-                                    <li class="pill">Intercom</li>
-                                    <li class="pill">Salesforce Knowledge</li>
-                                    <li class="pill">Markdown</li>
-                                    <li class="pill">CSS</li>
-                                    <li class="pill">HTML</li>
-                                </ul>
-                            </article>
-
-                            <article class="project">
-                                <span class="case-kicker">Apr – May 2023 · Internal tool</span>
-                                <h4>Internal Invoice System</h4>
-                                <p>
-                                    An internal invoicing system built with
-                                    Laravel 10 and PostgreSQL. I was senior
-                                    developer and main front-end developer,
-                                    covering the interface, the PHP application,
-                                    and the database. Internal use only.
-                                </p>
-                                <ul class="pills">
-                                    <li class="pill">Laravel 10</li>
-                                    <li class="pill">PHP</li>
-                                    <li class="pill">PostgreSQL</li>
-                                    <li class="pill">jQuery</li>
-                                    <li class="pill">HTML/CSS</li>
-                                </ul>
-                            </article>
-                        </div>
-
-                        <h3 class="subhead mt-5">Client sites, 2023</h3>
+                        <h3 class="subhead">Client sites, 2023</h3>
                         <p class="small muted">
                             Six production sites in five months, each built or
-                            rebuilt to a client brief. The work was mostly HTML,
-                            CSS, JavaScript, and jQuery, with PHP and Bootstrap
-                            where the project needed them. Links open the live
-                            sites.
+                            rebuilt to a client brief. Mostly HTML, CSS,
+                            JavaScript, and jQuery, with PHP and Bootstrap where
+                            the project needed them. Links open the live sites.
                         </p>
 
                         <div class="site-grid">
-                            <article class="site">
+<article class="site">
                                 <figure class="site__shot">
                                     <a class="shot__link" data-lightbox data-lightbox-group="sites" href="assets/sites/hyeg-400.jpg">
                                         <picture>
@@ -1287,8 +1769,7 @@ window.PAGES["case-studies"] = {
                                 <a href="https://www.hyeg.jp/" target="_blank" rel="noopener">Visit HYEG<span class="visually-hidden"> (opens in a new tab)</span>
                                     <span aria-hidden="true">↗</span></a>
                             </article>
-
-                            <article class="site">
+<article class="site">
                                 <figure class="site__shot">
                                     <a class="shot__link" data-lightbox data-lightbox-group="sites" href="assets/sites/lifesuppo-400.jpg">
                                         <picture>
@@ -1316,8 +1797,7 @@ window.PAGES["case-studies"] = {
                                 <a href="https://www.lifesuppo.jp/" target="_blank" rel="noopener">Visit Lifesuppo<span class="visually-hidden"> (opens in a new tab)</span>
                                     <span aria-hidden="true">↗</span></a>
                             </article>
-
-                            <article class="site">
+<article class="site">
                                 <figure class="site__shot">
                                     <a class="shot__link" data-lightbox data-lightbox-group="sites" href="assets/sites/maedachiro-400.jpg">
                                         <picture>
@@ -1344,8 +1824,7 @@ window.PAGES["case-studies"] = {
                                 <a href="https://www.maedachiro.com/" target="_blank" rel="noopener">Visit Maedachiro<span class="visually-hidden"> (opens in a new tab)</span>
                                     <span aria-hidden="true">↗</span></a>
                             </article>
-
-                            <article class="site">
+<article class="site">
                                 <figure class="site__shot">
                                     <a class="shot__link" data-lightbox data-lightbox-group="sites" href="assets/sites/morinosion-400.jpg">
                                         <picture>
@@ -1372,8 +1851,7 @@ window.PAGES["case-studies"] = {
                                 <a href="https://www.morinosion.com/" target="_blank" rel="noopener">Visit Morinosion<span class="visually-hidden"> (opens in a new tab)</span>
                                     <span aria-hidden="true">↗</span></a>
                             </article>
-
-                            <article class="site">
+<article class="site">
                                 <figure class="site__shot">
                                     <a class="shot__link" data-lightbox data-lightbox-group="sites" href="assets/sites/aladdin-400.jpg">
                                         <picture>
@@ -1400,8 +1878,7 @@ window.PAGES["case-studies"] = {
                                 <a href="https://www.esthe-aladdin.jp/" target="_blank" rel="noopener">Visit Aladdin<span class="visually-hidden"> (opens in a new tab)</span>
                                     <span aria-hidden="true">↗</span></a>
                             </article>
-
-                            <article class="site">
+<article class="site">
                                 <figure class="site__shot">
                                     <a class="shot__link" data-lightbox data-lightbox-group="sites" href="assets/sites/hanamizuki-400.jpg">
                                         <picture>
@@ -1432,37 +1909,29 @@ window.PAGES["case-studies"] = {
                     </div>
 
                     <div class="divider-top">
-                        <h3 class="subhead">
-                            A capstone and an independent course.
-                        </h3>
-                        <div class="projects">
+                        <h3 class="subhead">A study hub and two builds.</h3>
+                        <p class="small muted">
+                            A self-directed AWS course hub, and two guided Python
+                            projects from Boot.dev, each rebuilt into
+                            something small and complete.
+                        </p>
+                        <div class="projects projects--3">
                             <article class="project">
-                                <span class="case-kicker">2023 · KodeGo WD20P capstone</span>
-                                <h4>Furlinks adoption platform</h4>
-                                <p>
-                                    A Laravel 9 dog-adoption platform:
-                                    searchable dog profiles, adoption
-                                    applications with status tracking, adoption
-                                    records, user profiles, authentication, and
-                                    private pages for posted and rehomed dogs.
-                                    Six-person team; Best Capstone Project.
-                                </p>
-                                <ul class="pills">
-                                    <li class="pill">Laravel</li>
-                                    <li class="pill">PHP</li>
-                                    <li class="pill">MySQL</li>
-                                </ul>
-                            </article>
-
-                            <article class="project">
+                                <figure class="project__shot">
+                                    <a class="shot__link" data-lightbox data-lightbox-group="earlier" href="assets/projects/aws-study-hub-1200.jpg">
+                                        <picture>
+                                            <source srcset="assets/projects/aws-study-hub-600.webp 600w, assets/projects/aws-study-hub-1200.webp 1200w" sizes="(min-width: 980px) 30vw, (min-width: 760px) 45vw, 92vw" type="image/webp">
+                                            <img src="assets/projects/aws-study-hub-1200.jpg" srcset="assets/projects/aws-study-hub-600.jpg 600w, assets/projects/aws-study-hub-1200.jpg 1200w" sizes="(min-width: 980px) 30vw, (min-width: 760px) 45vw, 92vw" width="1200" height="833" loading="lazy" decoding="async" alt="The AWS CLF-C02 study hub: a single-page course with a domain index and lesson links.">
+                                        </picture>
+                                    </a>
+                                </figure>
                                 <span class="case-kicker">2026 · Self-directed course</span>
                                 <h4>AWS exam prep course</h4>
                                 <p>
                                     23 lessons across four exam domains,
-                                    weighted to the official blueprint. Built
-                                    with a single-file study hub, a 40-entry
-                                    dated corrections register, three flagged
-                                    content gaps, and an explicit
+                                    weighted to the official blueprint, in a
+                                    single-file study hub, with a 40-entry
+                                    dated corrections register and an explicit
                                     in-scope/out-of-scope service audit. Built
                                     in ten days.
                                 </p>
@@ -1471,44 +1940,25 @@ window.PAGES["case-studies"] = {
                                     <li class="pill">AWS</li>
                                 </ul>
                             </article>
-                        </div>
-                    </div>
-
-                    <div class="divider-top">
-                        <h3 class="subhead">Three coursework builds.</h3>
-                        <p class="small muted">
-                            Guided Python projects from Boot.dev. Each one is a
-                            small, complete program rather than a snippet: a
-                            tool-calling chatbot, an arcade game, and a
-                            command-line text analyzer.
-                        </p>
-                        <div class="projects projects--3">
-                            <article class="project">
-                                <span class="case-kicker">2026 · Boot.dev</span>
-                                <h4>AI Bot</h4>
-                                <p>
-                                    A command-line chatbot using Gemini 2.5
-                                    Flash. Function calling lets it list, read,
-                                    write, and run Python files inside a
-                                    sandboxed working directory. Multi-turn
-                                    history, token accounting, and a verbose
-                                    trace.
-                                </p>
-                                <ul class="pills">
-                                    <li class="pill">Python</li>
-                                    <li class="pill">Gemini API</li>
-                                </ul>
-                            </article>
 
                             <article class="project">
+                                <figure class="project__shot">
+                                    <a class="shot__link" data-lightbox data-lightbox-group="earlier" href="assets/projects/deep-field-gameplay-1200.jpg">
+                                        <picture>
+                                            <source srcset="assets/projects/deep-field-gameplay-600.webp 600w, assets/projects/deep-field-gameplay-1200.webp 1200w" sizes="(min-width: 980px) 30vw, (min-width: 760px) 45vw, 92vw" type="image/webp">
+                                            <img src="assets/projects/deep-field-gameplay-1200.jpg" srcset="assets/projects/deep-field-gameplay-600.jpg 600w, assets/projects/deep-field-gameplay-1200.jpg 1200w" sizes="(min-width: 980px) 30vw, (min-width: 760px) 45vw, 92vw" width="1200" height="675" loading="lazy" decoding="async" alt="Deep Field, a vector Asteroids game: a line-art ship and drifting asteroids drawn on a graded deep-space background with a score readout.">
+                                        </picture>
+                                    </a>
+                                </figure>
                                 <span class="case-kicker">2026 · Boot.dev</span>
                                 <h4>Asteroids</h4>
                                 <p>
-                                    A Pygame arcade game: player movement and
-                                    rotation, a spawning asteroid field,
-                                    shooting with a cooldown, collision
-                                    detection, and asteroids that split into
-                                    smaller pieces when hit.
+                                    A Pygame arcade game: momentum and drag,
+                                    waves that speed up, rocks that split into
+                                    smaller and faster pieces, lives with a
+                                    respawn shield, particle debris, and a
+                                    persistent best score. Runs on the desktop
+                                    and in the browser from one codebase.
                                 </p>
                                 <ul class="pills">
                                     <li class="pill">Python</li>
@@ -1517,13 +1967,23 @@ window.PAGES["case-studies"] = {
                             </article>
 
                             <article class="project">
+                                <figure class="project__shot">
+                                    <a class="shot__link" data-lightbox data-lightbox-group="earlier" href="assets/projects/bookbot-report-1200.jpg">
+                                        <picture>
+                                            <source srcset="assets/projects/bookbot-report-600.webp 600w, assets/projects/bookbot-report-1200.webp 1200w" sizes="(min-width: 980px) 30vw, (min-width: 760px) 45vw, 92vw" type="image/webp">
+                                            <img src="assets/projects/bookbot-report-1200.jpg" srcset="assets/projects/bookbot-report-600.jpg 600w, assets/projects/bookbot-report-1200.jpg 1200w" sizes="(min-width: 980px) 30vw, (min-width: 760px) 45vw, 92vw" width="1200" height="923" loading="lazy" decoding="async" alt="A terminal reading report for Pride and Prejudice: word count, letter frequency drawn as horizontal bars, and the most common words ranked.">
+                                        </picture>
+                                    </a>
+                                </figure>
                                 <span class="case-kicker">2025 · Boot.dev</span>
                                 <h4>BookBot</h4>
                                 <p>
                                     A command-line text analyzer. It reads a
                                     book file, counts the words, then ranks
-                                    character frequency and prints an
-                                    alphabetical report.
+                                    letter frequency and the most common words,
+                                    drawn as bars scaled to the largest value.
+                                    Standard library only; plain text so it
+                                    pipes.
                                 </p>
                                 <ul class="pills">
                                     <li class="pill">Python</li>
@@ -1602,38 +2062,42 @@ window.PAGES["case-studies"] = {
 
     `<section class="section" id="engineering">
                     <span class="section-num">06</span>
-                    <h2>How the sites are built.</h2>
+                    <h2>How the work is built.</h2>
                     <p class="lede">
                         The reference and briefing sites are static: no
-                        framework, no bundler, and no server. That was a
-                        deliberate trade. Less abstraction to maintain, at the
-                        cost of hand-rolling the parts a framework would give
-                        you.
+                        framework, no bundler, no server. The Laravel
+                        applications and the Python assistant take the other
+                        path: a real runtime, a schema, and tests. Same
+                        instinct either way: solve the problem in the smallest
+                        surface that works, and derive state instead of
+                        duplicating it.
                     </p>
 
                     <div class="case-grid mt-5">
                         <div class="blocks">
                             <section class="block">
-                                <h3>Data is the source of truth</h3>
+                                <h3>Derive, don’t duplicate</h3>
                                 <p>
-                                    Terms, paths, and walkthroughs are plain JS
-                                    modules with a documented schema. Rendering
-                                    derives from data: comparison groups, tag
-                                    colors, and section ordering are computed,
-                                    not duplicated. Term difficulty is assigned
-                                    per term against a rubric.
+                                    Terms, paths, and case content live in plain
+                                    data modules; the applications keep state in
+                                    the database with typed enums. Rendering and
+                                    behavior are computed from that source (comparison
+                                    groups, tag colors, chip styles, and document
+                                    totals), so one change flows to
+                                    every surface that reads it.
                                 </p>
                             </section>
                             <section class="block">
-                                <h3>Search degrades gracefully</h3>
+                                <h3>Solve it in the smallest surface</h3>
                                 <p>
-                                    Exact substring matching runs first. When it
-                                    returns nothing, a subsequence scorer takes
-                                    over, weighting term names three times
-                                    higher than body text. So
-                                    <em>“cppp”</em> still finds
-                                    <em>CPPO</em> without a search index or a
-                                    dependency.
+                                    Exact substring search runs first; a
+                                    subsequence scorer backs it up, so
+                                    <em>“cppp”</em> still finds <em>CPPO</em>
+                                    with no search index and no dependency. The
+                                    assistant ranks its corpus with hand-written
+                                    BM25 rather than an embeddings service. Both
+                                    reach for the smallest tool that does the
+                                    job.
                                 </p>
                             </section>
                             <section class="block">
@@ -1642,22 +2106,24 @@ window.PAGES["case-studies"] = {
                                     Keyboard-operable cards, focus trapping in
                                     modals, <code>aria-live</code> regions for
                                     filtered results, 44px touch targets, skip
-                                    links, and a documented contrast floor. Some
-                                    of it is imperfect (see
+                                    links, a code viewer that works from the
+                                    keyboard, and a documented contrast floor.
+                                    Some of it is imperfect (see
                                     <a href="#limits">Limits</a>), but it was
                                     designed in, not bolted on.
                                 </p>
                             </section>
                             <section class="block">
-                                <h3>Failure modes are explicit</h3>
+                                <h3>Make failure modes explicit</h3>
                                 <p>
-                                    The ingestion script aborts instead of
+                                    The ingestion job aborts instead of
                                     overwriting the archive when a source parses
-                                    to zero entries. That guard was added after
-                                    a near-miss that would have deleted 1,607
-                                    records. Per-source merge semantics exist
-                                    because “replace” was silently
-                                    dropping posts.
+                                    to zero entries, a guard added after a
+                                    near-miss that would have deleted 1,607
+                                    records. The adoption cascade runs in one
+                                    transaction, so two fosters cannot promise
+                                    the same dog twice. An illegal state change
+                                    is a type error, not a bad row.
                                 </p>
                             </section>
                         </div>
@@ -1665,28 +2131,42 @@ window.PAGES["case-studies"] = {
                         <aside class="sidebar" aria-label="Stack summary">
                             <h3>Stack</h3>
                             <dl>
-                                <dt>Runtime</dt>
-                                <dd>Browser, ES modules</dd>
-                                <dt>Styling</dt>
-                                <dd>Hand-written CSS, custom properties</dd>
+                                <dt>Static sites</dt>
+                                <dd>Browser ES modules, hand-written CSS, no build</dd>
+                                <dt>Applications</dt>
+                                <dd>Laravel 13, Blade, SQLite, Vite</dd>
+                                <dt>Assistant</dt>
+                                <dd>Python, standard-library HTTP</dd>
                                 <dt>Data</dt>
-                                <dd>JS modules + CSV mirrors</dd>
+                                <dd>JS modules + CSV mirrors; SQLite</dd>
                                 <dt>Automation</dt>
-                                <dd>Node script, GitHub Actions cron</dd>
+                                <dd>Node scripts, GitHub Actions cron</dd>
+                                <dt>Tests</dt>
+                                <dd>PHPUnit, pytest, Playwright</dd>
                                 <dt>Hosting</dt>
                                 <dd>GitHub Pages</dd>
-                                <dt>Build</dt>
-                                <dd>None</dd>
                             </dl>
                         </aside>
                     </div>
 
-                    <figure class="code-wrap" id="code-snippets">
-                        <figcaption class="code-head">
-                            <span>app/search.js — subsequence scoring</span>
-                            <span>vanilla JS, no dependencies</span>
-                        </figcaption>
-                        <pre tabindex="0" aria-label="Code sample: subsequence scoring"><code><span class="c-com">// Subsequence fuzzy match — returns a score &gt; 0 if all query chars appear
+                    <div class="code-tabs" id="code-snippets" data-code-tabs>
+                        <div class="code-tabs__list" role="tablist" aria-label="Code samples">
+                                <button class="code-tabs__tab" type="button" role="tab" id="tab-code-fuzzy-search" aria-controls="panel-code-fuzzy-search" aria-selected="true" tabindex="0">Fuzzy search</button>
+                                <button class="code-tabs__tab" type="button" role="tab" id="tab-code-alias-graph" aria-controls="panel-code-alias-graph" aria-selected="false" tabindex="-1">Alias graph</button>
+                                <button class="code-tabs__tab" type="button" role="tab" id="tab-code-state-as-an-enum" aria-controls="panel-code-state-as-an-enum" aria-selected="false" tabindex="-1">State as an enum</button>
+                                <button class="code-tabs__tab" type="button" role="tab" id="tab-code-approval-cascade" aria-controls="panel-code-approval-cascade" aria-selected="false" tabindex="-1">Approval cascade</button>
+                                <button class="code-tabs__tab" type="button" role="tab" id="tab-code-money-in-integers" aria-controls="panel-code-money-in-integers" aria-selected="false" tabindex="-1">Money in integers</button>
+                                <button class="code-tabs__tab" type="button" role="tab" id="tab-code-bm25-retriever" aria-controls="panel-code-bm25-retriever" aria-selected="false" tabindex="-1">BM25 retriever</button>
+                                <button class="code-tabs__tab" type="button" role="tab" id="tab-code-grounded-prompt" aria-controls="panel-code-grounded-prompt" aria-selected="false" tabindex="-1">Grounded prompt</button>
+                        </div>
+                        <div class="code-tabs__panels">
+                            <div class="code-tabs__panel" role="tabpanel" id="panel-code-fuzzy-search" aria-labelledby="tab-code-fuzzy-search">
+                                <figure class="code-wrap">
+                                    <figcaption class="code-head">
+                                        <span>app/search.js — subsequence scoring</span>
+                                        <span>vanilla JS, no dependencies</span>
+                                    </figcaption>
+                                    <pre tabindex="0" aria-label="Code sample: Fuzzy search"><code><span class="c-com">// Subsequence fuzzy match — returns a score &gt; 0 if all query chars appear
 // in order within text, rewarding consecutive runs. Returns 0 on no match.</span>
 <span class="c-key">function</span> <span class="c-fn">fuzzyScore</span>(text, query) {
   <span class="c-key">if</span> (!text) <span class="c-key">return</span> 0;
@@ -1705,15 +2185,15 @@ window.PAGES["case-studies"] = {
   }
   <span class="c-key">return</span> qi === q.length ? score : 0;
 }</code></pre>
-                    </figure>
-
-                    <figure class="code-wrap">
-                        <figcaption class="code-head">
-                            <span>app/compare-data.js — alias-graph derivation
-                                (excerpt)</span>
-                            <span>union-find, no second mapping table</span>
-                        </figcaption>
-                        <pre tabindex="0" aria-label="Code sample: alias-graph derivation"><code><span class="c-com">// Union-find: each term starts in its own set; union() merges sets.</span>
+                                </figure>
+                            </div>
+                            <div class="code-tabs__panel" role="tabpanel" id="panel-code-alias-graph" aria-labelledby="tab-code-alias-graph" hidden>
+                                <figure class="code-wrap">
+                                    <figcaption class="code-head">
+                                        <span>app/compare-data.js — alias-graph derivation</span>
+                                        <span>union-find, no second mapping table</span>
+                                    </figcaption>
+                                    <pre tabindex="0" aria-label="Code sample: Alias graph"><code><span class="c-com">// Union-find: each term starts in its own set; union() merges sets.</span>
 <span class="c-key">function</span> <span class="c-fn">find</span>(x) {
   <span class="c-key">if</span> (!(x <span class="c-key">in</span> parent)) <span class="c-key">return</span> x;
   <span class="c-key">if</span> (parent[x] === x) <span class="c-key">return</span> x;
@@ -1736,23 +2216,157 @@ allComparableTerms.forEach((t) =&gt; {
   }
 });
 
-<span class="c-com">// Passes 3–4 (not shown): platform-prefixed mappings and explicit \`group\` values.</span>
 <span class="c-com">// Rows are the connected components spanning 2+ platforms.</span>
 <span class="c-key">export const</span> rows = Object.values(groups)
   .filter((g) =&gt; Object.keys(g).length &gt;= <span class="c-str">2</span>)
   .sort((a, b) =&gt; <span class="c-fn">conceptLabel</span>(a).localeCompare(<span class="c-fn">conceptLabel</span>(b)));</code></pre>
-                    </figure>
+                                </figure>
+                            </div>
+                            <div class="code-tabs__panel" role="tabpanel" id="panel-code-state-as-an-enum" aria-labelledby="tab-code-state-as-an-enum" hidden>
+                                <figure class="code-wrap">
+                                    <figcaption class="code-head">
+                                        <span>app/Enums/DogStatus.php — a dog's lifecycle</span>
+                                        <span>Laravel · PHP 8.6 enums, not magic integers</span>
+                                    </figcaption>
+                                    <pre tabindex="0" aria-label="Code sample: State as an enum"><code><span class="c-com">// An illegal transition is a type error, not a row with the wrong number.</span>
+<span class="c-key">enum</span> DogStatus: <span class="c-key">string</span>
+{
+    <span class="c-key">case</span> Available = <span class="c-str">'available'</span>;
+    <span class="c-key">case</span> UnderReview = <span class="c-str">'under_review'</span>;
+    <span class="c-key">case</span> Adopted = <span class="c-str">'adopted'</span>;
+    <span class="c-key">case</span> Rehomed = <span class="c-str">'rehomed'</span>;
+    <span class="c-key">case</span> Closed = <span class="c-str">'closed'</span>;
+
+    <span class="c-com">/** Chip style used on the kennel card. */</span>
+    <span class="c-key">public function</span> <span class="c-fn">chip</span>(): <span class="c-key">string</span>
+    {
+        <span class="c-key">return</span> <span class="c-key">match</span> ($this) {
+            <span class="c-key">self</span>::Available =&gt; <span class="c-str">'chip-available'</span>,
+            <span class="c-key">self</span>::UnderReview =&gt; <span class="c-str">'chip-review'</span>,
+            <span class="c-key">self</span>::Adopted, <span class="c-key">self</span>::Rehomed, <span class="c-key">self</span>::Closed =&gt; <span class="c-str">'chip-done'</span>,
+        };
+    }
+}</code></pre>
+                                </figure>
+                            </div>
+                            <div class="code-tabs__panel" role="tabpanel" id="panel-code-approval-cascade" aria-labelledby="tab-code-approval-cascade" hidden>
+                                <figure class="code-wrap">
+                                    <figcaption class="code-head">
+                                        <span>app/Actions/ApproveApplication.php — one approval, one dog</span>
+                                        <span>a transaction closes every rival application</span>
+                                    </figcaption>
+                                    <pre tabindex="0" aria-label="Code sample: Approval cascade"><code><span class="c-com">// Approve one application: the dog is claimed, and every other pending
+// application for the same dog is closed — in a single transaction.</span>
+<span class="c-key">public function</span> <span class="c-fn">handle</span>(Application $application): <span class="c-key">void</span>
+{
+    DB::<span class="c-fn">transaction</span>(<span class="c-key">function</span> () <span class="c-key">use</span> ($application) {
+        $application-&gt;<span class="c-fn">update</span>([<span class="c-str">'status'</span> =&gt; ApplicationStatus::Approved]);
+
+        $application-&gt;dog-&gt;<span class="c-fn">applications</span>()
+            -&gt;<span class="c-fn">whereKeyNot</span>($application-&gt;<span class="c-fn">getKey</span>())
+            -&gt;<span class="c-fn">where</span>(<span class="c-str">'status'</span>, ApplicationStatus::Pending)
+            -&gt;<span class="c-fn">update</span>([<span class="c-str">'status'</span> =&gt; ApplicationStatus::Closed]);
+
+        $application-&gt;dog-&gt;<span class="c-fn">update</span>([<span class="c-str">'status'</span> =&gt; DogStatus::Adopted]);
+    });
+}</code></pre>
+                                </figure>
+                            </div>
+                            <div class="code-tabs__panel" role="tabpanel" id="panel-code-money-in-integers" aria-labelledby="tab-code-money-in-integers" hidden>
+                                <figure class="code-wrap">
+                                    <figcaption class="code-head">
+                                        <span>app/Services/BillingCalculator.php — tax, server-side</span>
+                                        <span>yen as integers; the form mirrors the same maths</span>
+                                    </figcaption>
+                                    <pre tabindex="0" aria-label="Code sample: Money in integers"><code><span class="c-com">// One place computes tax, so the live preview can never disagree with the
+// saved invoice. Integer yen throughout — no floats in the ledger.</span>
+<span class="c-key">public static function</span> <span class="c-fn">totals</span>(<span class="c-key">array</span> $lines, TaxMode $taxMode, <span class="c-key">int</span> $taxRate): <span class="c-key">array</span>
+{
+    $subtotal = <span class="c-fn">array_reduce</span>(
+        $lines,
+        <span class="c-key">fn</span> (<span class="c-key">int</span> $carry, <span class="c-key">array</span> $line): <span class="c-key">int</span> =&gt;
+            $carry + <span class="c-key">self</span>::<span class="c-fn">lineAmount</span>($line[<span class="c-str">'quantity'</span>], (<span class="c-key">int</span>) $line[<span class="c-str">'unit_price'</span>]),
+        <span class="c-str">0</span>,
+    );
+
+    <span class="c-key">if</span> ($taxMode === TaxMode::Inclusive) {
+        $tax = (<span class="c-key">int</span>) <span class="c-fn">floor</span>($subtotal * $taxRate / (<span class="c-str">100</span> + $taxRate));
+
+        <span class="c-key">return</span> [<span class="c-str">'subtotal'</span> =&gt; $subtotal, <span class="c-str">'tax'</span> =&gt; $tax, <span class="c-str">'total'</span> =&gt; $subtotal];
+    }
+
+    $tax = (<span class="c-key">int</span>) <span class="c-fn">floor</span>($subtotal * $taxRate / <span class="c-str">100</span>);
+
+    <span class="c-key">return</span> [<span class="c-str">'subtotal'</span> =&gt; $subtotal, <span class="c-str">'tax'</span> =&gt; $tax, <span class="c-str">'total'</span> =&gt; $subtotal + $tax];
+}</code></pre>
+                                </figure>
+                            </div>
+                            <div class="code-tabs__panel" role="tabpanel" id="panel-code-bm25-retriever" aria-labelledby="tab-code-bm25-retriever" hidden>
+                                <figure class="code-wrap">
+                                    <figcaption class="code-head">
+                                        <span>retrieval.py — ranking without a dependency</span>
+                                        <span>Python · hand-written BM25, no embeddings service</span>
+                                    </figcaption>
+                                    <pre tabindex="0" aria-label="Code sample: BM25 retriever"><code><span class="c-com"># BM25 scores each document against the query using term frequency,
+# inverse document frequency and document length. No embeddings needed.</span>
+<span class="c-key">class</span> <span class="c-fn">BM25Index</span>:
+    <span class="c-key">def</span> <span class="c-fn">_score</span>(self, query_terms, index):
+        counts = self._counts[index]
+        length = self._lengths[index] <span class="c-key">or</span> <span class="c-str">1</span>
+        score = <span class="c-str">0.0</span>
+        <span class="c-key">for</span> term <span class="c-key">in</span> query_terms:
+            frequency = counts.<span class="c-fn">get</span>(term, <span class="c-str">0</span>)
+            <span class="c-key">if not</span> frequency:
+                <span class="c-key">continue</span>
+            idf = self._idf.<span class="c-fn">get</span>(term, <span class="c-str">0.0</span>)
+            denominator = frequency + self.k1 * (
+                <span class="c-str">1</span> - self.b + self.b * length / self._avg_length
+            )
+            score += idf * (frequency * (self.k1 + <span class="c-str">1</span>)) / denominator
+        <span class="c-key">return</span> score</code></pre>
+                                </figure>
+                            </div>
+                            <div class="code-tabs__panel" role="tabpanel" id="panel-code-grounded-prompt" aria-labelledby="tab-code-grounded-prompt" hidden>
+                                <figure class="code-wrap">
+                                    <figcaption class="code-head">
+                                        <span>prompts.py — answer only from context</span>
+                                        <span>Python · citations, or an honest “I don't know”</span>
+                                    </figcaption>
+                                    <pre tabindex="0" aria-label="Code sample: Grounded prompt"><code>SYSTEM_PROMPT = <span class="c-str">"""\\
+You are Bayan, a careful assistant for a public government services portal.
+
+Rules:
+- Answer only from the CONTEXT passages provided. Do not use outside
+  knowledge to invent procedures, fees, or office details.
+- Cite the sources you used with bracketed numbers, for example [1] or [2][3].
+- If the context does not contain the answer, say so plainly. Never guess.
+"""</span>
+
+<span class="c-key">def</span> <span class="c-fn">build_user_prompt</span>(question, passages):
+    <span class="c-com">"""Assemble the grounded message from numbered context passages."""</span>
+    blocks = [
+        <span class="c-str">f"[{number}] {passage.title}\\n{passage.url}\\n{passage.text}"</span>
+        <span class="c-key">for</span> number, passage <span class="c-key">in</span> <span class="c-fn">enumerate</span>(passages, start=<span class="c-str">1</span>)
+    ]
+    context = <span class="c-str">"\\n\\n---\\n\\n"</span>.<span class="c-fn">join</span>(blocks)
+    <span class="c-key">return</span> (
+        <span class="c-str">f"CONTEXT:\\n\\n{context}\\n\\n---\\n\\nQUESTION: {question}"</span>
+    )</code></pre>
+                                </figure>
+                            </div>
+                        </div>
+                    </div>
 
                     <p class="small muted mt-2 measure-wide">
-                        Both samples follow the same pattern: solve the problem
-                        in the smallest surface that works, and derive state
-                        instead of duplicating it. The comparison table is
-                        generated from the alias graph at runtime, so adding a
-                        term can improve several pages without a second table to
-                        maintain.
+                        Seven samples, one habit: keep the logic in the smallest
+                        surface that works and derive state instead of copying
+                        it. The comparison table is generated from the alias
+                        graph at runtime; the adoption cascade runs in one
+                        transaction; the assistant answers only from what it
+                        retrieved.
                     </p>
                     <p class="small muted mt-2 mb-0">
-                        <a href="#case-a">Back to Case A ↑</a>
+                        <a href="#work">Back to the case studies ↑</a>
                     </p>
                 </section>`,
 
@@ -1760,117 +2374,79 @@ allComparableTerms.forEach((t) =&gt; {
                     <span class="section-num">07</span>
                     <h2>What the repositories show.</h2>
                     <p class="lede mt-2">
-                        These numbers come from the repositories. A tilde (~)
-                        marks an approximation. Where a figure is a range or a
-                        subset, the table says so.
+                        Every figure on this page traces to a repository or a
+                        document. Grouped here by what produced it, with the
+                        source for each. A tilde (~) marks an approximation.
                     </p>
 
                     <div class="table-wrap" tabindex="0" role="region" aria-labelledby="evidence-caption">
-                        <table>
+                                                <table>
                             <caption id="evidence-caption">
-                                Measured output, March – October 2026
+                                Measured output, by project
                             </caption>
                             <thead>
                                 <tr>
-                                    <th scope="col">Metric</th>
-                                    <th scope="col">Value</th>
-                                    <th scope="col">Source</th>
+                                    <th scope="col">What was built</th>
+                                    <th scope="col">Measured output</th>
+                                    <th scope="col">Where to check</th>
                                 </tr>
                             </thead>
                             <tbody>
                                 <tr>
-                                    <th scope="row">
-                                        Reference terms published
-                                    </th>
-                                    <td class="num">507</td>
-                                    <td>data layer</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row">Curated cross-links</th>
-                                    <td class="num">1,477</td>
-                                    <td>hand-authored related fields</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row">Learning paths / steps</th>
-                                    <td class="num">21 / 269</td>
-                                    <td>data layer</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row">
-                                        Guided walkthroughs / steps
-                                    </th>
-                                    <td class="num">37 / 194</td>
-                                    <td>data layer</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row">Comparison rows</th>
-                                    <td class="num">36</td>
-                                    <td>derived from alias graph</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row">Feed entries ingested</th>
-                                    <td class="num">1,761</td>
-                                    <td>13 monitored sources, scheduled job</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row">Briefing editions</th>
-                                    <td class="num">5</td>
-                                    <td>43 topics drafted, 15 published</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row">Curriculum modules</th>
-                                    <td class="num">13</td>
-                                    <td>weeks 1–4 drafted</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row">Quiz questions</th>
-                                    <td class="num">146</td>
-                                    <td>13 quizzes, 1:1 paired</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row">
-                                        Source-mapped curriculum rows
-                                    </th>
-                                    <td class="num">246</td>
-                                    <td>weeks 1–6</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row">Agent specifications</th>
-                                    <td class="num">7</td>
-                                    <td>554 lines</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row">
-                                        Skill / process documents
-                                    </th>
-                                    <td class="num">3</td>
-                                    <td>~1,240 lines</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row">
-                                        Hand-written application code
-                                    </th>
-                                    <td class="num">~11,000</td>
+                                    <th scope="row">Reference platform</th>
                                     <td>
-                                        lines, excluding data modules and
-                                        tooling
+                                        507 terms · 1,477 cross-links · 21 learning paths (269 steps) · 37
+                                    walkthroughs (194 steps) · 36 comparison rows
                                     </td>
+                                    <td>the glossary repo’s <code>data/</code> modules</td>
                                 </tr>
                                 <tr>
-                                    <th scope="row">Process documentation</th>
-                                    <td class="num">~15,000</td>
+                                    <th scope="row">Monthly briefing</th>
                                     <td>
-                                        lines, including ~170-entry decision log
+                                        5 editions · 43 topics drafted, 15 published · 1,761 feed entries
+                                    from 13 sources
                                     </td>
+                                    <td>the briefing repo’s <code>data/</code></td>
                                 </tr>
                                 <tr>
-                                    <th scope="row">Commits</th>
-                                    <td class="num">319 + 27 + 108</td>
-                                    <td>reference + briefing + curriculum</td>
+                                    <th scope="row">Onboarding curriculum</th>
+                                    <td>
+                                        13 modules · 13 quizzes · 146 questions · a 246-row source map
+                                    </td>
+                                    <td><code>lms-courses/</code></td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">AI content model</th>
+                                    <td>
+                                        7 agent specs (554 lines) · 3 skill documents (~1,240 lines)
+                                    </td>
+                                    <td>the universal-guide repo</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Laravel applications</th>
+                                    <td>
+                                        65 tests across two apps
+                                    </td>
+                                    <td>the two application repos</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Grounded assistant</th>
+                                    <td>
+                                        ~1,100 documents in a hand-written BM25 index · 8 tests
+                                    </td>
+                                    <td>the assistant repo</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Across all of it</th>
+                                    <td>
+                                        ~11,000 lines of application code · ~15,000 lines of process docs
+                                    · 454 commits
+                                    </td>
+                                    <td>the repositories and their decision logs</td>
                                 </tr>
                             </tbody>
                         </table>
-                    </figure>
+                    </div>
 
                     <p class="small muted mt-2 measure-wide">
                         These are output counts, not impact metrics. I did not
@@ -1928,6 +2504,15 @@ allComparableTerms.forEach((t) =&gt; {
                                 completed.
                             </span>
                         </li>
+                        <li>
+                            <span class="when">November – December 2026</span>
+                            <span class="what">
+                                Portfolio rebuilt: the two Laravel applications
+                                and the grounded assistant written up as cases
+                                E–G, alongside the help-center migration and a
+                                tabbed code viewer.
+                            </span>
+                        </li>
                     </ul>
                 </section>`,
 
@@ -1957,9 +2542,22 @@ allComparableTerms.forEach((t) =&gt; {
                                 assessment-outcome data yet.
                             </li>
                             <li>
-                                <strong>No automated tests.</strong> Quality was
-                                enforced through schema rules, runtime guards,
-                                and human review.
+                                <strong>No automated tests on the static
+                                    prototypes.</strong>
+                                Quality there was enforced through schema rules,
+                                runtime guards, and human review. (The Laravel
+                                applications and the Python assistant do carry
+                                test suites: 65 PHPUnit tests and 8 pytest
+                                tests between them.)
+                            </li>
+                            <li>
+                                <strong>The applications and the assistant are
+                                    rebuilds, not products.</strong>
+                                The two Laravel applications run locally against
+                                seeded demo data, and the assistant answers from
+                                a point-in-time snapshot. None of the three is
+                                deployed, load-tested, or in front of real
+                                users.
                             </li>
                             <li>
                                 <strong>The reference loads all of its data up

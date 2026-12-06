@@ -1341,46 +1341,6 @@ main:focus {
 /* --------------------------------------------------------------------------
    13. Outcomes, paths, figures
    -------------------------------------------------------------------------- */
-.outcomes {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 1px;
-    margin-bottom: 1.8rem;
-    padding: 0;
-    list-style: none;
-    border: 1px solid var(--ink);
-    background: var(--ink);
-}
-
-@media (min-width: 700px) {
-    .outcomes {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-    }
-}
-
-.outcome {
-    padding: 0.85rem;
-    background: var(--bg);
-}
-
-.outcome b {
-    display: block;
-    font-family: var(--font-display);
-    font-size: 0.78rem;
-    font-weight: 700;
-    line-height: 1.1;
-    text-transform: uppercase;
-    color: var(--stat-ink);
-}
-
-.outcome span {
-    display: block;
-    margin-top: 0.35rem;
-    font-size: 0.74rem;
-    line-height: 1.45;
-    color: var(--muted);
-}
-
 .paths {
     margin: 0 0 2rem;
     padding: 1rem 1.1rem;
@@ -1827,6 +1787,27 @@ figcaption b {
     object-fit: cover;
 }
 
+/* Project-card screenshot: same plate as .site__shot, for the earlier-work
+   cards that carry a picture. */
+.project__shot {
+    margin: 0 0 0.6rem;
+    border: 1px solid var(--rule-strong);
+    background: var(--khaki-2);
+    overflow: hidden;
+}
+
+.project__shot picture,
+.project__shot img {
+    display: block;
+    width: 100%;
+}
+
+.project__shot img {
+    height: auto;
+    aspect-ratio: 8 / 5;
+    object-fit: cover;
+}
+
 .site-when {
     font-family: var(--font-display);
     font-size: 0.52rem;
@@ -1902,12 +1883,8 @@ figcaption b {
     color: var(--muted);
 }
 
-@media (min-width: 700px) {
-    .timeline .when {
-        padding-right: 1rem;
-        border-right: 1px solid var(--rule-strong);
-    }
-}
+/* The date column is separated by the grid gap, not a rule. A stubby
+   vertical line beside each date read as a broken border. */
 
 .timeline .what {
     font-size: 0.84rem;
@@ -2045,6 +2022,63 @@ td.num {
     font-family: var(--font-code);
     font-size: 0.74rem;
     line-height: 1.55;
+}
+
+/* ---- Tabbed code showcase -------------------------------------------
+   A row of tabs over one code panel. The tab bar owns the outer border;
+   each panel reuses .code-wrap for its caption and pre. ARIA tabs: the
+   script in main.js handles selection and arrow keys.
+   ---------------------------------------------------------------------- */
+.code-tabs {
+    margin: 1rem 0;
+    border: 1px solid var(--ink);
+    background: var(--surface-raised);
+    scroll-margin-top: 1.25rem;
+}
+
+.code-tabs__list {
+    display: flex;
+    flex-wrap: wrap;
+    border-bottom: 1px solid var(--ink);
+    background: var(--khaki-2);
+}
+
+.code-tabs__tab {
+    padding: 0.55rem 0.8rem;
+    border: 0;
+    border-right: 1px solid var(--rule-strong);
+    background: transparent;
+    font-family: var(--font-display);
+    font-size: 0.54rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    cursor: pointer;
+}
+
+.code-tabs__tab:hover {
+    color: var(--ink);
+}
+
+.code-tabs__tab[aria-selected="true"] {
+    background: var(--surface-raised);
+    color: var(--ink);
+    box-shadow: inset 0 -2px 0 var(--teal-800);
+}
+
+.code-tabs__tab:focus-visible {
+    outline: 2px solid var(--teal-800);
+    outline-offset: -2px;
+}
+
+.code-tabs__panel[hidden] {
+    display: none;
+}
+
+.code-tabs__panel .code-wrap {
+    margin: 0;
+    border: 0;
 }
 
 .c-key {

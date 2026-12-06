@@ -13,7 +13,7 @@ Live site: <https://gelogabz.github.io/gelobaring-intro/>
 | Page                                        | What it covers                                                                                    |
 | ------------------------------------------- | ------------------------------------------------------------------------------------------------- |
 | [Portfolio](index.html)                     | Highlights, career, skills, toolkit, training, and contact                                        |
-| [Case Studies](case-studies.html)           | Four 2026 knowledge-system projects, earlier client work, engineering notes, evidence, and limits |
+| [Case Studies](case-studies.html)           | Seven case studies — the 2026 knowledge system, a help-center migration, two Laravel apps, and a grounded AI assistant — plus client work, evidence, and limits |
 | [KM Standards](km-standards-alignment.html) | ISO 30401, CKM/MCKM, ITIL 4, KCS, and APQC mapped against the work, with limits stated up front   |
 | [Off the Clock](photography.html)           | Nine photographs, one from each of nine subjects, plus a handoff to the field journal and an after-hours essay |
 
@@ -44,7 +44,7 @@ the no-JavaScript fallback, and print styles.
 - Employers are anonymized. Client sites are named and linked because they are public work.
 - Repository links are not published; the footer says links are shared on request.
 - The palette, type families, and newspaper structure are intentional.
-- Each 2026 case study opens with a ten-second silent clip of the interface working. Clips
+- The four 2026 case studies open with a ten-second silent clip of the interface working. Clips
   autoplay only while in view, stop off screen, and stay still for readers who asked for
   reduced motion. The stills and diagrams open in the same viewer.
 - Off the Clock links out to **LeaveNothing** (<https://gelogabz.github.io/leavenothing-blog/>),

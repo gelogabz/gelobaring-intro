@@ -229,16 +229,6 @@
 
     fragment.appendChild(grid);
 
-    if (section.familiar && section.familiar.length) {
-      fragment.appendChild(
-        el(
-          "p",
-          "small muted mt-3",
-          "Familiar with: " + section.familiar.join(" · "),
-        ),
-      );
-    }
-
     return fragment;
   }
 

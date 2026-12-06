@@ -133,6 +133,39 @@ test("rendered pages have unique ids, live anchors, and loaded images", async ()
   }
 });
 
+test("cross-page links point at ids that exist", async () => {
+  /* Same-page anchors are covered above; a link like `case-studies.html#case-e`
+     is not, so a typo there would ship silently. Resolve every cross-page
+     fragment against the page it names. */
+  const targets = new Map();
+  for (const path of PAGES) {
+    const { context, page } = await open(path);
+    const links = await page.evaluate(() =>
+      [...document.querySelectorAll("a[href]")]
+        .map((link) => link.getAttribute("href"))
+        .filter((href) => /\.html#/.test(href)),
+    );
+    for (const href of links) {
+      const [file, hash] = href.split("#");
+      if (!targets.has(file)) targets.set(file, new Set());
+      targets.get(file).add(hash);
+    }
+    await context.close();
+  }
+
+  for (const [file, ids] of targets) {
+    const { context, page } = await open(file);
+    const missing = await page.evaluate(
+      (wanted) => wanted.filter((id) => !document.getElementById(id)),
+      [...ids],
+    );
+    assert.deepEqual(missing, [], `${file} is missing ids: ${missing.join(", ")}`);
+    await context.close();
+  }
+
+  assert.ok(targets.size > 0, "expected at least one cross-page fragment link");
+});
+
 test("no page overflows horizontally at phone, tablet, or desktop widths", async () => {
   for (const width of [320, 390, 1280]) {
     for (const path of PAGES) {
@@ -462,6 +495,36 @@ test("lightbox opens, navigates, closes, and returns focus", async () => {
     overflow: getComputedStyle(document.documentElement).overflow,
   }));
   assert.deepEqual(state, { open: false, active: true, overflow: "visible" });
+  await context.close();
+});
+
+test("code tabs switch by click and keyboard, one panel at a time", async () => {
+  const { context, page } = await open("case-studies.html", {
+    viewport: { width: 1280, height: 900 },
+  });
+  const tabs = page.locator('[role="tab"]');
+  assert.ok((await tabs.count()) >= 2, "the code showcase has tabs");
+
+  const panels = page.locator('[role="tabpanel"]');
+  const visible = () =>
+    panels.evaluateAll((nodes) => nodes.filter((node) => !node.hidden).length);
+  assert.equal(await visible(), 1, "exactly one panel shows at rest");
+
+  await tabs.nth(2).click();
+  assert.equal(await visible(), 1, "still one panel after a click");
+  assert.equal(await tabs.nth(2).getAttribute("aria-selected"), "true");
+  assert.equal(await tabs.nth(0).getAttribute("aria-selected"), "false");
+
+  await tabs.nth(2).focus();
+  await page.keyboard.press("ArrowRight");
+  assert.equal(await tabs.nth(3).getAttribute("aria-selected"), "true");
+  assert.equal(
+    await page.evaluate(() => document.activeElement.getAttribute("role")),
+    "tab",
+    "focus follows the arrow key",
+  );
+  assert.equal(await visible(), 1);
+
   await context.close();
 });
 

@@ -202,7 +202,6 @@
     .toolkit,
     .training,
     .interests,
-    .outcomes,
     .projects,
     .site-grid,
     .flow,
@@ -218,7 +217,6 @@
     .toolkit,
     .training,
     .interests,
-    .outcomes,
     .projects,
     .site-grid {
         border: 0;
@@ -234,7 +232,6 @@
     .toolkit-card,
     .training__item,
     .interest,
-    .outcome,
     .project,
     .site {
         margin-bottom: 0.6rem;
@@ -257,7 +254,6 @@
     .toolkit-card:last-child,
     .training__item:last-child,
     .interest:last-child,
-    .outcome:last-child,
     .project:last-child,
     .site:last-child {
         margin-bottom: 0;
@@ -451,6 +447,24 @@
         break-inside: avoid;
     }
 
+    /* The tab bar is a screen control; paper prints every sample stacked. */
+    .code-tabs {
+        border-color: #999999;
+        background: #ffffff;
+    }
+
+    .code-tabs__list {
+        display: none !important;
+    }
+
+    .code-tabs__panel[hidden] {
+        display: block !important;
+    }
+
+    .code-tabs__panel .code-wrap {
+        border: 1px solid #999999;
+    }
+
     .code-head {
         border-bottom-color: #cccccc;
         background: #ffffff;
@@ -526,7 +540,6 @@
     .role,
     .project,
     .site,
-    .outcome,
     .flow-step,
     .layer,
     .notes,

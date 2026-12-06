@@ -13,8 +13,8 @@ window.PAGES["km-standards-alignment"] = {
                         <h1 id="lead-headline">How the work maps to KM standards.</h1>
                         <p class="hero-deck">
                             I do not hold a knowledge management certification.
-                            This page maps five frameworks — ISO 30401,
-                            CKM/MCKM, ITIL 4, KCS, and APQC — against the work
+                            This page maps five frameworks (ISO 30401,
+                            CKM/MCKM, ITIL 4, KCS, and APQC) against the work
                             on this site, with the gaps stated up front rather
                             than buried at the end.
                         </p>
@@ -165,8 +165,8 @@ window.PAGES["km-standards-alignment"] = {
                                 <tr>
                                     <th scope="row">APQC KM framework</th>
                                     <td>
-                                        Four levers — strategy, process, content
-                                        &amp; IT, people &amp; culture — plus a
+                                        Four levers (strategy, process, content
+                                        &amp; IT, people &amp; culture) plus a
                                         maturity model.
                                     </td>
                                     <td>Content &amp; IT, process.</td>
@@ -401,7 +401,8 @@ window.PAGES["km-standards-alignment"] = {
                                         Set documentation standards and
                                         editorial quality bars from scratch at
                                         more than one company.
-                                        <a href="case-studies.html#earlier">Earlier work →</a>
+                                        <a href="case-studies.html#case-f">Help-center migration →</a>
+                                        <a href="case-studies.html#case-a">Reference platform →</a>
                                     </td>
                                 </tr>
                                 <tr>
@@ -421,7 +422,7 @@ window.PAGES["km-standards-alignment"] = {
                                         Intercom, Pylon, and AI-assisted tooling,
                                         including a full help center migration
                                         from Salesforce Knowledge to Intercom.
-                                        <a href="case-studies.html#earlier">Help center migration →</a>
+                                        <a href="case-studies.html#case-f">Help center migration →</a>
                                     </td>
                                 </tr>
                             </tbody>
@@ -481,8 +482,8 @@ window.PAGES["km-standards-alignment"] = {
                                 <tr>
                                     <th scope="row">Review before publishing</th>
                                     <td>
-                                        A two-gate review process — reasoning
-                                        check, then source verification — before
+                                        A two-gate review process (reasoning
+                                        check, then source verification) before
                                         anything reaches a reader.
                                         <a href="case-studies.html#case-d">Pipeline →</a>
                                     </td>
@@ -500,8 +501,8 @@ window.PAGES["km-standards-alignment"] = {
                             <p>
                                 At a regional on-demand delivery platform, I
                                 built the support knowledge base from zero in
-                                Zendesk Knowledge — the structure, the article
-                                standard, and the writing — while the team was
+                                Zendesk Knowledge (the structure, the article
+                                standard, and the writing) while the team was
                                 already using it. I trained colleagues in the
                                 company's country markets, and the other markets
                                 adopted the same structure and article standard
@@ -535,8 +536,8 @@ window.PAGES["km-standards-alignment"] = {
                     <span class="section-num">06</span>
                     <h2>APQC: four levers, one weak spot.</h2>
                     <p class="lede mb-4">
-                        APQC frames KM as four levers — strategy, process,
-                        content and IT, and people and culture — plus a maturity
+                        APQC frames KM as four levers (strategy, process,
+                        content and IT, and people and culture) plus a maturity
                         model for how developed the capability is. Three levers
                         are well evidenced. The fourth is partial, for a
                         specific reason: adoption came through a process I
@@ -575,8 +576,8 @@ window.PAGES["km-standards-alignment"] = {
                                 <tr>
                                     <th scope="row">Content and IT</th>
                                     <td>
-                                        Built the systems — reference platform,
-                                        AI pipeline, custom GPT — rather than
+                                        Built the systems (reference platform,
+                                        AI pipeline, custom GPT) rather than
                                         only operating tools someone else chose.
                                         <a href="case-studies.html#case-a">Reference platform →</a>
                                         <a href="case-studies.html#case-d">Pipeline →</a>
@@ -668,7 +669,7 @@ window.PAGES["km-standards-alignment"] = {
                         The pattern is consistent. The evidence is strong on the
                         technical and content side of KM: strategy design,
                         documented information, taxonomy, AI-assisted systems,
-                        and usage-driven revision. The gap is organizational —
+                        and usage-driven revision. The gap is organizational:
                         executive sponsorship, culture change, and the
                         credentials themselves. I would rather state that here
                         than let a reader discover it later.

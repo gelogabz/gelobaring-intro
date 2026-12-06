@@ -10,9 +10,10 @@ project kept out of the repo.
 
 - `index.html` is the portfolio: nine highlights, a five-role career timeline, skills,
   a toolkit, training, and contact.
-- `case-studies.html` is the detail page: four 2026 knowledge-system cases, earlier help
-  center, client site, and internal tool work, the Furlinks capstone, three Boot.dev
-  coursework builds, plus engineering notes, evidence, and limits.
+- `case-studies.html` is the detail page: seven case studies (the four 2026 knowledge-system
+  projects, a help-center migration, two full-stack Laravel applications, and a grounded AI
+  assistant), plus client sites, an AWS study hub, two Boot.dev builds, engineering notes,
+  evidence, and limits.
 - `km-standards-alignment.html` is the mapping layer: ISO 30401, CKM/MCKM, ITIL 4, KCS, and
   APQC set against the work, each row linking to the case study or career entry that supports
   it, with a visible Limits section. No certifications are claimed.
@@ -39,7 +40,7 @@ the journal's to serve.
 ```
 gelobaring-intro/
 ├── index.html              portfolio: highlights, career, skills, toolkit, training, contact
-├── case-studies.html       detail: four 2026 cases, earlier work, training, engineering, limits
+├── case-studies.html       detail: seven case studies, earlier work, training, engineering, limits
 ├── km-standards-alignment.html  mapping: ISO 30401, CKM/MCKM, ITIL 4, KCS, APQC, limits
 ├── photography.html        Off the Clock: 9 plates in a 3×3 grid, journal handoff, after-hours notes
 ├── robots.txt              crawler policy; points to the sitemap
@@ -67,9 +68,9 @@ gelobaring-intro/
 │   ├── video.js            case-study clip playback: play in view, pause off screen
 │   └── main.js             reading progress, drawer controls, pager, print, dateline
 ├── assets/
-│   ├── 01–06.png           anonymized product screenshots (1440w fallback)
-│   ├── 01–06.webp          same screenshots, smaller
-│   ├── 01–06-720.*         responsive 720w variants used by srcset
+│   ├── 02–06.png           anonymized product screenshots (1440w fallback)
+│   ├── 02–06.webp          same screenshots, smaller
+│   ├── 02–06-720.*         responsive 720w variants used by srcset
 │   ├── curriculum-map.svg  Case C curriculum map
 │   ├── agent-gate.svg      Case D review-gate diagram
 │   ├── video/              four case-study clips: MP4 + WebM + WebP poster at 1600×900
@@ -78,10 +79,10 @@ gelobaring-intro/
 │   ├── og-photography.png  1200×630 picture-desk social card
 │   ├── photography/        9 plates as JPEG + WebP at 1600w, 800w, plus 1200w for the two portraits
 │   ├── sites/              six client home-page screenshots, JPEG + WebP at 800w and 400w
+│   ├── projects/           project screenshots (cases E–G and earlier cards), JPEG + WebP at 1200w and 600w
 │   ├── favicon-32.png      white GB monogram, ink background
 │   ├── favicon-180.png     apple-touch icon
 │   ├── favicon-512.png     high-resolution favicon
-│   ├── favicon.svg         previous favicon, no longer referenced
 │   ├── gelo-avatar-80.*    byline avatar, 1x (JPEG + WebP)
 │   ├── gelo-avatar-160.*   byline avatar, 2x
 │   ├── gelo-portrait-320.* contact portrait, 1x (4:5)
@@ -349,9 +350,8 @@ the weights the CSS actually uses for the masthead, headlines, and labels.
   covers the card for a full-card target. Cards carry `P. 01`–`P. 09` page labels.
 - `.skills` / `.skill` — a hairline grid of six capabilities. Same breakpoints as the
   highlights grid, with automatic `01`–`06` numbering.
-- `.toolkit` / `.toolkit-card` — a hairline grid of four tool groups. Two columns from
-  760px; each card carries a category, a one-line use, and pill tags. A familiar-with line
-  follows the grid.
+- `.toolkit` / `.toolkit-card` — a hairline grid of six tool groups. Two columns from
+  760px; each card carries a category, a one-line use, and pill tags.
 - `.training` / `.training__item` — the training and education grid: three columns on
   desktop, two at 760px, one on phones. Each item carries a provider/date label.
 - `.interests` / `.interest` — the four-card after-hours grid on the picture desk: four
@@ -367,7 +367,7 @@ the weights the CSS actually uses for the masthead, headlines, and labels.
   case-study stills and the picture-desk plates. Arrow keys move within a group; Escape and
   the close button dismiss it and return focus to the link that opened it. Each link points at
   the full-size file; the script intercepts the click. Groups come from `data-lightbox-group`
-  (`case-a` … `case-d`, `sites`).
+  (`case-a` … `case-g`, `earlier`, `sites`).
 - `.case-video` — a case-study clip: a bordered frame holding the `<video>`, a `figcaption`
   row with the caption and a play/pause button, and a still that only shows in print. The
   button sits under the frame, never over the picture. `js/video.js` starts the clip when half
@@ -375,6 +375,11 @@ the weights the CSS actually uses for the masthead, headlines, and labels.
   `prefers-reduced-motion: reduce`. There is no `autoplay` attribute; the script decides.
 - `.field-notes` / `.pullquote` — the after-hours essay and the ruled pull quote on the picture desk.
 - `.panel-dark` — the forest supplement that carries the pipeline, layers, and principles.
+- `.code-tabs` — the tabbed code showcase in the engineering section: a `role="tablist"` row
+  over `role="tabpanel"` panels, each panel reusing `.code-wrap` for its caption and `<pre>`.
+  Selection and arrow / Home / End keys are wired in `main.js` (roving tabindex, one panel at
+  a time). The wrapper keeps `id="code-snippets"`, which Case A links to. Print hides the tab
+  bar and stacks every sample.
 - `.pills` — a list reset, so pill lists can use `<ul>` / `<li>` without browser markers or
   indentation. The case studies content still uses `<span class="pill">` inside `.pills`.
 
@@ -429,8 +434,11 @@ to re-check them:
 | 178-source inventory                     | `marketplaceglossary-prototype-gelobaring/info-sources.md` (unique URLs)                                                                                 |
 | 295-line project manual                  | `marketplaceglossary-prototype-gelobaring/AGENTS.md`                                                                                                     |
 | 23 lessons, 40 corrections + 3 gaps      | `aws-ccp-coursework/aws-clf-c02-flagged-content-and-changes.md`                                                                                          |
-| Furlinks: Laravel 9, six contributors    | `WD20P-Capstone-Furlinks/composer.json`; `git -C WD20P-Capstone-Furlinks shortlog -sne`                                                                  |
-| Three Boot.dev builds                    | `bootdev-projs/ai-bot/`, `bootdev-projs/asteroids-py/`, `bootdev-projs/bookbot/`                                                                         |
+| Furlinks capstone: 2023, six contributors | `WD20P-Capstone-Furlinks/composer.json`; `git -C WD20P-Capstone-Furlinks shortlog -sne`                                                                  |
+| Full-stack rebuilds: 65 tests            | `furlinks-adoption-project/` (31), `Voltec Projects/loopus-invoice-project/` (34)                                                                        |
+| Grounded assistant: ~1,100 docs, 8 tests | `bootdev-projs/ai-bot/` (`data/services.json`, `data/guides.json`, `tests/`)                                                                             |
+| Help-center migration                    | Staff work; no repo. Screenshot is the public help center (employer anonymized in copy)                                                                  |
+| Two Boot.dev builds                      | `bootdev-projs/asteroids-py/`, `bootdev-projs/bookbot/`                                                                                                  |
 
 Career claims come from the LinkedIn profile text, not from repository evidence. Re-check them
 against the profile before publishing:
@@ -461,15 +469,18 @@ Deliberate wording choices:
   obfuscation, not security.
 - **Earlier roles carry no invented metrics.** The site states scope and responsibilities, not
   percentages or impact figures, because none were measured or recorded.
-- **Furlinks is a six-person capstone**, not solo work. The copy names the team and the
-  KodeGo WD20P cohort; it does not claim sole authorship. The repository has six contributors.
-- **The Boot.dev builds are guided coursework**, not client or product work. They are labeled
-  as such; repository links are shared on request.
+- **Furlinks is two things, kept apart.** The 2023 capstone was a six-person team (not solo
+  work); the 2026 rebuild in Case E is solo. The copy does not claim sole authorship of the
+  original. The original repository has six contributors.
+- **The Boot.dev builds are guided coursework.** Asteroids and BookBot are labeled as such;
+  repository links are shared on request. The grounded assistant (Case G) began as a Boot.dev
+  function-calling exercise and was rebuilt self-directed — the copy states that origin.
 - **Repository links are not published.** The capstone and coursework cards name the work and
   stack but link to no repository. The footer says links are shared on request; keep those in
   sync if that policy changes.
-- **Every employer is anonymized.** Client sites remain named and linked; the internal invoice
-  system is described, not linked.
+- **Every employer is anonymized.** Client sites remain named and linked; the internal
+  invoice system is anonymized in Case E. The help-center screenshot (Case F) shows the public
+  help center as-is, while the surrounding copy stays anonymized.
 - **Output counts are not impact metrics.** Usage, completion, and repeat-question volume were
   not instrumented; the limits section says so.
 
@@ -513,8 +524,11 @@ photo; re-render it the same way if the copy changes.
 
 ### Privacy check before publishing
 
-- Every employer is anonymized. The screenshots use `Cloud GTM Reference` / `CloudCo Docs`
-  rather than the real brand. Product names and internal links stay out of all four pages.
+- Every employer is anonymized **in the copy**. The product screenshots use
+  `Cloud GTM Reference` / `CloudCo Docs` rather than the real brand. **One deliberate
+  exception:** the Case F help-center screenshot is the public help center as-is, brand
+  visible, because the site is public anyway (Gelo's call, 2026-12-07). Product names and
+  internal links still stay out of all four pages.
 - Client sites **are named**, with links to the live sites. That is intentional: they are
   public work and the links are the evidence. Do not add client contact details, contract
   values, or unpublished material.
@@ -545,13 +559,13 @@ Screenshots are 1440px wide. Each has a WebP source, a PNG fallback, and 720w va
 ```html
 <picture>
   <source
-    srcset="assets/01-glossary-720.webp 720w, assets/01-glossary.webp 1440w"
+    srcset="assets/02-compare-720.webp 720w, assets/02-compare.webp 1440w"
     sizes="(min-width: 1180px) 1100px, 100vw"
     type="image/webp"
   />
   <img
-    src="assets/01-glossary.png"
-    srcset="assets/01-glossary-720.png 720w, assets/01-glossary.png 1440w"
+    src="assets/02-compare.png"
+    srcset="assets/02-compare-720.png 720w, assets/02-compare.png 1440w"
     sizes="(min-width: 1180px) 1100px, 100vw"
     width="1440"
     height="1500"
@@ -701,7 +715,7 @@ Plate 09 (`40-daraga-church-mayon`) was copied from the LeaveNothing repo to cov
 - `.case` is allowed to break across pages; individual figures, clips, notes, flow steps,
   layers, roles, projects, client-site cards, highlight cards, skills, and toolkit cards stay
   intact. Headings never split from their following content.
-- The highlights, skills, toolkit, outcomes, projects, client-site, flow, layer, path, and
+- The highlights, skills, toolkit, projects, client-site, flow, layer, path, and
   principle grids collapse to a single column for print. The picture-desk grid prints in
   three columns, and each plate stays whole.
 - The theme toggle, page nav, contents drawer and trigger, section pager, back-to-top link,

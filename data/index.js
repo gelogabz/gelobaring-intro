@@ -23,7 +23,7 @@ window.PAGES.index = {
     },
     actions: [
       {
-        label: "Read the four 2026 cases",
+        label: "Read the case studies",
         href: "case-studies.html",
         primary: true,
         arrow: true,
@@ -43,7 +43,7 @@ window.PAGES.index = {
           value: "11",
           label: "Years in support, knowledge, and web",
         },
-        { value: "4", label: "Systems shipped in 2026" },
+        { value: "7", label: "Projects with case studies" },
         { value: "6", label: "Client sites shipped" },
         { value: "507", label: "Reference terms" },
       ],
@@ -59,7 +59,7 @@ window.PAGES.index = {
       id: "highlights",
       num: "01",
       title: "Projects from eleven years of knowledge and web work.",
-      lede: "The four 2026 systems have full case studies. The rest are summarized here, with more detail on the case studies page.",
+      lede: "Seven projects have full case studies. The rest are summarized here, with more detail on the case studies page.",
       type: "highlights",
       items: [
         {
@@ -76,16 +76,16 @@ window.PAGES.index = {
           },
         },
         {
-          meta: ["2023–2025", "Earlier work"],
-          title: "HR SaaS help center",
-          body: "Moved a support knowledge base from Salesforce Knowledge to Intercom, then wrote and edited the articles for an HR SaaS serving restaurant teams.",
+          meta: ["2023–2025", "Case study"],
+          title: "Help-center migration",
+          body: "Moved a live support knowledge base from Salesforce Knowledge to Intercom, every article rewritten, in reviewable steps, with no gap in customer-facing coverage.",
           pills: [
             { label: "Intercom", accent: true },
             { label: "Content migration" },
           ],
           link: {
-            href: "case-studies.html#earlier",
-            label: "Read more",
+            href: "case-studies.html#case-f",
+            label: "Read the case",
           },
         },
         {
@@ -115,13 +115,17 @@ window.PAGES.index = {
           },
         },
         {
-          meta: ["2023", "Internal tool"],
-          title: "Internal invoice system",
-          body: "A Laravel 10 and PostgreSQL invoicing tool. I was senior developer and main front-end developer, covering the interface, PHP, and database.",
-          pills: [{ label: "Laravel", accent: true }, { label: "PostgreSQL" }],
+          meta: ["2026", "Case study"],
+          title: "Full-stack applications",
+          body: "Two Laravel applications built end to end: a Japanese billing workspace and a dog-adoption platform. Server-rendered Blade, PHP enums for state, integer money, and a test suite on each.",
+          pills: [
+            { label: "Laravel", accent: true },
+            { label: "PHP" },
+            { label: "SQLite" },
+          ],
           link: {
-            href: "case-studies.html#earlier",
-            label: "Read more",
+            href: "case-studies.html#case-e",
+            label: "Read the case",
           },
         },
         {
@@ -164,17 +168,17 @@ window.PAGES.index = {
           },
         },
         {
-          meta: ["2023", "Capstone"],
-          title: "Furlinks adoption platform",
-          body: "A Laravel dog-adoption platform: searchable dog profiles, applications with status tracking, and user accounts. Team capstone for KodeGo WD20P.",
+          meta: ["2026", "Case study"],
+          title: "Grounded assistant",
+          body: "Bayan answers questions about a public services portal from retrieved pages only, with a citation on every claim. Hand-written BM25 retrieval over a committed snapshot; three model backends, one code path.",
           pills: [
-            { label: "Laravel", accent: true },
-            { label: "PHP" },
-            { label: "MySQL" },
+            { label: "Python", accent: true },
+            { label: "BM25 retrieval" },
+            { label: "Citations" },
           ],
           link: {
-            href: "case-studies.html#earlier",
-            label: "Read more",
+            href: "case-studies.html#case-g",
+            label: "Read the case",
           },
         },
       ],
@@ -293,20 +297,34 @@ window.PAGES.index = {
           ],
         },
         {
+          label: "Cloud marketplaces",
+          body: "Listing, pricing, co-sell, and the vocabulary that differs on each platform.",
+          items: [
+            "AWS Marketplace",
+            "Azure Marketplace",
+            "Google Cloud Marketplace",
+            "Snowflake Marketplace",
+            "Oracle Cloud Marketplace",
+            "Alibaba Cloud Marketplace",
+          ],
+        },
+        {
           label: "AI & automation",
           body: "Agent specs, review gates, and source-grounded drafting.",
           items: [
             "Claude",
             "Gemini",
+            "OpenRouter / Ollama",
             "Custom GPT",
             "Multi-agent workflows",
             "Prompt architecture",
+            "Retrieval-augmented generation (BM25)",
             "AI knowledge-bot management & source curation",
           ],
         },
         {
           label: "Web & design",
-          body: "Semantic front ends, Laravel apps, and static data-driven sites.",
+          body: "Semantic front ends, Laravel and Python apps, and static data-driven sites.",
           items: [
             "HTML/CSS",
             "Bootstrap",
@@ -317,9 +335,13 @@ window.PAGES.index = {
             "React",
             "Node.js",
             "jQuery",
+            "Alpine.js",
             "Python",
+            "Pygame",
             "PHP / Laravel",
+            "Blade",
             "MySQL / SQL / PostgreSQL",
+            "SQLite",
             "Figma / InVision",
             "Git / GitHub",
           ],
@@ -335,10 +357,23 @@ window.PAGES.index = {
             "Cross-functional stakeholder management",
             "Google Analytics",
             "Looker Studio",
+            "Tableau",
+            "Hex",
+          ],
+        },
+        {
+          label: "Build & test",
+          body: "How the work ships and stays honest.",
+          items: [
+            "GitHub Actions",
+            "Vite",
+            "Composer",
+            "PHPUnit / pytest",
+            "Laravel Pint",
+            "dompdf",
           ],
         },
       ],
-      familiar: ["Tableau", "Snowflake", "Hex"],
     },
 
     {

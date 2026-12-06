@@ -266,18 +266,23 @@ test("lists use native elements instead of ARIA list roles", () => {
   const cases = texts["data/case-studies.js"];
   assert.equal(
     (cases.match(/<header class="case-head">/g) ?? []).length,
-    4,
+    7,
     "each case has a header",
   );
   assert.equal(
     (cases.match(/<figure class="code-wrap"/g) ?? []).length,
-    2,
+    7,
     "code samples are figures",
   );
   assert.equal(
     (cases.match(/<figcaption class="code-head">/g) ?? []).length,
-    2,
+    7,
     "code samples have captions",
+  );
+  assert.equal(
+    (cases.match(/role="tab"/g) ?? []).length,
+    (cases.match(/role="tabpanel"/g) ?? []).length,
+    "every code tab has a panel",
   );
   assert.doesNotMatch(cases, /<div class="pills">/, "pills are a native list");
   assert.doesNotMatch(
@@ -288,7 +293,7 @@ test("lists use native elements instead of ARIA list roles", () => {
   assert.doesNotMatch(cases, /<div class="block">/, "case blocks are sections");
   assert.equal(
     (cases.match(/<section class="block">/g) ?? []).length,
-    20,
+    32,
     "every case block keeps its section wrapper",
   );
 });
