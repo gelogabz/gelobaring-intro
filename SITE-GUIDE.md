@@ -12,7 +12,7 @@ project kept out of the repo.
   a toolkit, training, and contact.
 - `case-studies.html` is the detail page: seven case studies (the four 2026 knowledge-system
   projects, a help-center migration, two full-stack Laravel applications, and a grounded AI
-  assistant), plus client sites, an AWS study hub, two Boot.dev builds, engineering notes,
+  assistant), plus client sites, an AWS course, three Boot.dev builds, engineering notes,
   evidence, and limits.
 - `km-standards-alignment.html` is the mapping layer: ISO 30401, CKM/MCKM, ITIL 4, KCS, and
   APQC set against the work, each row linking to the case study or career entry that supports
@@ -438,7 +438,7 @@ to re-check them:
 | Full-stack rebuilds: 65 tests            | `furlinks-adoption-project/` (31), `Voltec Projects/loopus-invoice-project/` (34)                                                                        |
 | Grounded assistant: ~1,100 docs, 8 tests | `bootdev-projs/ai-bot/` (`data/services.json`, `data/guides.json`, `tests/`)                                                                             |
 | Help-center migration                    | Staff work; no repo. Screenshot is the public help center (employer anonymized in copy)                                                                  |
-| Two Boot.dev builds                      | `bootdev-projs/asteroids-py/`, `bootdev-projs/bookbot/`                                                                                                  |
+| Three Boot.dev builds                    | `bootdev-projs/static-site-gen/`, `bootdev-projs/asteroids-py/`, `bootdev-projs/bookbot/`                                                                 |
 
 Career claims come from the LinkedIn profile text, not from repository evidence. Re-check them
 against the profile before publishing:
@@ -472,8 +472,9 @@ Deliberate wording choices:
 - **Furlinks is two things, kept apart.** The 2023 capstone was a six-person team (not solo
   work); the 2026 rebuild in Case E is solo. The copy does not claim sole authorship of the
   original. The original repository has six contributors.
-- **The Boot.dev builds are guided coursework.** Asteroids and BookBot are labeled as such;
-  repository links are shared on request. The grounded assistant (Case G) began as a Boot.dev
+- **The Boot.dev builds are guided coursework.** Asteroids, BookBot, and the static site
+  generator are labeled as such; repository links are shared on request. The static site
+  generator is the one earlier card with a live page to link to. The grounded assistant (Case G) began as a Boot.dev
   function-calling exercise and was rebuilt self-directed — the copy states that origin.
 - **Repository links are not published.** The capstone and coursework cards name the work and
   stack but link to no repository. The footer says links are shared on request; keep those in
@@ -735,8 +736,9 @@ Plate 09 (`40-daraga-church-mayon`) was copied from the LeaveNothing repo to cov
 - The detail page is long by design. The contents drawer, the previous / next links at the end
   of each section, the edition index in the lead sidebar, and per-case deep links (`#case-a` …
   `#case-d`) are the way through it.
-- Only the six client sites have live home-page screenshots. The capstone and Boot.dev builds
-  have no hosted home page, so their cards stay text-only.
+- Client sites link to live pages; the AWS course and the Boot.dev builds carry screenshots.
+  Only the static site generator has a hosted page of its own, so it is the one earlier card
+  with an external link.
 - The picture desk uses a plain CSS grid, not a layout library. The nine plates read
   left-to-right across each row, so the plate numbers run in order.
 - Photo dates come from EXIF where the file has it; a few frames are undated and labeled only

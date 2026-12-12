@@ -1909,19 +1909,46 @@ window.PAGES["case-studies"] = {
                     </div>
 
                     <div class="divider-top">
-                        <h3 class="subhead">A study hub and two builds.</h3>
+                        <h3 class="subhead">Coursework projects.</h3>
                         <p class="small muted">
-                            A self-directed AWS course hub, and two guided Python
-                            projects from Boot.dev, each rebuilt into
-                            something small and complete.
+                            A self-directed AWS course, a Python static site
+                            generator that catalogs every Boot.dev project I have
+                            finished, and two guided builds from that course.
                         </p>
-                        <div class="projects projects--3">
+                        <div class="projects">
+                            <article class="project">
+                                <figure class="project__shot">
+                                    <a class="shot__link" data-lightbox data-lightbox-group="earlier" href="assets/projects/static-site-gen-1200.jpg">
+                                        <picture>
+                                            <source srcset="assets/projects/static-site-gen-600.webp 600w, assets/projects/static-site-gen-1200.webp 1200w" sizes="(min-width: 760px) 45vw, 92vw" type="image/webp">
+                                            <img src="assets/projects/static-site-gen-1200.jpg" srcset="assets/projects/static-site-gen-600.jpg 600w, assets/projects/static-site-gen-1200.jpg 1200w" sizes="(min-width: 760px) 45vw, 92vw" width="1200" height="833" loading="lazy" decoding="async" alt="The static-site-gen home page: a short introduction above a list of Boot.dev project write-ups, one line each.">
+                                        </picture>
+                                    </a>
+                                </figure>
+                                <span class="case-kicker">2026 · Boot.dev</span>
+                                <h4>Static site generator</h4>
+                                <p>
+                                    A Markdown-to-HTML generator in plain Python.
+                                    It reads a folder of Markdown, renders each
+                                    file through one template, and writes the
+                                    site to <code>docs/</code>. The built site is
+                                    a running write-up of every Boot.dev project
+                                    I have finished.
+                                </p>
+                                <ul class="pills">
+                                    <li class="pill">Python</li>
+                                    <li class="pill">Markdown</li>
+                                </ul>
+                                <a href="https://gelogabz.github.io/static-site-gen/" target="_blank" rel="noopener">Visit the project site<span class="visually-hidden"> (opens in a new tab)</span>
+                                    <span aria-hidden="true">↗</span></a>
+                            </article>
+
                             <article class="project">
                                 <figure class="project__shot">
                                     <a class="shot__link" data-lightbox data-lightbox-group="earlier" href="assets/projects/aws-study-hub-1200.jpg">
                                         <picture>
-                                            <source srcset="assets/projects/aws-study-hub-600.webp 600w, assets/projects/aws-study-hub-1200.webp 1200w" sizes="(min-width: 980px) 30vw, (min-width: 760px) 45vw, 92vw" type="image/webp">
-                                            <img src="assets/projects/aws-study-hub-1200.jpg" srcset="assets/projects/aws-study-hub-600.jpg 600w, assets/projects/aws-study-hub-1200.jpg 1200w" sizes="(min-width: 980px) 30vw, (min-width: 760px) 45vw, 92vw" width="1200" height="833" loading="lazy" decoding="async" alt="The AWS CLF-C02 study hub: a single-page course with a domain index and lesson links.">
+                                            <source srcset="assets/projects/aws-study-hub-600.webp 600w, assets/projects/aws-study-hub-1200.webp 1200w" sizes="(min-width: 760px) 45vw, 92vw" type="image/webp">
+                                            <img src="assets/projects/aws-study-hub-1200.jpg" srcset="assets/projects/aws-study-hub-600.jpg 600w, assets/projects/aws-study-hub-1200.jpg 1200w" sizes="(min-width: 760px) 45vw, 92vw" width="1200" height="833" loading="lazy" decoding="async" alt="The AWS CLF-C02 study hub: a single-page course with a domain index and lesson links.">
                                         </picture>
                                     </a>
                                 </figure>
@@ -1945,8 +1972,8 @@ window.PAGES["case-studies"] = {
                                 <figure class="project__shot">
                                     <a class="shot__link" data-lightbox data-lightbox-group="earlier" href="assets/projects/deep-field-gameplay-1200.jpg">
                                         <picture>
-                                            <source srcset="assets/projects/deep-field-gameplay-600.webp 600w, assets/projects/deep-field-gameplay-1200.webp 1200w" sizes="(min-width: 980px) 30vw, (min-width: 760px) 45vw, 92vw" type="image/webp">
-                                            <img src="assets/projects/deep-field-gameplay-1200.jpg" srcset="assets/projects/deep-field-gameplay-600.jpg 600w, assets/projects/deep-field-gameplay-1200.jpg 1200w" sizes="(min-width: 980px) 30vw, (min-width: 760px) 45vw, 92vw" width="1200" height="675" loading="lazy" decoding="async" alt="Deep Field, a vector Asteroids game: a line-art ship and drifting asteroids drawn on a graded deep-space background with a score readout.">
+                                            <source srcset="assets/projects/deep-field-gameplay-600.webp 600w, assets/projects/deep-field-gameplay-1200.webp 1200w" sizes="(min-width: 760px) 45vw, 92vw" type="image/webp">
+                                            <img src="assets/projects/deep-field-gameplay-1200.jpg" srcset="assets/projects/deep-field-gameplay-600.jpg 600w, assets/projects/deep-field-gameplay-1200.jpg 1200w" sizes="(min-width: 760px) 45vw, 92vw" width="1200" height="675" loading="lazy" decoding="async" alt="Deep Field, a vector Asteroids game: a line-art ship and drifting asteroids drawn on a graded deep-space background with a score readout.">
                                         </picture>
                                     </a>
                                 </figure>
@@ -1970,8 +1997,8 @@ window.PAGES["case-studies"] = {
                                 <figure class="project__shot">
                                     <a class="shot__link" data-lightbox data-lightbox-group="earlier" href="assets/projects/bookbot-report-1200.jpg">
                                         <picture>
-                                            <source srcset="assets/projects/bookbot-report-600.webp 600w, assets/projects/bookbot-report-1200.webp 1200w" sizes="(min-width: 980px) 30vw, (min-width: 760px) 45vw, 92vw" type="image/webp">
-                                            <img src="assets/projects/bookbot-report-1200.jpg" srcset="assets/projects/bookbot-report-600.jpg 600w, assets/projects/bookbot-report-1200.jpg 1200w" sizes="(min-width: 980px) 30vw, (min-width: 760px) 45vw, 92vw" width="1200" height="923" loading="lazy" decoding="async" alt="A terminal reading report for Pride and Prejudice: word count, letter frequency drawn as horizontal bars, and the most common words ranked.">
+                                            <source srcset="assets/projects/bookbot-report-600.webp 600w, assets/projects/bookbot-report-1200.webp 1200w" sizes="(min-width: 760px) 45vw, 92vw" type="image/webp">
+                                            <img src="assets/projects/bookbot-report-1200.jpg" srcset="assets/projects/bookbot-report-600.jpg 600w, assets/projects/bookbot-report-1200.jpg 1200w" sizes="(min-width: 760px) 45vw, 92vw" width="1200" height="923" loading="lazy" decoding="async" alt="A terminal reading report for Pride and Prejudice: word count, letter frequency drawn as horizontal bars, and the most common words ranked.">
                                         </picture>
                                     </a>
                                 </figure>
