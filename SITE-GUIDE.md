@@ -4,7 +4,7 @@ Architecture, content map, design system, publishing, and maintenance notes for
 [The AGB Gazette](README.md). The README is the short introduction; this file is the reference.
 
 The site is four pages of plain HTML, CSS, and JavaScript. No framework, no build step, no
-runtime dependencies. Each 2026 case study opens with a ten-second silent clip of the real
+runtime dependencies. Most case studies open with a ten-second silent clip of the real
 interface working; the clips are shipped files under `assets/video/`, built from a HyperFrames
 project kept out of the repo.
 
@@ -73,7 +73,7 @@ gelobaring-intro/
 │   ├── 02–06-720.*         responsive 720w variants used by srcset
 │   ├── curriculum-map.svg  Case C curriculum map
 │   ├── agent-gate.svg      Case D review-gate diagram
-│   ├── video/              four case-study clips: MP4 + WebM + WebP poster at 1600×900
+│   ├── video/              seven clips: cases A–E and G, plus the Asteroids card: MP4 + WebM + WebP poster at 1600×900
 │   ├── og-card.png         1200×630 social card
 │   ├── og-card.svg         social-card source
 │   ├── og-photography.png  1200×630 picture-desk social card
@@ -154,9 +154,9 @@ the no-JavaScript fallback, and print-only controls. `npm test` does not modify 
 | Photo files                         | `assets/photography/` — nine plates, resized from `old/assets/images/`                           |
 | LeaveNothing journal URL            | `data/photography.js` — three places: hero CTA, notice box, journal section                       |
 | Lightbox                            | `js/lightbox.js` (stills, diagrams, and picture-desk plates)                                     |
-| Case-study clips                    | `data/case-studies.js` — the four `case-video` figures                                           |
+| Case-study clips                    | `data/case-studies.js` — the seven `case-video` figures (cases A–E and G, plus the Asteroids card) |
 | Clip playback                       | `js/video.js` — play in view, pause off screen, honour reduced motion                            |
-| Clip files                          | `assets/video/` — four clips, MP4 + WebM + WebP poster                                           |
+| Clip files                          | `assets/video/` — seven clips, MP4 + WebM + WebP poster                                          |
 | Clip source project                 | `video/` — the gitignored HyperFrames project that renders them                                  |
 | Favicon                             | `assets/favicon-32.png`, `favicon-180.png`, `favicon-512.png`                                    |
 | Colors, fonts, spacing              | `css/tokens.css` only                                                                            |
@@ -368,9 +368,10 @@ the weights the CSS actually uses for the masthead, headlines, and labels.
   the close button dismiss it and return focus to the link that opened it. Each link points at
   the full-size file; the script intercepts the click. Groups come from `data-lightbox-group`
   (`case-a` … `case-g`, `earlier`, `sites`).
-- `.case-video` — a case-study clip: a bordered frame holding the `<video>`, a `figcaption`
+- `.case-video` — a clip: a bordered frame holding the `<video>`, a `figcaption`
   row with the caption and a play/pause button, and a still that only shows in print. The
-  button sits under the frame, never over the picture. `js/video.js` starts the clip when half
+  button sits under the frame, never over the picture. It carries the case-study openings and
+  the Asteroids card. `js/video.js` starts the clip when half
   of it is on screen, pauses it when it leaves, and leaves it still under
   `prefers-reduced-motion: reduce`. There is no `autoplay` attribute; the script decides.
 - `.field-notes` / `.pullquote` — the after-hours essay and the ruled pull quote on the picture desk.
@@ -617,10 +618,12 @@ screen, and a lazy image inside a hidden frame never loads, which would stall th
 test's image check. It is the same poster file, so it comes from cache.
 
 They are built from a HyperFrames project in `video/` (gitignored, not deployed). That folder
-holds four films (`video/films/case-{a,b,c,d}/`), the capture and render helpers
-(`video/tools/`), the source plates (`video/plates/`), and the renders (`video/renders/`).
-`video/tools/render-all.sh` writes the MP4/WebM/poster set; copy the output into
-`assets/video/` after a re-render. Bloat is expected here — the four clips are ~17 MB together.
+holds seven films (`video/films/case-{a,b,c,d,e,g}/` and `video/films/asteroids/`), the capture
+and render helpers (`video/tools/`), the source plates (`video/plates/`), and the renders
+(`video/renders/`). `video/tools/render-all.sh` writes the MP4/WebM/poster set; copy the output
+into `assets/video/` after a re-render. Bloat is expected here — the seven clips are ~26 MB
+together. The Asteroids film is the only one built on real recorded gameplay rather than still
+plates: the game's motion is the point, so it plays a trimmed `<video>` clip instead.
 
 ### Author portrait assets
 

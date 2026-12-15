@@ -51,7 +51,11 @@ test("case-study clips are silent, loopable, and never autoplay", () => {
   const blocks = [...texts["data/case-studies.js"].matchAll(
     /<figure class="case-video"[\s\S]*?<\/figure>/g,
   )].map((match) => match[0]);
-  assert.equal(blocks.length, 4, "one clip per case study");
+  assert.equal(
+    blocks.length,
+    7,
+    "a clip on each of cases A–E and G, plus the Asteroids card",
+  );
 
   for (const block of blocks) {
     const video = block.match(/<video\b[^>]*>/);

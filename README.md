@@ -44,7 +44,7 @@ the no-JavaScript fallback, and print styles.
 - Employers are anonymized. Client sites are named and linked because they are public work.
 - Repository links are not published; the footer says links are shared on request.
 - The palette, type families, and newspaper structure are intentional.
-- The four 2026 case studies open with a ten-second silent clip of the interface working. Clips
+- Most case studies open with a ten-second silent clip of the interface working. Clips
   autoplay only while in view, stop off screen, and stay still for readers who asked for
   reduced motion. The stills and diagrams open in the same viewer.
 - Off the Clock links out to **LeaveNothing** (<https://gelogabz.github.io/leavenothing-blog/>),

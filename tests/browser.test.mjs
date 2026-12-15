@@ -368,7 +368,11 @@ test("case-study clips play in view, pause on request, and pause off screen", as
     viewport: { width: 1280, height: 900 },
   });
   const clips = page.locator("[data-case-video]");
-  assert.equal(await clips.count(), 4, "one clip per case study");
+  assert.equal(
+    await clips.count(),
+    7,
+    "a clip on each of cases A–E and G, plus the Asteroids card",
+  );
 
   const first = clips.first();
   const state = () => first.getAttribute("data-video-state");

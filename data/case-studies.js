@@ -1217,6 +1217,28 @@ window.PAGES["case-studies"] = {
                             </ul>
                         </header>
 
+                        <figure class="case-video" data-case-video>
+                            <div class="case-video__frame">
+                                <video class="case-video__media" poster="assets/video/case-e-poster.webp" width="1600" height="900" muted loop playsinline preload="none" aria-label="A ten-second loop of the billing dashboard, an invoice's live tax total, and a foster's approval page.">
+                                    <source src="assets/video/case-e.webm" type="video/webm">
+                                    <source src="assets/video/case-e.mp4" type="video/mp4">
+                                </video>
+                                <img class="case-video__still" src="assets/video/case-e-poster.webp" width="1600" height="900" alt="" loading="eager" decoding="async">
+                            </div>
+                            <figcaption>
+                                <span class="case-video__text">
+                                    <b>Money that rounds the same way twice.</b> Raising a
+                                    line item from 4 to 9 recomputes the invoice's tax
+                                    (¥143,000 → ¥280,500) before the record is saved. Then
+                                    a foster's approval page. Ten-second loop, no sound.
+                                </span>
+                                <button class="case-video__toggle" type="button" data-video-toggle aria-label="Pause the clip">
+                                    <span class="case-video__icon" data-video-icon aria-hidden="true"></span>
+                                    <span data-video-label>Pause</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+
                         <div class="case-grid">
                             <div class="blocks">
                                 <section class="block">
@@ -1570,6 +1592,28 @@ window.PAGES["case-studies"] = {
                                 <li class="pill">Citations</li>
                             </ul>
                         </header>
+
+                        <figure class="case-video" data-case-video>
+                            <div class="case-video__frame">
+                                <video class="case-video__media" poster="assets/video/case-g-poster.webp" width="1600" height="900" muted loop playsinline preload="none" aria-label="A ten-second loop of Bayan taking a passport question and answering it with numbered citations.">
+                                    <source src="assets/video/case-g.webm" type="video/webm">
+                                    <source src="assets/video/case-g.mp4" type="video/mp4">
+                                </video>
+                                <img class="case-video__still" src="assets/video/case-g-poster.webp" width="1600" height="900" alt="" loading="eager" decoding="async">
+                            </div>
+                            <figcaption>
+                                <span class="case-video__text">
+                                    <b>Grounded, and cited.</b> A passport question is
+                                    answered from a 1,134-document snapshot, every step
+                                    carrying a numbered chip that links back to its source
+                                    page. Ten-second loop, no sound.
+                                </span>
+                                <button class="case-video__toggle" type="button" data-video-toggle aria-label="Pause the clip">
+                                    <span class="case-video__icon" data-video-icon aria-hidden="true"></span>
+                                    <span data-video-label>Pause</span>
+                                </button>
+                            </figcaption>
+                        </figure>
 
                         <div class="case-grid">
                             <div class="blocks">
@@ -1969,13 +2013,25 @@ window.PAGES["case-studies"] = {
                             </article>
 
                             <article class="project">
-                                <figure class="project__shot">
-                                    <a class="shot__link" data-lightbox data-lightbox-group="earlier" href="assets/projects/deep-field-gameplay-1200.jpg">
-                                        <picture>
-                                            <source srcset="assets/projects/deep-field-gameplay-600.webp 600w, assets/projects/deep-field-gameplay-1200.webp 1200w" sizes="(min-width: 760px) 45vw, 92vw" type="image/webp">
-                                            <img src="assets/projects/deep-field-gameplay-1200.jpg" srcset="assets/projects/deep-field-gameplay-600.jpg 600w, assets/projects/deep-field-gameplay-1200.jpg 1200w" sizes="(min-width: 760px) 45vw, 92vw" width="1200" height="675" loading="lazy" decoding="async" alt="Deep Field, a vector Asteroids game: a line-art ship and drifting asteroids drawn on a graded deep-space background with a score readout.">
-                                        </picture>
-                                    </a>
+                                <figure class="case-video" data-case-video>
+                                    <div class="case-video__frame">
+                                        <video class="case-video__media" poster="assets/video/asteroids-poster.webp" width="1600" height="900" muted loop playsinline preload="none" aria-label="A ten-second loop of Deep Field being played: the ship firing, asteroids splitting, and the score climbing.">
+                                            <source src="assets/video/asteroids.webm" type="video/webm">
+                                            <source src="assets/video/asteroids.mp4" type="video/mp4">
+                                        </video>
+                                        <img class="case-video__still" src="assets/video/asteroids-poster.webp" width="1600" height="900" alt="" loading="eager" decoding="async">
+                                    </div>
+                                    <figcaption>
+                                        <span class="case-video__text">
+                                            <b>Play, captured.</b> Waves that speed up, rocks
+                                            that split into smaller and faster pieces.
+                                            Ten-second loop, no sound.
+                                        </span>
+                                        <button class="case-video__toggle" type="button" data-video-toggle aria-label="Pause the clip">
+                                            <span class="case-video__icon" data-video-icon aria-hidden="true"></span>
+                                            <span data-video-label>Pause</span>
+                                        </button>
+                                    </figcaption>
                                 </figure>
                                 <span class="case-kicker">2026 · Boot.dev</span>
                                 <h4>Asteroids</h4>
