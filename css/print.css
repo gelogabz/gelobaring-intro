@@ -227,6 +227,14 @@
         margin-top: 0.9rem;
     }
 
+    .project--wide {
+        display: block;
+    }
+
+    .project--wide .project__shot {
+        margin-bottom: 0.6rem;
+    }
+
     .hl-card,
     .skill,
     .toolkit-card,

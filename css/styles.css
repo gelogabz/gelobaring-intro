@@ -1739,6 +1739,30 @@ figcaption b {
     color: var(--muted);
 }
 
+/* The toolkit card spans the two-column grid and splits into picture and
+   text on wider screens. */
+.project__body {
+    min-width: 0;
+}
+
+.project--wide .project__shot {
+    margin-bottom: 0.9rem;
+}
+
+@media (min-width: 760px) {
+    .project--wide {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+        gap: 0 1.4rem;
+        align-items: center;
+    }
+
+    .project--wide .project__shot {
+        margin: 0;
+    }
+}
+
 .site-grid {
     display: grid;
     grid-template-columns: 1fr;

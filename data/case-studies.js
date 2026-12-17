@@ -1766,14 +1766,14 @@ window.PAGES["case-studies"] = {
     `<section class="section" id="earlier">
                     <span class="section-num">04</span>
                     <h2>
-                        Client sites, a study hub, and two builds.
+                        Client sites, a study hub, and a toolkit.
                     </h2>
                     <p class="lede mb-4">
                         The help center migration, the Laravel applications, and
                         the grounded assistant now have full case studies above.
                         What is left here is the client work and the
                         self-directed builds: six production sites, an AWS study
-                        hub, and two small Python programs.
+                        hub, three Boot.dev programs, and one browser toolkit.
                     </p>
 
                     <div class="divider-top">
@@ -2072,6 +2072,50 @@ window.PAGES["case-studies"] = {
                                     <li class="pill">Python</li>
                                     <li class="pill">CLI</li>
                                 </ul>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="divider-top">
+                        <h3 class="subhead">Side project, 2026</h3>
+                        <p class="small muted">
+                            One browser toolkit, built from scratch and covered
+                            by tests. Everything runs in the tab; nothing is
+                            uploaded.
+                        </p>
+                        <div class="projects">
+                            <article class="project project--wide">
+                                <figure class="project__shot">
+                                    <a class="shot__link" data-lightbox data-lightbox-group="earlier" href="assets/projects/gelo-toolkit-1200.jpg">
+                                        <picture>
+                                            <source srcset="assets/projects/gelo-toolkit-600.webp 600w, assets/projects/gelo-toolkit-1200.webp 1200w" sizes="(min-width: 760px) 56vw, 92vw" type="image/webp">
+                                            <img src="assets/projects/gelo-toolkit-1200.jpg" srcset="assets/projects/gelo-toolkit-600.jpg 600w, assets/projects/gelo-toolkit-1200.jpg 1200w" sizes="(min-width: 760px) 56vw, 92vw" width="1200" height="833" loading="lazy" decoding="async" alt="Gelo’s Toolkit home page: a sidebar listing five role groups beside a grid of tool cards, starting with Knowledge Management.">
+                                        </picture>
+                                    </a>
+                                </figure>
+                                <div class="project__body">
+                                    <span class="case-kicker">2026 · Side project</span>
+                                    <h4>Gelo’s Toolkit</h4>
+                                    <p>
+                                        Twenty-four small browser tools grouped
+                                        by role: knowledge management,
+                                        enablement and training, web
+                                        development, technical writing, and an
+                                        everyday bucket. Color checks, Markdown
+                                        tables, diffs, JSON and CSV, image
+                                        resizing, currency and salary
+                                        conversion, all in one static page. No
+                                        framework, no accounts, no build step;
+                                        67 tests cover the pure logic.
+                                    </p>
+                                    <ul class="pills">
+                                        <li class="pill">Vanilla JS</li>
+                                        <li class="pill">ES modules</li>
+                                        <li class="pill">24 tools</li>
+                                    </ul>
+                                    <a href="https://gelogabz.github.io/gelo-toolkit/" target="_blank" rel="noopener">Open the toolkit<span class="visually-hidden"> (opens in a new tab)</span>
+                                        <span aria-hidden="true">↗</span></a>
+                                </div>
                             </article>
                         </div>
                     </div>

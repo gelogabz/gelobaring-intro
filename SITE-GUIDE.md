@@ -12,8 +12,8 @@ project kept out of the repo.
   a toolkit, training, and contact.
 - `case-studies.html` is the detail page: seven case studies (the four 2026 knowledge-system
   projects, a help-center migration, two full-stack Laravel applications, and a grounded AI
-  assistant), plus client sites, an AWS course, three Boot.dev builds, engineering notes,
-  evidence, and limits.
+  assistant), plus client sites, an AWS course, three Boot.dev builds, a browser toolkit,
+  engineering notes, evidence, and limits.
 - `km-standards-alignment.html` is the mapping layer: ISO 30401, CKM/MCKM, ITIL 4, KCS, and
   APQC set against the work, each row linking to the case study or career entry that supports
   it, with a visible Limits section. No certifications are claimed.
@@ -187,7 +187,7 @@ the no-JavaScript fallback, and print-only controls. `npm test` does not modify 
 | 01  | Context      | `#problem`     | The documentation problem and its cost                             |
 | 02  | How it fits  | `#system`      | The three-layer model and pipeline                                 |
 | 03  | Case studies | `#work`        | Four deep cases with jump links                                    |
-| 04  | Earlier work | `#earlier`     | Help center, internal tool, six client sites, capstone, coursework |
+| 04  | Earlier work | `#earlier`     | Six client sites, AWS study hub, Boot.dev builds, toolkit          |
 | 05  | Training     | `#training`    | Courses, awards, and education                                     |
 | 06  | Engineering  | `#engineering` | Architecture, code samples, delivery choices                       |
 | 07  | Evidence     | `#evidence`    | Output counts, sources, 2026 timeline                              |
@@ -352,6 +352,10 @@ the weights the CSS actually uses for the masthead, headlines, and labels.
   highlights grid, with automatic `01`–`06` numbering.
 - `.toolkit` / `.toolkit-card` — a hairline grid of six tool groups. Two columns from
   760px; each card carries a category, a one-line use, and pill tags.
+- `.projects` / `.project` — the earlier-work project grid (one column, two from 760px).
+  `.project--wide` spans both columns and splits into a screenshot and a `.project__body`
+  text column at 760px; the toolkit card uses it so a lone fifth card does not leave an empty
+  grid cell.
 - `.training` / `.training__item` — the training and education grid: three columns on
   desktop, two at 760px, one on phones. Each item carries a provider/date label.
 - `.interests` / `.interest` — the four-card after-hours grid on the picture desk: four
@@ -440,6 +444,7 @@ to re-check them:
 | Grounded assistant: ~1,100 docs, 8 tests | `bootdev-projs/ai-bot/` (`data/services.json`, `data/guides.json`, `tests/`)                                                                             |
 | Help-center migration                    | Staff work; no repo. Screenshot is the public help center (employer anonymized in copy)                                                                  |
 | Three Boot.dev builds                    | `bootdev-projs/static-site-gen/`, `bootdev-projs/asteroids-py/`, `bootdev-projs/bookbot/`                                                                 |
+| Gelo’s Toolkit: 24 tools, 67 tests       | `fun-projs/gelo-toolkit/js/registry.js` (`TOOLS`), `npm test` in `fun-projs/gelo-toolkit/`                                                                |
 
 Career claims come from the LinkedIn profile text, not from repository evidence. Re-check them
 against the profile before publishing:
@@ -475,8 +480,11 @@ Deliberate wording choices:
   original. The original repository has six contributors.
 - **The Boot.dev builds are guided coursework.** Asteroids, BookBot, and the static site
   generator are labeled as such; repository links are shared on request. The static site
-  generator is the one earlier card with a live page to link to. The grounded assistant (Case G) began as a Boot.dev
-  function-calling exercise and was rebuilt self-directed — the copy states that origin.
+  generator and Gelo’s Toolkit are the two earlier cards with a live page to link to. Gelo’s
+  Toolkit is a self-directed side project, not coursework; its 24 tools are grouped into five
+  role categories, and 67 unit tests cover the pure logic. The grounded assistant (Case G)
+  began as a Boot.dev function-calling exercise and was rebuilt self-directed — the copy
+  states that origin.
 - **Repository links are not published.** The capstone and coursework cards name the work and
   stack but link to no repository. The footer says links are shared on request; keep those in
   sync if that policy changes.
@@ -540,7 +548,8 @@ photo; re-render it the same way if the copy changes.
   logged-in views, or customer data.
 - Repository links for the capstone and Boot.dev builds are intentionally omitted. The footer
   says repository links are shared on request. Do not add them back without updating that
-  sentence.
+  sentence. Gelo’s Toolkit’s repository is public (and links to its live page), but the card
+  follows the same rule: live page only.
 - Two of the source repositories are public and still contain real brand names, internal
   docs, and `contexts/` material. Either sanitize them or do not link them from the
   site. The exact paths are in the private briefing.
@@ -720,8 +729,9 @@ Plate 09 (`40-daraga-church-mayon`) was copied from the LeaveNothing repo to cov
   layers, roles, projects, client-site cards, highlight cards, skills, and toolkit cards stay
   intact. Headings never split from their following content.
 - The highlights, skills, toolkit, projects, client-site, flow, layer, path, and
-  principle grids collapse to a single column for print. The picture-desk grid prints in
-  three columns, and each plate stays whole.
+  principle grids collapse to a single column for print, and `.project--wide` stacks its
+  picture above the text. The picture-desk grid prints in three columns, and each plate stays
+  whole.
 - The theme toggle, page nav, contents drawer and trigger, section pager, back-to-top link,
   progress bar, hero CTAs, clip transport controls, and lightbox are hidden.
 - The small byline avatar is hidden; the 160×200 contact portrait prints with its caption.
@@ -740,8 +750,8 @@ Plate 09 (`40-daraga-church-mayon`) was copied from the LeaveNothing repo to cov
   of each section, the edition index in the lead sidebar, and per-case deep links (`#case-a` …
   `#case-d`) are the way through it.
 - Client sites link to live pages; the AWS course and the Boot.dev builds carry screenshots.
-  Only the static site generator has a hosted page of its own, so it is the one earlier card
-  with an external link.
+  The static site generator and Gelo’s Toolkit have hosted pages of their own, so those are
+  the two earlier work cards with an external link.
 - The picture desk uses a plain CSS grid, not a layout library. The nine plates read
   left-to-right across each row, so the plate numbers run in order.
 - Photo dates come from EXIF where the file has it; a few frames are undated and labeled only
