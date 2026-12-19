@@ -12,8 +12,8 @@ project kept out of the repo.
   a toolkit, training, and contact.
 - `case-studies.html` is the detail page: seven case studies (the four 2026 knowledge-system
   projects, a help-center migration, two full-stack Laravel applications, and a grounded AI
-  assistant), plus client sites, an AWS course, three Boot.dev builds, a browser toolkit,
-  engineering notes, evidence, and limits.
+  assistant), plus client sites, an AWS course, three Boot.dev builds, two side projects
+  (a browser toolkit and a 3D town map), engineering notes, evidence, and limits.
 - `km-standards-alignment.html` is the mapping layer: ISO 30401, CKM/MCKM, ITIL 4, KCS, and
   APQC set against the work, each row linking to the case study or career entry that supports
   it, with a visible Limits section. No certifications are claimed.
@@ -187,7 +187,7 @@ the no-JavaScript fallback, and print-only controls. `npm test` does not modify 
 | 01  | Context      | `#problem`     | The documentation problem and its cost                             |
 | 02  | How it fits  | `#system`      | The three-layer model and pipeline                                 |
 | 03  | Case studies | `#work`        | Four deep cases with jump links                                    |
-| 04  | Earlier work | `#earlier`     | Six client sites, AWS study hub, Boot.dev builds, toolkit          |
+| 04  | Earlier work | `#earlier`     | Six client sites, AWS study hub, Boot.dev builds, two side projects |
 | 05  | Training     | `#training`    | Courses, awards, and education                                     |
 | 06  | Engineering  | `#engineering` | Architecture, code samples, delivery choices                       |
 | 07  | Evidence     | `#evidence`    | Output counts, sources, 2026 timeline                              |
@@ -354,8 +354,9 @@ the weights the CSS actually uses for the masthead, headlines, and labels.
   760px; each card carries a category, a one-line use, and pill tags.
 - `.projects` / `.project` — the earlier-work project grid (one column, two from 760px).
   `.project--wide` spans both columns and splits into a screenshot and a `.project__body`
-  text column at 760px; the toolkit card uses it so a lone fifth card does not leave an empty
-  grid cell.
+  text column at 760px; the two side-project cards use it. `.project--wide.project--flip`
+  moves the screenshot to the second column so the pair alternates. Below 760px both stack
+  picture-first.
 - `.training` / `.training__item` — the training and education grid: three columns on
   desktop, two at 760px, one on phones. Each item carries a provider/date label.
 - `.interests` / `.interest` — the four-card after-hours grid on the picture desk: four
@@ -445,6 +446,7 @@ to re-check them:
 | Help-center migration                    | Staff work; no repo. Screenshot is the public help center (employer anonymized in copy)                                                                  |
 | Three Boot.dev builds                    | `bootdev-projs/static-site-gen/`, `bootdev-projs/asteroids-py/`, `bootdev-projs/bookbot/`                                                                 |
 | Gelo’s Toolkit: 24 tools, 67 tests       | `fun-projs/gelo-toolkit/js/registry.js` (`TOOLS`), `npm test` in `fun-projs/gelo-toolkit/`                                                                |
+| Gubat map: 4,508 buildings, 244 tests    | `fun-projs/gubat-interactive-map-proj/SITE-DETAILS.md` (data tables); `node --test tests/*.test.cjs tests/*.test.mjs tests/tools/*.test.mjs`             |
 
 Career claims come from the LinkedIn profile text, not from repository evidence. Re-check them
 against the profile before publishing:
@@ -480,11 +482,20 @@ Deliberate wording choices:
   original. The original repository has six contributors.
 - **The Boot.dev builds are guided coursework.** Asteroids, BookBot, and the static site
   generator are labeled as such; repository links are shared on request. The static site
-  generator and Gelo’s Toolkit are the two earlier cards with a live page to link to. Gelo’s
-  Toolkit is a self-directed side project, not coursework; its 24 tools are grouped into five
-  role categories, and 67 unit tests cover the pure logic. The grounded assistant (Case G)
-  began as a Boot.dev function-calling exercise and was rebuilt self-directed — the copy
-  states that origin.
+  generator, Gelo’s Toolkit, and the Gubat map are the three earlier cards with a live page to
+  link to. The last two are self-directed side projects, not coursework: Gelo’s Toolkit has 24
+  tools in five role categories with 67 unit tests, and the Gubat map has 4,508
+  satellite-derived building footprints with 244 tests. The grounded assistant (Case G) began
+  as a Boot.dev function-calling exercise and was rebuilt self-directed — the copy states that
+  origin.
+- **The Gubat map is a port, and carries other people’s data.** It is built after
+  [mrdoob/slop-newyork](https://github.com/mrdoob/slop-newyork) (MIT; the licence travels with
+  the repo, not the portfolio card), with streets, coastline, blocks, water, landmarks and
+  street trees from OpenStreetMap (ODbL 1.0) and building footprints from Microsoft Global ML
+  (CDLA Permissive 2.0) merged with Google Open Buildings v3 (CC BY-4.0 / ODbL). The card copy
+  credits OpenStreetMap and the satellite-derived footprints; the map itself shows its own
+  credits on screen. Keep those notices in the project’s `README.md` and generated headers,
+  and never hand-edit its generated `js/*-geodata.js` files.
 - **Repository links are not published.** The capstone and coursework cards name the work and
   stack but link to no repository. The footer says links are shared on request; keep those in
   sync if that policy changes.
@@ -750,8 +761,9 @@ Plate 09 (`40-daraga-church-mayon`) was copied from the LeaveNothing repo to cov
   of each section, the edition index in the lead sidebar, and per-case deep links (`#case-a` …
   `#case-d`) are the way through it.
 - Client sites link to live pages; the AWS course and the Boot.dev builds carry screenshots.
-  The static site generator and Gelo’s Toolkit have hosted pages of their own, so those are
-  the two earlier work cards with an external link.
+  The static site generator, Gelo’s Toolkit, and the Gubat map have hosted pages of their own,
+  so those are the three earlier work cards with an external link. The Gubat map needs a
+  WebGPU browser (Chrome/Edge 113+, Safari 26+); the card does not say so.
 - The picture desk uses a plain CSS grid, not a layout library. The nine plates read
   left-to-right across each row, so the plate numbers run in order.
 - Photo dates come from EXIF where the file has it; a few frames are undated and labeled only

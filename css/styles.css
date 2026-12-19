@@ -1761,6 +1761,10 @@ figcaption b {
     .project--wide .project__shot {
         margin: 0;
     }
+
+    .project--wide.project--flip .project__shot {
+        order: 2;
+    }
 }
 
 .site-grid {

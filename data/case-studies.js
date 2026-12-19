@@ -1766,14 +1766,15 @@ window.PAGES["case-studies"] = {
     `<section class="section" id="earlier">
                     <span class="section-num">04</span>
                     <h2>
-                        Client sites, a study hub, and a toolkit.
+                        Client sites, a study hub, and two side projects.
                     </h2>
                     <p class="lede mb-4">
                         The help center migration, the Laravel applications, and
                         the grounded assistant now have full case studies above.
                         What is left here is the client work and the
                         self-directed builds: six production sites, an AWS study
-                        hub, three Boot.dev programs, and one browser toolkit.
+                        hub, three Boot.dev programs, and two side projects I
+                        built on my own time.
                     </p>
 
                     <div class="divider-top">
@@ -2077,11 +2078,11 @@ window.PAGES["case-studies"] = {
                     </div>
 
                     <div class="divider-top">
-                        <h3 class="subhead">Side project, 2026</h3>
+                        <h3 class="subhead">Side projects, 2026</h3>
                         <p class="small muted">
-                            One browser toolkit, built from scratch and covered
-                            by tests. Everything runs in the tab; nothing is
-                            uploaded.
+                            Two browser projects, both plain HTML and ES modules
+                            with no build step: a toolkit of small utilities and
+                            a 3D map of my hometown. Links open the live pages.
                         </p>
                         <div class="projects">
                             <article class="project project--wide">
@@ -2114,6 +2115,42 @@ window.PAGES["case-studies"] = {
                                         <li class="pill">24 tools</li>
                                     </ul>
                                     <a href="https://gelogabz.github.io/gelo-toolkit/" target="_blank" rel="noopener">Open the toolkit<span class="visually-hidden"> (opens in a new tab)</span>
+                                        <span aria-hidden="true">↗</span></a>
+                                </div>
+                            </article>
+
+                            <article class="project project--wide project--flip">
+                                <figure class="project__shot">
+                                    <a class="shot__link" data-lightbox data-lightbox-group="earlier" href="assets/projects/gubat-map-1200.jpg">
+                                        <picture>
+                                            <source srcset="assets/projects/gubat-map-600.webp 600w, assets/projects/gubat-map-1200.webp 1200w" sizes="(min-width: 760px) 56vw, 92vw" type="image/webp">
+                                            <img src="assets/projects/gubat-map-1200.jpg" srcset="assets/projects/gubat-map-600.jpg 600w, assets/projects/gubat-map-1200.jpg 1200w" sizes="(min-width: 760px) 56vw, 92vw" width="1200" height="675" loading="lazy" decoding="async" alt="The Gubat Interactive Map at golden hour: the town and its bay seen from the air, with the minimap, mode bar, and speed readout drawn over the scene.">
+                                        </picture>
+                                    </a>
+                                </figure>
+                                <div class="project__body">
+                                    <span class="case-kicker">2026 · Side project</span>
+                                    <h4>Gubat Interactive Map</h4>
+                                    <p>
+                                        An interactive 3D map of Gubat,
+                                        Sorsogon, built after mrdoob’s Slop New
+                                        York. Walk, drive, cycle, or fly through
+                                        the town, then open the street atlas
+                                        with the M key. Streets, coastline,
+                                        blocks, and water come from
+                                        OpenStreetMap; the 4,508 buildings are
+                                        satellite-derived footprints; the town’s
+                                        own landmarks sit where the town knows
+                                        them, and traffic drives the real street
+                                        graph. three.js on WebGPU, no build
+                                        step, 244 tests.
+                                    </p>
+                                    <ul class="pills">
+                                        <li class="pill">three.js</li>
+                                        <li class="pill">WebGPU</li>
+                                        <li class="pill">OpenStreetMap</li>
+                                    </ul>
+                                    <a href="https://gelogabz.github.io/gubat-interactive-map-proj/" target="_blank" rel="noopener">Open the map<span class="visually-hidden"> (opens in a new tab)</span>
                                         <span aria-hidden="true">↗</span></a>
                                 </div>
                             </article>
