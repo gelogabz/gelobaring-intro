@@ -10,10 +10,12 @@ project kept out of the repo.
 
 - `index.html` is the portfolio: nine highlights, a five-role career timeline, skills,
   a toolkit, training, and contact.
-- `case-studies.html` is the detail page: seven case studies (the four 2026 knowledge-system
-  projects, a help-center migration, two full-stack Laravel applications, and a grounded AI
-  assistant), plus client sites, an AWS course, three Boot.dev builds, two side projects
-  (a browser toolkit and a 3D town map), engineering notes, evidence, and limits.
+- `case-studies.html` is the detail page, in nine sections: context, how the work fits, seven
+  case studies (the four 2026 knowledge-system projects, a help-center migration, two
+  full-stack Laravel applications, and a grounded AI assistant), current work (two side
+  projects and the study builds), earlier work (six client sites), training, engineering,
+  evidence, and limits. Current and earlier work are separate sections on purpose: the
+  self-directed builds are live and ongoing, the client sites are finished 2023 work.
 - `km-standards-alignment.html` is the mapping layer: ISO 30401, CKM/MCKM, ITIL 4, KCS, and
   APQC set against the work, each row linking to the case study or career entry that supports
   it, with a visible Limits section. No certifications are claimed.
@@ -40,7 +42,7 @@ the journal's to serve.
 ```
 gelobaring-intro/
 ├── index.html              portfolio: highlights, career, skills, toolkit, training, contact
-├── case-studies.html       detail: seven case studies, earlier work, training, engineering, limits
+├── case-studies.html       detail: seven case studies, current and earlier work, training, engineering, limits
 ├── km-standards-alignment.html  mapping: ISO 30401, CKM/MCKM, ITIL 4, KCS, APQC, limits
 ├── photography.html        Off the Clock: 9 plates in a 3×3 grid, journal handoff, after-hours notes
 ├── robots.txt              crawler policy; points to the sitemap
@@ -50,7 +52,11 @@ gelobaring-intro/
 ├── tests/
 │   ├── server.mjs          ephemeral static server used by the browser tests
 │   ├── static.test.mjs     data, asset, link, and safety checks
-│   └── browser.test.mjs    Playwright behavior and axe accessibility checks
+│   ├── browser.test.mjs    Playwright behavior and axe accessibility checks
+│   └── markdown.test.mjs   fails when markdown_versions/ falls behind the site
+├── tools/
+│   ├── markdown.mjs        renders each page to Markdown (shared by the build and the test)
+│   └── build-markdown.mjs  `npm run markdown` — writes markdown_versions/*.md
 ├── css/
 │   ├── tokens.css          design system: palette, type scale, spacing, z-index
 │   ├── styles.css          newspaper structure: masthead, nav, lead, ruled grids, plates
@@ -88,6 +94,7 @@ gelobaring-intro/
 │   ├── gelo-portrait-320.* contact portrait, 1x (4:5)
 │   ├── gelo-portrait-640.* contact portrait, 2x
 │   └── signature.png       personal mark
+├── markdown_versions/      generated Markdown copies of the four pages (+ a README)
 ├── .gitignore              excludes local/private material from the repo
 ├── video/                  HyperFrames source for the clips; gitignored, not deployed
 ├── README.md               short introduction to the site
@@ -123,7 +130,9 @@ asset and anchor, the four-link navigation, contents/section parity, native list
 markup, image alt text and dimensions, safe external links, horizontal overflow at
 320/390/1280px, axe WCAG A/AA in light and dark themes, the theme toggle, the contents drawer,
 the lightbox, clip playback (in view, on request, and off screen), reduced-motion handling,
-the no-JavaScript fallback, and print-only controls. `npm test` does not modify the site.
+the no-JavaScript fallback, print-only controls, and that `markdown_versions/`
+matches the site. `npm test` does not modify the site (the Markdown check renders in memory
+and compares; `npm run markdown` is the only thing that writes).
 
 ## Edit it
 
@@ -143,7 +152,8 @@ the no-JavaScript fallback, and print-only controls. `npm test` does not modify 
 | Contact details                     | all four HTML files — `.contact` block                                                           |
 | Author portrait and byline          | `index.html` — `.author-card`; `js/render.js` — `.byline-avatar`                                 |
 | Case-study copy                     | `data/case-studies.js` — the `#work` part                                                        |
-| Earlier projects, client sites      | `data/case-studies.js` — the `#earlier` part                                                     |
+| Current work (side projects, study)  | `data/case-studies.js` — the `#current` part                                                     |
+| Earlier work, client sites          | `data/case-studies.js` — the `#earlier` part                                                     |
 | Client site screenshots             | `assets/sites/` — six home-page captures                                                         |
 | Engineering notes, code samples     | `data/case-studies.js` — the `#engineering` part                                                 |
 | Evidence table and timeline         | `data/case-studies.js` — the `#evidence` part                                                    |
@@ -185,13 +195,14 @@ the no-JavaScript fallback, and print-only controls. `npm test` does not modify 
 | #   | Section      | ID             | Role                                                               |
 | --- | ------------ | -------------- | ------------------------------------------------------------------ |
 | 01  | Context      | `#problem`     | The documentation problem and its cost                             |
-| 02  | How it fits  | `#system`      | The three-layer model and pipeline                                 |
-| 03  | Case studies | `#work`        | Four deep cases with jump links                                    |
-| 04  | Earlier work | `#earlier`     | Six client sites, AWS study hub, Boot.dev builds, two side projects |
-| 05  | Training     | `#training`    | Courses, awards, and education                                     |
-| 06  | Engineering  | `#engineering` | Architecture, code samples, delivery choices                       |
-| 07  | Evidence     | `#evidence`    | Output counts, sources, 2026 timeline                              |
-| 08  | Limits       | `#limits`      | What is not proven                                                 |
+| 02  | How it fits  | `#system`      | The method, four capabilities, working principles                  |
+| 03  | Case studies | `#work`        | Seven cases, with an at-a-glance index above them                  |
+| 04  | Current work | `#current`     | Two side projects plus the AWS course and Boot.dev builds          |
+| 05  | Earlier work | `#earlier`     | Six client sites, 2023                                             |
+| 06  | Training     | `#training`    | Courses, awards, and education                                     |
+| 07  | Engineering  | `#engineering` | Architecture, code samples, delivery choices                       |
+| 08  | Evidence     | `#evidence`    | Output counts, sources, 2026 timeline                              |
+| 09  | Limits       | `#limits`      | What is not proven                                                 |
 | —   | Contact      | `#contact`     | Email, LinkedIn, GitHub                                            |
 
 `km-standards-alignment.html`
@@ -309,9 +320,26 @@ stock rather than black holes.
 | `--khaki`    | `#f4ecdc` | Page background (light)                              |
 | `--black`    | `#001f17` | Body text (light theme); dark ink is overridden      |
 
+Dark mode is a full override of the semantic block, not a filter: the desk, sheet, raised
+cards, and panels sit on four close but distinct surfaces, and product screenshots are dimmed
+(`brightness(0.84)`) so light-UI captures do not glare off the dark page. The lightbox shows
+them undimmed.
+
 Typography: **Outfit** for display and UI labels, **Google Sans Flex** for body copy. The
 Google Fonts request loads Outfit 400/500/600/700/800 and Google Sans Flex 400/500/600/700 —
 the weights the CSS actually uses for the masthead, headlines, and labels.
+
+**Body copy sits at 1.62 line-height** (`body`), with 1.55–1.6 on summaries and 1.5 on
+figcaptions — all inside the 1.5–1.75 band, so line-height is not a lever here.
+
+**Nothing in the label scale is below 11px.** A 2026-12-21 pass found 55 declarations between
+0.5rem and 0.68rem — i.e. 8–11px — across the pills, table headers, captions, the case meta
+line, the masthead ears, and the footer colophon. Small uppercase with wide tracking is the
+newspaper voice, but at 8px it renders as mush at 100% zoom. The scale was remapped:
+`0.5`–`0.56rem` all collapse to `0.6875rem` (11px), then `0.58 → 0.7`, `0.6 → 0.72`,
+`0.62 → 0.74`, `0.64 → 0.76`, `0.66 → 0.78`, `0.68 → 0.8`. The sub-0.6rem spread was a
+four-step ladder inside 1px — invisible as hierarchy, so collapsing it costs nothing. The
+masthead tagline's `clamp()` floor was raised to match.
 
 ### Newspaper components
 
@@ -350,19 +378,34 @@ the weights the CSS actually uses for the masthead, headlines, and labels.
   covers the card for a full-card target. Cards carry `P. 01`–`P. 09` page labels.
 - `.skills` / `.skill` — a hairline grid of six capabilities. Same breakpoints as the
   highlights grid, with automatic `01`–`06` numbering.
-- `.toolkit` / `.toolkit-card` — a hairline grid of six tool groups. Two columns from
-  760px; each card carries a category, a one-line use, and pill tags.
-- `.projects` / `.project` — the earlier-work project grid (one column, two from 760px).
-  `.project--wide` spans both columns and splits into a screenshot and a `.project__body`
-  text column at 760px; the two side-project cards use it. `.project--wide.project--flip`
-  moves the screenshot to the second column so the pair alternates. Below 760px both stack
-  picture-first.
+- `.toolkit` / `.toolkit-card` — the six tool groups as two CSS columns with a
+  `column-rule` between them; each card is a rule-topped block that cannot be split across
+  the column (`break-inside: avoid`). Columns rather than a grid because the groups are
+  wildly different lengths — a grid row would stretch the short group into empty space.
+  One column below 760px.
+- `.projects` / `.project` — the project grid used by current work (one column, two from
+  760px). `.project--wide` spans both columns and splits into a screenshot and a
+  `.project__body` text column at 760px; the two side-project cards use it.
+  `.project--wide.project--flip` moves the screenshot to the second column so the pair
+  alternates. Below 760px both stack picture-first.
 - `.training` / `.training__item` — the training and education grid: three columns on
   desktop, two at 760px, one on phones. Each item carries a provider/date label.
 - `.interests` / `.interest` — the four-card after-hours grid on the picture desk: four
   columns on desktop, two at 700px, one on phones.
 - `.case` / `.case-grid` — each case study is a feature with a ruled head, a body column, and
-  a sidebar for facts and links.
+  a sidebar for facts and links. The head carries the kicker, headline, summary, a `.case-meta`
+  line (role and span), the skill pills, and a `.case-shows` takeaway; the measured numbers
+  stay in the sidebar. **Every case opens with a `3px double` rule**, including the first:
+  `#work` now starts with the lede and the `.glance` index, so Case A needs the separator as
+  much as the rest. (The old `.case:first-of-type { border-top: 0 }` was written when Case A
+  sat directly under the section head; it is gone.)
+- `.glance` — the seven-case index table at the top of `#work`: case, one-line purpose, skills,
+  span, each row linking to its case. It replaces the old `.paths` jump list.
+- `.flow` — the four-step method grid (find the truth, decide what matters, make it usable,
+  keep it current) in `#system`.
+- `.capabilities` / `.capability` — the four capability cards in `#system` (knowledge
+  management, enablement and learning, web and front-end, AI and automation), each with a
+  label, a headline, a description, and `.capability__proof` links to the work that shows it.
 - `.plates-grid` / `.plate` — the picture-desk grid. CSS grid: one column on phones, two from
   620px, three from 960px, so the nine plates land as a 3×3 on desktop. Each `.plate` is a
   bordered figure with a plate number, title, subject, and a one-line note. Grid tiles crop to
@@ -372,7 +415,7 @@ the weights the CSS actually uses for the masthead, headlines, and labels.
   case-study stills and the picture-desk plates. Arrow keys move within a group; Escape and
   the close button dismiss it and return focus to the link that opened it. Each link points at
   the full-size file; the script intercepts the click. Groups come from `data-lightbox-group`
-  (`case-a` … `case-g`, `earlier`, `sites`).
+  (`case-a` … `case-g`, `current`, `sites`).
 - `.case-video` — a clip: a bordered frame holding the `<video>`, a `figcaption`
   row with the caption and a play/pause button, and a still that only shows in print. The
   button sits under the frame, never over the picture. It carries the case-study openings and
@@ -380,7 +423,6 @@ the weights the CSS actually uses for the masthead, headlines, and labels.
   of it is on screen, pauses it when it leaves, and leaves it still under
   `prefers-reduced-motion: reduce`. There is no `autoplay` attribute; the script decides.
 - `.field-notes` / `.pullquote` — the after-hours essay and the ruled pull quote on the picture desk.
-- `.panel-dark` — the forest supplement that carries the pipeline, layers, and principles.
 - `.code-tabs` — the tabbed code showcase in the engineering section: a `role="tablist"` row
   over `role="tabpanel"` panels, each panel reusing `.code-wrap` for its caption and `<pre>`.
   Selection and arrow / Home / End keys are wired in `main.js` (roving tabindex, one panel at
@@ -401,18 +443,37 @@ Light theme:
 | Muted `#4a5f56` on khaki        | 5.84:1     | AA                        |
 | **Teal `#00a385` on khaki**     | **2.72:1** | **Fails — graphics only** |
 
-Dark theme, measured against the page `#131c18`:
+Dark theme, measured against the page `#0f1211`:
 
-| Pair                           | Ratio   | Verdict |
-| ------------------------------ | ------- | ------- |
-| Khaki `#f4ecdc` on page        | 14.81:1 | AAA     |
-| Ink-2 `#dbe7dd` on page        | 13.66:1 | AAA     |
-| `--teal-800` `#9fe3d4` on page | 11.94:1 | AAA     |
-| Muted `#b9c7bd` on page        | 9.91:1  | AAA     |
-| Muted-2 `#a6b7ad` on page      | 8.28:1  | AAA     |
+| Pair                            | Ratio   | Verdict |
+| ------------------------------- | ------- | ------- |
+| Ink `#ded4bd` on page           | 12.79:1 | AAA     |
+| Ink-2 `#c2ccbb` on page         | 11.34:1 | AAA     |
+| `--teal-900` `#85d5c3` on page  | 11.03:1 | AAA     |
+| `--teal-800` `#67bfac` on page  | 8.63:1  | AAA     |
+| Muted `#8a9990` on page         | 6.31:1  | AAA     |
 
-On raised `#1c2a24` surfaces the same text still clears AAA: khaki 12.72, muted 8.51,
-muted-2 7.11, accent 10.25. On panels `#22332c`: khaki 11.33, muted 7.58, accent 9.13.
+`--muted-2` collapses into `--muted` in dark mode. The raised surface sits only 1.16:1 above
+the page, so a second, dimmer step cannot clear 4.5:1 on it — one secondary level is better
+than shipping one that fails.
+
+On raised `#1a2220` surfaces: ink 11.02, ink-2 9.78, accent 7.44, muted 5.44.
+On panels `#1e2825`: ink 10.29, accent 6.95, muted 5.08.
+
+Two rules the dark theme is built on, both learned the hard way:
+
+1. **The reading surface is nearly neutral.** `#0f1211` is ~9% saturation: a charcoal with a
+   whisper of green, not a green panel. Long-form text on a saturated surface reads tinted
+   and tiring. The green identity lives in the accents, in the raised cards (`#1a2220`), and
+   in the panels (`#1e2825`) — surfaces that hold less text and can carry more colour. The
+   desk (`#070a09`) stays a shade darker than the sheet, so the page still reads as a lit
+   sheet on a desk rather than a hole in one.
+2. **The ladder is shallower than light mode's, and that is deliberate.** Light runs
+   14.8 → 12.2 → 5.8 → 4.6; dark runs 12.8 → 11.3 → 6.3. Copying light's *ratio* (muted at
+   ~39% of ink) would push the floor under 4.5:1. The 2026-12-21 revision pulled the whole
+   ladder down from 14.8/9.9/8.3/11.9: every pair passed AAA, but at those levels secondary
+   copy competed with the body text and the accents glowed, which read as flat and washed
+   out. High contrast is not the same thing as hierarchy.
 
 If you add a color, measure it in both themes before it becomes text.
 
@@ -499,8 +560,13 @@ Deliberate wording choices:
 - **Repository links are not published.** The capstone and coursework cards name the work and
   stack but link to no repository. The footer says links are shared on request; keep those in
   sync if that policy changes.
+- **Current work is separated from earlier work.** `#current` holds the two side projects and
+  the AWS course and Boot.dev builds (live and ongoing); `#earlier` holds only the six 2023
+  client sites. Keep the split when adding a project: if it is still being worked on, it goes
+  in `#current`.
 - **Every employer is anonymized.** Client sites remain named and linked; the internal
-  invoice system is anonymized in Case E. The help-center screenshot (Case F) shows the public
+  invoice system is anonymized in Case E. (The old `#system` copy named the employer once; the
+  2026-12-21 rewrite removed it.) The help-center screenshot (Case F) shows the public
   help center as-is, while the surrounding copy stays anonymized.
 - **Output counts are not impact metrics.** Usage, completion, and repeat-question volume were
   not instrumented; the limits section says so.
@@ -519,10 +585,10 @@ GitHub Pages, no build required:
    - `url` in the JSON-LD blocks on all four pages
    - `<loc>` entries in `sitemap.xml`, and the `Sitemap:` line in `robots.txt`
 3. Commit `index.html`, `case-studies.html`, `photography.html`, `robots.txt`, `sitemap.xml`,
-   `css/`, `js/`, `assets/` (including `assets/video/`), `.gitignore`, `README.md`, and this
-   guide. `package.json` and `tests/` are optional in production; commit them if you want the
-   checks to travel with the repo. Do **not** commit `video/` (the HyperFrames source); it is
-   gitignored as `/video/`.
+   `css/`, `js/`, `assets/` (including `assets/video/`), `markdown_versions/`, `.gitignore`,
+   `README.md`, and this guide. `package.json`, `tests/`, and `tools/` are optional in
+   production; commit them if you want the checks to travel with the repo. Do **not** commit
+   `video/` (the HyperFrames source); it is gitignored as `/video/`.
 4. **Do not** commit `SHOWCASE-BRIEFING.md`, `SHOWCASE-COMMENTS.md`, the `old/` folder, the
    parent workspace, `AGENTS.md` files, or `contexts/` directories. The `.gitignore`
    already excludes `old/`, `showcase-comments.md`, `.DS_Store`, `*.pdf`, and `/video/`.
@@ -719,9 +785,51 @@ Plate 09 (`40-daraga-church-mayon`) was copied from the LeaveNothing repo to cov
 - [x] `prefers-reduced-motion` respected
 - [x] All images have alt text (decorative signature and byline avatar use `alt=""`)
 - [x] Responsive from 320px to 1440px, no page-level horizontal scroll
+- [x] Press states use the independent `translate` property, never `transform`. Several
+      controls are positioned with a transform of their own (the contents trigger is
+      `translateY(-50%)`); a `transform` in an `:active` rule replaces it rather than adding
+      to it, and the control jumps by half its height on press
+- [x] Touch: `touch-action: manipulation` and an intentional tap highlight on controls;
+      pager links, back-to-top, and the two small buttons raised to a 44px minimum on
+      coarse pointers (`@media (pointer: coarse)`), so the desktop chrome stays tight
+- [x] Figures that sit in a column (the lead stat box, `td.num`) use
+      `font-variant-numeric: tabular-nums`
 - [x] `<noscript>` notice explains the JavaScript requirement and gives the contact email
 - [ ] Verify tab order once in a real browser after editing
 - [ ] Run one screen-reader pass (VoiceOver or NVDA) before publishing
+
+## Markdown export
+
+`markdown_versions/` holds a plain-Markdown copy of all four pages, for sending the content to
+a person or an AI agent without opening the site. The site stays JavaScript-rendered; this is
+the escape hatch.
+
+The files are **generated, never hand-written**. `tools/markdown.mjs` opens each page in a
+headless browser, walks the rendered DOM, and writes Markdown; `tools/build-markdown.mjs`
+(`npm run markdown`) writes the four files. Because the source is the rendered page, the text
+matches what the site actually shows, including anything built by `js/render.js`.
+
+```sh
+npm run markdown     # rewrite markdown_versions/*.md
+```
+
+`tests/markdown.test.mjs` regenerates the same output in memory and compares it with the
+committed files, so **`npm test` fails when the Markdown falls behind the site**. Run
+`npm run markdown` after any content change and commit both.
+
+How the converter reads the page:
+
+- Headings keep their level; a section's `.section-num` is folded into its `h2` (`## 01 · …`).
+- `.pills` becomes one `**Skills:**` or `**Tags:**` line instead of a bullet list.
+- `.case-meta`, `.hl-card__meta`, and `.lead__byline` join their spans with ` · `, because
+  the site separates them with CSS rather than characters.
+- `.glance`, the standards tables, and the evidence table become GFM tables; `<pre>` becomes a
+  fenced code block; `<dl>` becomes a `- **Term** — definition` list.
+- Images and clips become `![alt text](path)` — the description travels, the file does not.
+  Decorative images (`alt=""`), buttons, icons, the contents dialog, and the section pagers are
+  dropped.
+- Links to the other pages are absolute (the live site); same-page links stay as `#anchors`.
+- Contact details are read from the footer, so they stay in step with it.
 
 ## Print
 
@@ -730,19 +838,20 @@ Plate 09 (`40-daraga-church-mayon`) was copied from the LeaveNothing repo to cov
 - The sheet drops its desk frame and paper texture and prints white. The masthead keeps its
   rules and ears; the title prints at 40pt.
 - Panels invert to white; links print black and external URLs expand in parentheses.
-- Output is A4 with 16mm margins. The portfolio is 8 pages; the detail page is 23 pages; the
-  standards page is 8 pages; the picture desk is 4 pages.
+- Output is A4 with 16mm margins. Measured in Chrome at 2026-12-21: the portfolio is 8 pages,
+  the detail page is 41, the standards page is 8, and the picture desk is 4. The detail page is
+  long by design (seven cases with clips and screenshots); the counts drift as content changes,
+  so re-measure rather than trusting them.
 - The lead collapses to one column, with the stat/index and notice boxes side by side beneath.
 - Screenshots cap at 260px; tall screenshots at 340px; client-site captures cap at 150px and
   stay top-aligned; diagrams stop scrolling and shrink to the page width. A case-study clip
   prints its poster still (capped at 300px) and drops the play/pause button.
 - `.case` is allowed to break across pages; individual figures, clips, notes, flow steps,
-  layers, roles, projects, client-site cards, highlight cards, skills, and toolkit cards stay
-  intact. Headings never split from their following content.
-- The highlights, skills, toolkit, projects, client-site, flow, layer, path, and
-  principle grids collapse to a single column for print, and `.project--wide` stacks its
-  picture above the text. The picture-desk grid prints in three columns, and each plate stays
-  whole.
+  capability cards, roles, projects, client-site cards, highlight cards, skills, and toolkit
+  cards stay intact. Headings never split from their following content.
+- The highlights, skills, toolkit, projects, client-site, flow, capability, and principle
+  grids collapse to a single column for print, and `.project--wide` stacks its picture above
+  the text. The picture-desk grid prints in three columns, and each plate stays whole.
 - The theme toggle, page nav, contents drawer and trigger, section pager, back-to-top link,
   progress bar, hero CTAs, clip transport controls, and lightbox are hidden.
 - The small byline avatar is hidden; the 160×200 contact portrait prints with its caption.
@@ -758,11 +867,11 @@ Plate 09 (`40-daraga-church-mayon`) was copied from the LeaveNothing repo to cov
   count; the detail page states that in **Limits** rather than inventing a number.
 - The canonical URLs are defaults. Update them if the site moves.
 - The detail page is long by design. The contents drawer, the previous / next links at the end
-  of each section, the edition index in the lead sidebar, and per-case deep links (`#case-a` …
-  `#case-d`) are the way through it.
+  of each section, the edition index in the lead sidebar, the `.glance` index at the top of
+  `#work`, and per-case deep links (`#case-a` … `#case-g`) are the way through it.
 - Client sites link to live pages; the AWS course and the Boot.dev builds carry screenshots.
   The static site generator, Gelo’s Toolkit, and the Gubat map have hosted pages of their own,
-  so those are the three earlier work cards with an external link. The Gubat map needs a
+  so those are the three current-work cards with an external link. The Gubat map needs a
   WebGPU browser (Chrome/Edge 113+, Safari 26+); the card does not say so.
 - The picture desk uses a plain CSS grid, not a layout library. The nine plates read
   left-to-right across each row, so the plate numbers run in order.

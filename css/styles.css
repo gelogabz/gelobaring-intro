@@ -184,7 +184,7 @@ main:focus {
 
 .mono {
     font-family: var(--font-display);
-    font-size: 0.62rem;
+    font-size: 0.74rem;
     font-weight: 600;
     letter-spacing: 0.12em;
     text-transform: uppercase;
@@ -259,7 +259,7 @@ main:focus {
     gap: 0.5rem;
     margin: 0 0 0.55rem;
     font-family: var(--font-display);
-    font-size: 0.6rem;
+    font-size: 0.72rem;
     font-weight: 600;
     letter-spacing: 0.18em;
     text-transform: uppercase;
@@ -289,7 +289,7 @@ main:focus {
     padding: 0.1rem 0.35rem;
     border: 1px solid currentColor;
     font-family: var(--font-display);
-    font-size: 0.58rem;
+    font-size: 0.7rem;
     font-weight: 600;
     letter-spacing: 0.1em;
     line-height: 1;
@@ -313,7 +313,7 @@ main:focus {
     padding: 0.55rem var(--gutter);
     border-bottom: 1px solid var(--ink);
     font-family: var(--font-display);
-    font-size: 0.58rem;
+    font-size: 0.7rem;
     font-weight: 500;
     letter-spacing: 0.14em;
     text-transform: uppercase;
@@ -338,7 +338,7 @@ main:focus {
     padding: 1rem var(--gutter);
     border-right: 1px solid var(--ink);
     font-family: var(--font-display);
-    font-size: 0.58rem;
+    font-size: 0.7rem;
     font-weight: 600;
     letter-spacing: 0.12em;
     line-height: 1.35;
@@ -361,7 +361,7 @@ main:focus {
 .masthead__kicker {
     margin: 0 0 0.35rem;
     font-family: var(--font-display);
-    font-size: 0.62rem;
+    font-size: 0.74rem;
     font-weight: 600;
     letter-spacing: 0.3em;
     text-transform: uppercase;
@@ -382,7 +382,7 @@ main:focus {
 .masthead__tagline {
     margin: 0.65rem 0 0;
     font-family: var(--font-display);
-    font-size: clamp(0.54rem, 1.1vw, 0.68rem);
+    font-size: clamp(0.6875rem, 1.1vw, 0.8rem);
     font-weight: 600;
     letter-spacing: 0.24em;
     text-transform: uppercase;
@@ -409,7 +409,7 @@ main:focus {
     padding: 0.55rem 0.8rem;
     background: var(--bg);
     font-family: var(--font-display);
-    font-size: 0.62rem;
+    font-size: 0.74rem;
     font-weight: 600;
     letter-spacing: 0.14em;
     line-height: 1.2;
@@ -475,7 +475,7 @@ main:focus {
     border-top: 1px solid var(--ink);
     border-bottom: 1px solid var(--rule-strong);
     font-family: var(--font-display);
-    font-size: 0.58rem;
+    font-size: 0.7rem;
     font-weight: 500;
     letter-spacing: 0.12em;
     text-transform: uppercase;
@@ -524,7 +524,7 @@ main:focus {
     background: transparent;
     color: var(--ink);
     font-family: var(--font-display);
-    font-size: 0.6rem;
+    font-size: 0.72rem;
     font-weight: 600;
     letter-spacing: 0.14em;
     line-height: 1.2;
@@ -579,7 +579,7 @@ main:focus {
     padding-bottom: 0.35rem;
     border-bottom: 1px solid var(--ink);
     font-family: var(--font-display);
-    font-size: 0.56rem;
+    font-size: 0.6875rem;
     font-weight: 600;
     letter-spacing: 0.18em;
     text-transform: uppercase;
@@ -610,7 +610,7 @@ main:focus {
     display: inline-block;
     border-bottom: 1px solid currentColor;
     font-family: var(--font-display);
-    font-size: 0.56rem;
+    font-size: 0.6875rem;
     font-weight: 600;
     letter-spacing: 0.12em;
     text-transform: uppercase;
@@ -634,6 +634,7 @@ main:focus {
 }
 
 .stat {
+    margin: 0;
     padding: 0.6rem 0.5rem;
     background: var(--bg);
 }
@@ -645,6 +646,8 @@ main:focus {
     font-weight: 700;
     line-height: 1;
     letter-spacing: -0.03em;
+    /* Figures stack in a column, so they should not jitter. */
+    font-variant-numeric: tabular-nums;
     color: var(--stat-ink);
 }
 
@@ -652,7 +655,7 @@ main:focus {
     display: block;
     margin-top: 0.3rem;
     font-family: var(--font-display);
-    font-size: 0.5rem;
+    font-size: 0.6875rem;
     font-weight: 500;
     letter-spacing: 0.06em;
     line-height: 1.35;
@@ -680,7 +683,7 @@ main:focus {
     gap: 0.6rem;
     padding: 0.42rem 0;
     font-family: var(--font-display);
-    font-size: 0.6rem;
+    font-size: 0.72rem;
     font-weight: 500;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -756,7 +759,7 @@ main:focus {
 
 .section-next__link span {
     font-family: var(--font-display);
-    font-size: 0.5rem;
+    font-size: 0.6875rem;
     font-weight: 500;
     letter-spacing: 0.16em;
     text-transform: uppercase;
@@ -765,7 +768,7 @@ main:focus {
 
 .section-next__link strong {
     font-family: var(--font-display);
-    font-size: 0.68rem;
+    font-size: 0.8rem;
     font-weight: 600;
     letter-spacing: 0.08em;
     line-height: 1.2;
@@ -825,7 +828,7 @@ main:focus {
     padding-bottom: 0.35rem;
     border-bottom: 1px dotted var(--rule-strong);
     font-family: var(--font-display);
-    font-size: 0.54rem;
+    font-size: 0.6875rem;
     font-weight: 600;
     letter-spacing: 0.12em;
     text-transform: uppercase;
@@ -861,7 +864,7 @@ main:focus {
     padding-top: 0.5rem;
     border-top: 1px solid var(--ink);
     font-family: var(--font-display);
-    font-size: 0.56rem;
+    font-size: 0.6875rem;
     font-weight: 600;
     letter-spacing: 0.12em;
     text-transform: uppercase;
@@ -907,7 +910,7 @@ main:focus {
     border: 1px solid var(--rule-strong);
     border-radius: 0;
     font-family: var(--font-display);
-    font-size: 0.52rem;
+    font-size: 0.6875rem;
     font-weight: 500;
     letter-spacing: 0.08em;
     line-height: 1.3;
@@ -950,7 +953,7 @@ main:focus {
 
 .role-when {
     font-family: var(--font-display);
-    font-size: 0.58rem;
+    font-size: 0.7rem;
     font-weight: 600;
     letter-spacing: 0.1em;
     line-height: 1.4;
@@ -975,7 +978,7 @@ main:focus {
 .role-org {
     margin: 0 0 0.45rem;
     font-family: var(--font-display);
-    font-size: 0.6rem;
+    font-size: 0.72rem;
     font-weight: 600;
     letter-spacing: 0.1em;
     text-transform: uppercase;
@@ -1026,7 +1029,7 @@ main:focus {
     display: block;
     margin-bottom: 0.45rem;
     font-family: var(--font-display);
-    font-size: 0.56rem;
+    font-size: 0.6875rem;
     font-weight: 600;
     letter-spacing: 0.14em;
     color: var(--teal-800);
@@ -1048,22 +1051,26 @@ main:focus {
 
 /* Toolkit ---------------------------------------------------------------- */
 .toolkit {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 1px;
-    border: 1px solid var(--ink);
-    background: var(--ink);
+    margin-top: 1.4rem;
+    columns: 2;
+    column-gap: 1.8rem;
+    column-rule: 1px solid var(--rule-strong);
 }
 
-@media (min-width: 760px) {
-    .toolkit {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
+/* Each group is its own rule-topped block, like a newspaper column, so a
+   long group (Web & design) cannot stretch a shorter one into empty space. */
 .toolkit-card {
-    padding: 1.05rem 1.1rem;
-    background: var(--bg);
+    break-inside: avoid;
+    padding: 0 0 1rem;
+    margin: 0 0 1.1rem;
+    border-bottom: 1px solid var(--ink);
+}
+
+@media (max-width: 759px) {
+    .toolkit {
+        columns: 1;
+        column-rule: none;
+    }
 }
 
 .toolkit-card__label {
@@ -1119,7 +1126,7 @@ main:focus {
 .training__meta {
     margin: 0 0 0.45rem;
     font-family: var(--font-display);
-    font-size: 0.56rem;
+    font-size: 0.6875rem;
     font-weight: 600;
     letter-spacing: 0.14em;
     text-transform: uppercase;
@@ -1188,12 +1195,6 @@ main:focus {
     border-top: 3px double var(--ink);
 }
 
-.case:first-of-type {
-    margin-top: 0;
-    padding-top: 0;
-    border-top: 0;
-}
-
 .case-head {
     margin-bottom: 1.4rem;
     padding-bottom: 1rem;
@@ -1206,7 +1207,7 @@ main:focus {
     padding: 0.16rem 0.42rem;
     border: 1px solid var(--ink);
     font-family: var(--font-display);
-    font-size: 0.54rem;
+    font-size: 0.6875rem;
     font-weight: 600;
     letter-spacing: 0.12em;
     text-transform: uppercase;
@@ -1229,6 +1230,45 @@ main:focus {
     font-size: 0.98rem;
     line-height: 1.6;
     color: var(--ink-2);
+}
+
+/* Role and span, above the fold so the facts are readable before the
+   detail. The measured numbers stay in the sidebar. */
+.case-meta {
+    margin: 0.7rem 0 0.6rem;
+    font-family: var(--font-display);
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.case-meta span + span::before {
+    content: "·";
+    margin: 0 0.5rem;
+    color: var(--rule-strong);
+}
+
+/* The one-line takeaway: what the project demonstrates, not what it is. */
+.case-shows {
+    max-width: 62ch;
+    margin: 0.9rem 0 0;
+    padding-top: 0.7rem;
+    border-top: 1px dotted var(--rule-strong);
+    font-size: 0.88rem;
+    line-height: 1.55;
+    color: var(--ink-2);
+}
+
+.case-shows b {
+    margin-right: 0.4rem;
+    font-family: var(--font-display);
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--teal-800);
 }
 
 .case-grid {
@@ -1263,7 +1303,7 @@ main:focus {
     margin: 0 0 0.55rem;
     padding-bottom: 0.35rem;
     border-bottom: 1px solid var(--ink);
-    font-size: 0.62rem;
+    font-size: 0.74rem;
     font-weight: 600;
     letter-spacing: 0.12em;
     text-transform: uppercase;
@@ -1278,7 +1318,7 @@ main:focus {
 
 .sidebar dt {
     font-family: var(--font-display);
-    font-size: 0.54rem;
+    font-size: 0.6875rem;
     font-weight: 500;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -1301,7 +1341,7 @@ main:focus {
     margin: 0 0 0.45rem;
     padding-bottom: 0.3rem;
     border-bottom: 1px solid var(--ink);
-    font-size: 0.62rem;
+    font-size: 0.74rem;
     font-weight: 600;
     letter-spacing: 0.14em;
     text-transform: uppercase;
@@ -1331,7 +1371,7 @@ main:focus {
     display: block;
     margin-bottom: 0.15rem;
     font-family: var(--font-display);
-    font-size: 0.68rem;
+    font-size: 0.8rem;
     font-weight: 600;
     letter-spacing: 0.07em;
     text-transform: uppercase;
@@ -1339,61 +1379,40 @@ main:focus {
 }
 
 /* --------------------------------------------------------------------------
-   13. Outcomes, paths, figures
+   13. Case index, figures
    -------------------------------------------------------------------------- */
-.paths {
-    margin: 0 0 2rem;
-    padding: 1rem 1.1rem;
-    border: 1px dashed var(--rule-strong);
+.glance {
+    min-width: 680px;
 }
 
-.paths .eyebrow {
-    margin-bottom: 0.7rem;
+.glance th[scope="row"] {
+    white-space: nowrap;
 }
 
-.paths ul {
-    display: grid;
-    gap: 0.8rem;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-
-@media (min-width: 760px) {
-    .paths ul {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-        gap: 1rem;
-    }
-}
-
-.paths li {
-    margin: 0;
-    padding-top: 0.45rem;
-    border-top: 1px solid var(--ink);
-}
-
-.paths a {
-    display: block;
+.glance th[scope="row"] a {
     font-family: var(--font-display);
-    font-size: 0.76rem;
+    font-size: 0.8rem;
     font-weight: 600;
-    line-height: 1.15;
-    letter-spacing: 0.02em;
+    letter-spacing: 0.04em;
     text-transform: uppercase;
     text-decoration: none;
     color: var(--ink);
 }
 
-.paths a:hover {
+.glance th[scope="row"] a:hover {
     color: var(--teal-800);
 }
 
-.paths span {
-    display: block;
-    margin-top: 0.2rem;
-    font-size: 0.68rem;
-    line-height: 1.4;
+.glance td:nth-child(3) {
+    font-family: var(--font-display);
+    font-size: 0.72rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
     color: var(--muted);
+}
+
+.glance td:nth-child(4) {
+    white-space: nowrap;
 }
 
 .shot {
@@ -1411,6 +1430,22 @@ main:focus {
     max-height: 640px;
     object-fit: contain;
     object-position: top;
+}
+
+/* --------------------------------------------------------------------------
+   Screenshots at night
+   The product stills are captures of light interfaces. On the dark sheet a
+   full-white panel is the brightest thing on the page and pulls the eye off
+   everything around it, so they are dimmed to sit with the page instead of
+   glaring out of it. The lightbox is left alone: opening a shot gives you the
+   real, undimmed capture.
+   -------------------------------------------------------------------------- */
+[data-theme="dark"] .shot img,
+[data-theme="dark"] .project__shot img,
+[data-theme="dark"] .site__shot img,
+[data-theme="dark"] .case-video__media,
+[data-theme="dark"] .case-video__still {
+    filter: brightness(0.84) contrast(1.03);
 }
 
 .diagram {
@@ -1461,7 +1496,7 @@ main:focus {
     background: transparent;
     color: var(--ink);
     font-family: var(--font-display);
-    font-size: 0.56rem;
+    font-size: 0.6875rem;
     font-weight: 600;
     letter-spacing: 0.12em;
     text-transform: uppercase;
@@ -1523,42 +1558,8 @@ figcaption b {
 }
 
 /* --------------------------------------------------------------------------
-   14. Dark supplement (pipeline)
+   14. Method, capabilities, principles
    -------------------------------------------------------------------------- */
-.panel-dark {
-    padding: clamp(1.2rem, 3.5vw, 2.4rem);
-    border: 1px solid var(--ink);
-    background: var(--forest);
-    color: var(--on-dark);
-}
-
-.panel-dark .section-num {
-    color: var(--on-dark);
-    border-color: var(--on-dark-rule);
-}
-
-.panel-dark .eyebrow {
-    color: var(--on-dark-accent);
-}
-
-.panel-dark h2,
-.panel-dark h3 {
-    color: var(--on-dark);
-}
-
-.panel-dark .lede,
-.panel-dark p {
-    color: var(--on-dark-muted);
-}
-
-.panel-dark .flow-note {
-    color: var(--on-dark-muted);
-}
-
-.panel-dark .mono {
-    color: var(--on-dark-accent);
-}
-
 .flow {
     display: grid;
     grid-template-columns: 1fr;
@@ -1566,8 +1567,8 @@ figcaption b {
     margin: 1.4rem 0;
     padding: 0;
     list-style: none;
-    border: 1px solid var(--on-dark-rule);
-    background: var(--on-dark-rule);
+    border: 1px solid var(--ink);
+    background: var(--ink);
     counter-reset: flow;
 }
 
@@ -1578,8 +1579,9 @@ figcaption b {
 }
 
 .flow-step {
+    margin: 0;
     padding: 0.9rem;
-    background: var(--forest);
+    background: var(--bg);
     counter-increment: flow;
 }
 
@@ -1591,65 +1593,83 @@ figcaption b {
 
 .flow-step h3::before {
     content: counter(flow, decimal-leading-zero) " ";
-    color: var(--on-dark-accent);
+    color: var(--teal-800);
 }
 
 .flow-step p {
     margin: 0;
     font-size: 0.78rem;
     line-height: 1.5;
+    color: var(--muted);
 }
 
-.flow-note {
-    max-width: 66ch;
-    margin: 1rem 0;
-    font-size: 0.82rem;
-    line-height: 1.55;
-}
-
-.layers {
+.capabilities {
     display: grid;
     grid-template-columns: 1fr;
     gap: 1px;
-    margin: 1.4rem 0;
+    margin: 1.2rem 0 0;
     padding: 0;
     list-style: none;
-    border: 1px solid var(--on-dark-rule);
-    background: var(--on-dark-rule);
+    border: 1px solid var(--ink);
+    background: var(--ink);
 }
 
-@media (min-width: 700px) {
-    .layers {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+@media (min-width: 760px) {
+    .capabilities {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
-.layer {
-    padding: 0.9rem;
-    background: var(--forest);
+@media (min-width: 1100px) {
+    .capabilities {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
 }
 
-.layer .mono {
-    display: block;
-    margin-bottom: 0.35rem;
+.capability {
+    margin: 0;
+    padding: 1rem 1.05rem;
+    background: var(--bg);
 }
 
-.layer h3 {
-    margin: 0 0 0.3rem;
-    font-size: 1.02rem;
+.capability h4 {
+    margin: 0.35rem 0 0.45rem;
+    font-size: 1rem;
     text-transform: uppercase;
 }
 
-.layer p {
+.capability p {
     margin: 0;
-    font-size: 0.8rem;
+    font-size: 0.82rem;
+    line-height: 1.55;
+    color: var(--muted);
+}
+
+.capability__proof {
+    margin-top: 0.7rem;
+    padding-top: 0.55rem;
+    border-top: 1px dotted var(--rule-strong);
+    font-family: var(--font-display);
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
     line-height: 1.5;
+    text-transform: uppercase;
+}
+
+.capability__proof a {
+    color: var(--teal-800);
+    text-decoration: none;
+}
+
+.capability__proof a:hover {
+    text-decoration: underline;
 }
 
 .principles {
     margin-top: 1.5rem;
     padding-top: 1rem;
-    border-top: 1px solid var(--on-dark-rule);
+    border-top: 1px solid var(--ink);
 }
 
 .principles h3 {
@@ -1680,6 +1700,7 @@ figcaption b {
     padding-left: 1.8rem;
     font-size: 0.82rem;
     line-height: 1.5;
+    color: var(--muted);
     counter-increment: principle;
 }
 
@@ -1689,13 +1710,13 @@ figcaption b {
     left: 0;
     top: 0.05rem;
     font-family: var(--font-display);
-    font-size: 0.66rem;
+    font-size: 0.78rem;
     font-weight: 700;
-    color: var(--on-dark-accent);
+    color: var(--teal-800);
 }
 
 .principles strong {
-    color: var(--on-dark);
+    color: var(--ink);
 }
 
 /* --------------------------------------------------------------------------
@@ -1838,7 +1859,7 @@ figcaption b {
 
 .site-when {
     font-family: var(--font-display);
-    font-size: 0.52rem;
+    font-size: 0.6875rem;
     font-weight: 600;
     letter-spacing: 0.1em;
     text-transform: uppercase;
@@ -1860,7 +1881,7 @@ figcaption b {
 
 .site-stack {
     font-family: var(--font-display);
-    font-size: 0.5rem;
+    font-size: 0.6875rem;
     font-weight: 500;
     letter-spacing: 0.06em;
     text-transform: uppercase;
@@ -1872,7 +1893,7 @@ figcaption b {
     padding-top: 0.4rem;
     border-top: 1px solid var(--rule-strong);
     font-family: var(--font-display);
-    font-size: 0.56rem;
+    font-size: 0.6875rem;
     font-weight: 600;
     letter-spacing: 0.1em;
     text-transform: uppercase;
@@ -1903,7 +1924,7 @@ figcaption b {
 
 .timeline .when {
     font-family: var(--font-display);
-    font-size: 0.56rem;
+    font-size: 0.6875rem;
     font-weight: 600;
     letter-spacing: 0.08em;
     line-height: 1.4;
@@ -1943,7 +1964,7 @@ caption {
     padding: 0.55rem 0.7rem;
     border-bottom: 1px solid var(--ink);
     font-family: var(--font-display);
-    font-size: 0.56rem;
+    font-size: 0.6875rem;
     font-weight: 600;
     letter-spacing: 0.1em;
     text-align: left;
@@ -1961,11 +1982,16 @@ td {
 
 th {
     font-family: var(--font-display);
-    font-size: 0.54rem;
+    font-size: 0.6875rem;
     font-weight: 600;
     letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--muted);
+}
+
+/* Only the head rule is heavy. A row header inside the body has to match the
+   cells beside it, or the rule under the row breaks at the column boundary. */
+thead th {
     border-bottom: 1px solid var(--ink);
 }
 
@@ -1978,6 +2004,7 @@ td.num {
     font-family: var(--font-display);
     font-size: 0.78rem;
     font-weight: 600;
+    font-variant-numeric: tabular-nums;
     color: var(--stat-ink);
     white-space: nowrap;
 }
@@ -1993,7 +2020,7 @@ td.num {
     margin: 0 0 0.7rem;
     padding-bottom: 0.35rem;
     border-bottom: 1px solid var(--ink);
-    font-size: 0.64rem;
+    font-size: 0.76rem;
     font-weight: 600;
     letter-spacing: 0.14em;
     text-transform: uppercase;
@@ -2036,7 +2063,7 @@ td.num {
     border-bottom: 1px solid var(--ink);
     background: var(--khaki-2);
     font-family: var(--font-display);
-    font-size: 0.54rem;
+    font-size: 0.6875rem;
     font-weight: 500;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -2077,7 +2104,7 @@ td.num {
     border-right: 1px solid var(--rule-strong);
     background: transparent;
     font-family: var(--font-display);
-    font-size: 0.54rem;
+    font-size: 0.6875rem;
     font-weight: 600;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -2120,6 +2147,12 @@ td.num {
 }
 .c-fn {
     color: var(--teal-800);
+}
+
+/* In dark mode --stat-ink is the teal, so strings take the ink instead;
+   otherwise strings and keywords would be the same colour. */
+[data-theme="dark"] .c-str {
+    color: var(--ink);
 }
 
 /* --------------------------------------------------------------------------
@@ -2165,7 +2198,7 @@ td.num {
 .author-card__portrait figcaption {
     margin-top: 0.4rem;
     font-family: var(--font-display);
-    font-size: 0.5rem;
+    font-size: 0.6875rem;
     font-weight: 600;
     letter-spacing: 0.1em;
     line-height: 1.35;
@@ -2212,7 +2245,7 @@ td.num {
     padding: 0.55rem 0;
     border-bottom: 1px solid var(--rule-strong);
     font-family: var(--font-display);
-    font-size: 0.62rem;
+    font-size: 0.74rem;
     font-weight: 500;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -2239,7 +2272,7 @@ td.num {
     background: transparent;
     color: var(--muted);
     font-family: var(--font-display);
-    font-size: 0.54rem;
+    font-size: 0.6875rem;
     font-weight: 600;
     letter-spacing: 0.1em;
     text-transform: uppercase;
@@ -2286,7 +2319,7 @@ td.num {
     background: transparent;
     color: var(--muted);
     font-family: var(--font-display);
-    font-size: 0.54rem;
+    font-size: 0.6875rem;
     font-weight: 600;
     letter-spacing: 0.1em;
     text-transform: uppercase;
@@ -2307,7 +2340,7 @@ td.num {
     padding-top: 0.7rem;
     border-top: 1px solid var(--ink);
     font-family: var(--font-display);
-    font-size: 0.52rem;
+    font-size: 0.6875rem;
     font-weight: 500;
     letter-spacing: 0.1em;
     text-transform: uppercase;
@@ -2379,7 +2412,7 @@ td.num {
     }
 
     .masthead__utility {
-        font-size: 0.52rem;
+        font-size: 0.6875rem;
     }
 
     .masthead__utility > span:nth-child(2) {
@@ -2387,7 +2420,7 @@ td.num {
     }
 
     .paper-nav a {
-        font-size: 0.55rem;
+        font-size: 0.6875rem;
         padding-inline: 0.4rem;
     }
 
@@ -2424,7 +2457,7 @@ td.num {
 @media (max-width: 420px) {
     .lead__byline {
         column-gap: 0.8rem;
-        font-size: 0.52rem;
+        font-size: 0.6875rem;
     }
 
     .lead__byline span + span {
@@ -2553,7 +2586,7 @@ td.num {
 
 .plate__num {
     font-family: var(--font-display);
-    font-size: 0.5rem;
+    font-size: 0.6875rem;
     font-weight: 600;
     letter-spacing: 0.16em;
     text-transform: uppercase;
@@ -2572,7 +2605,7 @@ td.num {
 
 .plate__meta {
     font-family: var(--font-display);
-    font-size: 0.5rem;
+    font-size: 0.6875rem;
     font-weight: 500;
     letter-spacing: 0.12em;
     text-transform: uppercase;
@@ -2599,6 +2632,7 @@ html.lightbox-open {
     border: 1px solid var(--ink);
     background: var(--bg);
     color: var(--ink);
+    overscroll-behavior: contain;
 }
 
 .lightbox::backdrop {
@@ -2635,7 +2669,7 @@ html.lightbox-open {
     flex: 1 1 240px;
     margin: 0;
     font-family: var(--font-display);
-    font-size: 0.58rem;
+    font-size: 0.7rem;
     font-weight: 600;
     letter-spacing: 0.1em;
     text-transform: uppercase;
@@ -2657,7 +2691,7 @@ html.lightbox-open {
     background: transparent;
     color: var(--ink);
     font-family: var(--font-display);
-    font-size: 0.54rem;
+    font-size: 0.6875rem;
     font-weight: 600;
     letter-spacing: 0.1em;
     text-transform: uppercase;
@@ -2678,7 +2712,7 @@ html.lightbox-open {
     min-width: 3.4rem;
     text-align: center;
     font-family: var(--font-display);
-    font-size: 0.54rem;
+    font-size: 0.6875rem;
     font-weight: 600;
     letter-spacing: 0.1em;
     color: var(--muted);
@@ -2709,7 +2743,7 @@ html.toc-open {
     background: var(--bg);
     color: var(--ink);
     font-family: var(--font-display);
-    font-size: 0.54rem;
+    font-size: 0.6875rem;
     font-weight: 700;
     letter-spacing: 0.16em;
     line-height: 1;
@@ -2783,7 +2817,7 @@ html.toc-open .toc-toggle {
 .toc__kicker {
     margin: 0 0 0.35rem;
     font-family: var(--font-display);
-    font-size: 0.54rem;
+    font-size: 0.6875rem;
     font-weight: 600;
     letter-spacing: 0.14em;
     text-transform: uppercase;
@@ -2845,7 +2879,7 @@ html.toc-open .toc-toggle {
     padding: 0.8rem 1.2rem;
     border-bottom: 1px solid var(--rule);
     font-family: var(--font-display);
-    font-size: 0.68rem;
+    font-size: 0.8rem;
     font-weight: 600;
     letter-spacing: 0.1em;
     line-height: 1.25;
@@ -2866,7 +2900,7 @@ html.toc-open .toc-toggle {
 }
 
 .toc__num {
-    font-size: 0.54rem;
+    font-size: 0.6875rem;
     letter-spacing: 0.12em;
     color: var(--muted);
 }
@@ -2876,7 +2910,7 @@ html.toc-open .toc-toggle {
     padding: 0.9rem 1.2rem;
     border-top: 1px solid var(--rule);
     font-family: var(--font-display);
-    font-size: 0.5rem;
+    font-size: 0.6875rem;
     font-weight: 500;
     letter-spacing: 0.12em;
     text-transform: uppercase;
@@ -2974,5 +3008,65 @@ html.toc-open .toc-toggle {
     ::view-transition-old(root),
     ::view-transition-new(root) {
         animation: none;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   Press states
+   Hover and focus are covered above; touch never fires hover, so a control
+   needs a state for the moment it is actually pressed. One pixel down, with no
+   transform transition, so the press lands immediately.
+
+   This uses the independent `translate` property rather than `transform`.
+   Several of these controls are positioned with a transform of their own — the
+   contents trigger is `translateY(-50%)` to centre it on the right edge — and
+   a `transform` here would replace that instead of adding to it, so the button
+   dropped half its height the moment it was pressed.
+   -------------------------------------------------------------------------- */
+.btn:active,
+.theme-toggle:active,
+.footer-tool:active,
+.toc-toggle:active,
+.toc__close:active,
+.case-video__toggle:active,
+.code-tabs__tab:active {
+    translate: 0 1px;
+}
+
+a:active {
+    color: var(--teal-900);
+}
+
+/* --------------------------------------------------------------------------
+   Touch behaviour
+   Controls get the 300ms double-tap-zoom delay removed, and the tap highlight
+   uses the theme's own ink instead of the browser's grey.
+   -------------------------------------------------------------------------- */
+a,
+button,
+summary,
+[role="tab"] {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: rgba(0, 73, 58, 0.14);
+}
+
+/* --------------------------------------------------------------------------
+   Touch targets
+   Fingers are not cursors: the pager, the back-to-top link, and the two small
+   buttons are comfortable at 34–28px with a mouse and cramped on a phone.
+   Raise them to the 44px target on coarse pointers only, so the desktop
+   chrome keeps its tight spacing.
+   -------------------------------------------------------------------------- */
+@media (pointer: coarse) {
+    .section-next__link,
+    .colophon__top,
+    .theme-toggle,
+    .footer-tool {
+        min-height: 44px;
+        padding-block: 0.6rem;
+    }
+
+    .section-next__link {
+        justify-content: center;
     }
 }

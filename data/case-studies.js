@@ -53,19 +53,22 @@ window.PAGES["case-studies"] = {
                                     <a href="#work"><span>03</span> Case studies</a>
                                 </li>
                                 <li>
-                                    <a href="#earlier"><span>04</span> Earlier work</a>
+                                    <a href="#current"><span>04</span> Current work</a>
                                 </li>
                                 <li>
-                                    <a href="#training"><span>05</span> Training</a>
+                                    <a href="#earlier"><span>05</span> Earlier work</a>
                                 </li>
                                 <li>
-                                    <a href="#engineering"><span>06</span> Engineering</a>
+                                    <a href="#training"><span>06</span> Training</a>
                                 </li>
                                 <li>
-                                    <a href="#evidence"><span>07</span> Evidence</a>
+                                    <a href="#engineering"><span>07</span> Engineering</a>
                                 </li>
                                 <li>
-                                    <a href="#limits"><span>08</span> Limits</a>
+                                    <a href="#evidence"><span>08</span> Evidence</a>
+                                </li>
+                                <li>
+                                    <a href="#limits"><span>09</span> Limits</a>
                                 </li>
                             </ol>
                         </div>
@@ -73,8 +76,8 @@ window.PAGES["case-studies"] = {
                         <div class="notice-box">
                             <p class="box-label">Scope</p>
                             <p>
-                                Seven cases, earlier work, training, and the
-                                evidence behind them.
+                                Seven cases, current and earlier work, training,
+                                and the evidence behind them.
                             </p>
                             <div class="notice-box__links">
                                 <a href="index.html">Back to the portfolio →</a>
@@ -177,137 +180,145 @@ window.PAGES["case-studies"] = {
                 </section>`,
 
     `<section class="section" id="system">
-                    <div class="panel-dark">
-                        <span class="section-num">02</span>
-                        <h2>How the work fits together.</h2>
-                        <p class="lede">
-                            Most of what I build follows one loop: capture
-                            what changed, decide what matters, publish
-                            something a reader can act on, and fold the
-                            durable parts back into a permanent source. At
-                            Suger that loop ran as a content pipeline.
-                            Elsewhere it ran as a migration, a curriculum, or
-                            an application.
-                        </p>
+                    <span class="section-num">02</span>
+                    <h2>How the work fits together.</h2>
+                    <p class="lede mb-4">
+                        A glossary, a help center, a curriculum, two Laravel
+                        applications, a 3D map of my hometown. Different
+                        mediums, one method: find where the truth actually
+                        lives, decide what a reader needs, make it usable, and
+                        keep it current. What changes between projects is the
+                        format. The discipline does not.
+                    </p>
 
-                        <ol class="flow" aria-label="Content pipeline: capture, score, review, publish">
-                            <li class="flow-step">
-                                <h3>Capture</h3>
-                                <p>
-                                    13 sources across five platforms feed the
-                                    reference and the What’s New archive.
-                                    A separate 16-source watchlist drives three
-                                    domain agents weekly, plus an
-                                    event-triggered pass within 48 hours of a
-                                    major announcement.
-                                </p>
+                    <ol class="flow" aria-label="The method: find the truth, decide what matters, make it usable, keep it current">
+                        <li class="flow-step">
+                            <h3>Find the truth</h3>
+                            <p>
+                                Every project starts from the source that
+                                actually decides things: the platform contracts
+                                behind a marketplace term, the tickets behind a
+                                help center, the official blueprint behind a
+                                course, the real street network behind a map.
+                            </p>
+                        </li>
+                        <li class="flow-step">
+                            <h3>Decide what matters</h3>
+                            <p>
+                                Knowing a thing and publishing it are different
+                                calls. Candidates get scored, most of them are
+                                cut, and the reason is written down.
+                            </p>
+                        </li>
+                        <li class="flow-step">
+                            <h3>Make it usable</h3>
+                            <p>
+                                The reader ends up with one place where the
+                                vocabulary, the mechanics, and the next action
+                                live together: a search, a path, a walkthrough,
+                                a working form, or a map.
+                            </p>
+                        </li>
+                        <li class="flow-step">
+                            <h3>Keep it current</h3>
+                            <p>
+                                Sources are watched, claims carry citations,
+                                and a review gate stands between a draft and a
+                                reader. Nothing ships on its own.
+                            </p>
+                        </li>
+                    </ol>
+
+                    <h3 class="mt-5 subhead">Where it shows up</h3>
+                    <p class="small muted">
+                        Four capabilities, and the work that proves each one.
+                    </p>
+
+                    <ul class="capabilities">
+                        <li class="capability">
+                            <span class="mono">Knowledge management</span>
+                            <h4>Make the truth findable</h4>
+                            <p>
+                                Taxonomy, reference architecture, migration, and
+                                content governance, all pointed at the same
+                                goal: a help center built for readers instead of
+                                for cases.
+                            </p>
+                            <p class="capability__proof">
+                                <a href="#case-a">Reference platform</a> ·
+                                <a href="#case-f">Help-center migration</a> ·
+                                <a href="km-standards-alignment.html">KM standards mapping</a>
+                            </p>
+                        </li>
+                        <li class="capability">
+                            <span class="mono">Enablement &amp; learning</span>
+                            <h4>Make it teachable</h4>
+                            <p>
+                                Curriculum design, assessment, and enablement
+                                material: a seven-week onboarding path, an AWS
+                                study course, and the practice builds I keep
+                                running.
+                            </p>
+                            <p class="capability__proof">
+                                <a href="#case-c">Onboarding curriculum</a> ·
+                                <a href="#current">AWS course and Boot.dev builds</a>
+                            </p>
+                        </li>
+                        <li class="capability">
+                            <span class="mono">Web &amp; front-end</span>
+                            <h4>Build the thing</h4>
+                            <p>
+                                Static, data-driven sites and full-stack
+                                applications: no framework where none is
+                                needed, Laravel where the domain asks for it,
+                                and WebGPU when the work is a 3D town.
+                            </p>
+                            <p class="capability__proof">
+                                <a href="#case-e">Full-stack applications</a> ·
+                                <a href="#current">Gelo’s Toolkit, Gubat map</a>
+                            </p>
+                        </li>
+                        <li class="capability">
+                            <span class="mono">AI &amp; automation</span>
+                            <h4>Keep it honest at volume</h4>
+                            <p>
+                                Agent specs, review gates, and source-grounded
+                                retrieval: drafting that stays traceable, and an
+                                assistant that answers only from what it
+                                actually retrieved.
+                            </p>
+                            <p class="capability__proof">
+                                <a href="#case-d">AI content model</a> ·
+                                <a href="#case-g">Grounded assistant</a>
+                            </p>
+                        </li>
+                    </ul>
+
+                    <div class="principles">
+                        <h3>Working principles</h3>
+                        <ol>
+                            <li>
+                                <strong>Start with the decision.</strong>
+                                Write down what the reader needs to do
+                                differently before choosing a format or a
+                                tool.
                             </li>
-                            <li class="flow-step">
-                                <h3>Diff &amp; score</h3>
-                                <p>
-                                    Content hashes are compared against stored
-                                    snapshots. Each candidate gets a 1–5 score
-                                    and is routed to the briefing, a reference
-                                    update, or the discard pile.
-                                </p>
+                            <li>
+                                <strong>Ship something reviewable.</strong>
+                                Deliver in phases a collaborator can
+                                inspect, not one big reveal at the end.
                             </li>
-                            <li class="flow-step">
-                                <h3>Human gate</h3>
-                                <p>
-                                    I review the reasoning before opening a
-                                    draft. A rejected topic costs one read, not
-                                    a rewrite. Nothing publishes on its own.
-                                </p>
+                            <li>
+                                <strong>Record the trade-off.</strong> Every
+                                meaningful choice gets its rationale and the
+                                alternative I rejected.
                             </li>
-                            <li class="flow-step">
-                                <h3>Publish</h3>
-                                <p>
-                                    Approved items become a briefing edition or
-                                    a stamped reference section, with source
-                                    links and a last-verified date.
-                                </p>
+                            <li>
+                                <strong>Check the source.</strong> If a
+                                claim cannot be traced, it does not ship. It
+                                gets flagged and checked.
                             </li>
                         </ol>
-
-                        <p class="flow-note">
-                            The process documents were shared work. I owned
-                            discovery and orchestration, and integrated a UX
-                            outline and writing guide produced by a designer and
-                            a content lead. The reference site, publishing site,
-                            and ingestion script were mine.
-                        </p>
-
-                        <ol class="layers">
-                            <li class="layer">
-                                <span class="mono">Layer 1 · Permanent</span>
-                                <h3>Reference</h3>
-                                <p>
-                                    507 terms, 1,477 curated cross-links, 21
-                                    learning paths, 37 guided walkthroughs, and
-                                    a cross-platform comparison map.
-                                </p>
-                            </li>
-                            <li class="layer">
-                                <span class="mono">Layer 2 · Recurring</span>
-                                <h3>Briefing</h3>
-                                <p>
-                                    Five editions. Each starts with a theme,
-                                    compares the hyperscalers, and ends with a
-                                    practical implication.
-                                </p>
-                            </li>
-                            <li class="layer">
-                                <span class="mono">Layer 3 · Process</span>
-                                <h3>Operations</h3>
-                                <p>
-                                    Seven agent specs, three skill documents,
-                                    explicit review gates, and documented
-                                    failure modes. A model for keeping the other
-                                    layers current.
-                                </p>
-                            </li>
-                        </ol>
-
-                        <p class="flow-note">
-                            The curriculum sits beside the loop. It sequences
-                            the reference into a seven-week path and pairs every
-                            module with a quiz.
-                        </p>
-
-                        <div class="principles">
-                            <h3>Working principles</h3>
-                            <ol>
-                                <li>
-                                    <strong>Start with the decision.</strong>
-                                    Write down what the reader needs to do
-                                    differently before choosing a format or a
-                                    tool.
-                                </li>
-                                <li>
-                                    <strong>Ship something reviewable.</strong>
-                                    Deliver in phases a collaborator can
-                                    inspect, not one big reveal at the end.
-                                </li>
-                                <li>
-                                    <strong>Record the trade-off.</strong> Every
-                                    meaningful choice gets its rationale and the
-                                    alternative I rejected.
-                                </li>
-                                <li>
-                                    <strong>Check the source.</strong> If a
-                                    claim cannot be traced, it does not ship. It
-                                    gets flagged and checked.
-                                </li>
-                            </ol>
-                        </div>
-
-                        <p class="flow-note">
-                            Cases A–D are that system. Cases E–G are the same
-                            instinct applied elsewhere: a help center moved
-                            and rewritten, two applications built end to end,
-                            and an assistant that answers only from what it
-                            retrieved.
-                        </p>
                     </div>
                 </section>`,
 
@@ -324,39 +335,94 @@ window.PAGES["case-studies"] = {
                     </p>
 
 
-                    <nav class="paths" aria-label="Jump to a case">
-                        <p class="eyebrow">Jump to a case</p>
-                        <ul>
-                            <li>
-                                <a href="#case-a">Reference platform</a>
-                                <span>Case A · glossary, paths, comparison</span>
-                            </li>
-                            <li>
-                                <a href="#case-b">Monthly briefing</a>
-                                <span>Case B · publishing and editorial</span>
-                            </li>
-                            <li>
-                                <a href="#case-c">Onboarding curriculum</a>
-                                <span>Case C · instructional design</span>
-                            </li>
-                            <li>
-                                <a href="#case-d">AI content model</a>
-                                <span>Case D · review gates and agent specs</span>
-                            </li>
-                            <li>
-                                <a href="#case-e">Full-stack applications</a>
-                                <span>Case E · Laravel, schema, and tests</span>
-                            </li>
-                            <li>
-                                <a href="#case-f">Help-center migration</a>
-                                <span>Case F · knowledge management</span>
-                            </li>
-                            <li>
-                                <a href="#case-g">Grounded assistant</a>
-                                <span>Case G · retrieval and citations</span>
-                            </li>
-                        </ul>
-                    </nav>
+                    <div class="table-wrap" tabindex="0" role="region" aria-labelledby="glance-caption">
+                        <table class="glance">
+                            <caption id="glance-caption">
+                                The seven cases at a glance
+                            </caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Case</th>
+                                    <th scope="col">What it is</th>
+                                    <th scope="col">Skills</th>
+                                    <th scope="col">Span</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row"><a href="#case-a">A · Reference platform</a></th>
+                                    <td>
+                                        A 507-term marketplace glossary with
+                                        learning paths, guided walkthroughs, and
+                                        a cross-platform comparison map.
+                                    </td>
+                                    <td>Knowledge architecture · Vanilla JS</td>
+                                    <td>Mar – Oct 2026</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row"><a href="#case-b">B · Monthly briefing</a></th>
+                                    <td>
+                                        Five editions comparing AWS, Microsoft,
+                                        Google, and Snowflake on the same
+                                        themes, with a source under every claim.
+                                    </td>
+                                    <td>Editorial · Data rendering</td>
+                                    <td>May 2026</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row"><a href="#case-c">C · Onboarding curriculum</a></th>
+                                    <td>
+                                        A seven-week path from marketplace
+                                        concepts to co-sell judgment, assessed
+                                        at every module.
+                                    </td>
+                                    <td>Instructional design · Assessment</td>
+                                    <td>Aug – Sep 2026</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row"><a href="#case-d">D · AI content model</a></th>
+                                    <td>
+                                        Seven agent specs and a two-gate review
+                                        model for research-heavy content,
+                                        piloted with a human in the loop.
+                                    </td>
+                                    <td>AI operations · Review gates</td>
+                                    <td>May – Jun 2026</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row"><a href="#case-e">E · Full-stack applications</a></th>
+                                    <td>
+                                        Two Laravel applications built end to
+                                        end: a Japanese billing workspace and a
+                                        dog-adoption platform.
+                                    </td>
+                                    <td>Laravel · PHP · Testing</td>
+                                    <td>2026</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row"><a href="#case-f">F · Help-center migration</a></th>
+                                    <td>
+                                        A live support knowledge base moved from
+                                        Salesforce Knowledge to Intercom, every
+                                        article rewritten.
+                                    </td>
+                                    <td>Migration · Content governance</td>
+                                    <td>2023 – 2025</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row"><a href="#case-g">G · Grounded assistant</a></th>
+                                    <td>
+                                        An assistant that answers questions
+                                        about a public services portal from
+                                        retrieved pages only, citing every
+                                        claim.
+                                    </td>
+                                    <td>Retrieval · Python · Citations</td>
+                                    <td>2026</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
 
                     <!-- CASE A -->
                     <article class="case" id="case-a" aria-labelledby="case-reference">
@@ -371,12 +437,19 @@ window.PAGES["case-studies"] = {
                                 comparison map. All of it renders from one data
                                 layer, with no framework and no build step.
                             </p>
+                            <p class="case-meta">
+                                <span>Sole designer, engineer, editor</span>
+                                <span>Mar – Oct 2026</span>
+                            </p>
                             <ul class="pills">
                                 <li class="pill pill--accent">Vanilla JS</li>
                                 <li class="pill">Static site</li>
                                 <li class="pill">Accessibility</li>
                                 <li class="pill">Content ops</li>
                             </ul>
+                            <p class="case-shows">
+                                <b>What it shows</b> Knowledge architecture at scale: 507 terms, a comparison layer derived from the alias graph, and a search that forgives typos.
+                            </p>
                         </header>
 
                         <figure class="case-video" data-case-video>
@@ -503,10 +576,6 @@ window.PAGES["case-studies"] = {
                             <aside class="sidebar" aria-label="Project facts: Reference platform">
                                 <h4>At a glance</h4>
                                 <dl>
-                                    <dt>Role</dt>
-                                    <dd>Sole designer, engineer, editor</dd>
-                                    <dt>Span</dt>
-                                    <dd>Mar – Oct 2026</dd>
                                     <dt>Commits</dt>
                                     <dd>319</dd>
                                     <dt>Code</dt>
@@ -608,12 +677,19 @@ window.PAGES["case-studies"] = {
                                 and ends with what it means for a specific
                                 reader.
                             </p>
+                            <p class="case-meta">
+                                <span>Publishing, topic discovery, frontend</span>
+                                <span>9 days to working prototype</span>
+                            </p>
                             <ul class="pills">
                                 <li class="pill pill--accent">Editorial design</li>
                                 <li class="pill">Data-driven rendering</li>
                                 <li class="pill">Export &amp; print</li>
                                 <li class="pill">Persona model</li>
                             </ul>
+                            <p class="case-shows">
+                                <b>What it shows</b> Editorial systems: a repeatable edition format, a persona model, and a source under every claim.
+                            </p>
                         </header>
 
                         <figure class="case-video" data-case-video>
@@ -788,12 +864,6 @@ window.PAGES["case-studies"] = {
                             <aside class="sidebar" aria-label="Project facts: Monthly briefing">
                                 <h4>At a glance</h4>
                                 <dl>
-                                    <dt>Role</dt>
-                                    <dd>
-                                        Publishing, topic discovery, frontend
-                                    </dd>
-                                    <dt>Span</dt>
-                                    <dd>9 days to working prototype</dd>
                                     <dt>Commits</dt>
                                     <dd>27</dd>
                                     <dt>Code</dt>
@@ -823,12 +893,19 @@ window.PAGES["case-studies"] = {
                                 are drafted. All six content weeks are
                                 source-mapped, with gaps marked.
                             </p>
+                            <p class="case-meta">
+                                <span>Curriculum design, drafting, assessment, source mapping</span>
+                                <span>Aug – Sep 2026</span>
+                            </p>
                             <ul class="pills">
                                 <li class="pill pill--accent">Instructional design</li>
                                 <li class="pill">Curriculum architecture</li>
                                 <li class="pill">Assessment</li>
                                 <li class="pill">Source mapping</li>
                             </ul>
+                            <p class="case-shows">
+                                <b>What it shows</b> Instructional design: a seven-week sequence, assessed at every module, with the gaps marked.
+                            </p>
                         </header>
 
                         <figure class="case-video" data-case-video>
@@ -986,13 +1063,6 @@ window.PAGES["case-studies"] = {
                             <aside class="sidebar" aria-label="Project facts: Onboarding curriculum">
                                 <h4>At a glance</h4>
                                 <dl>
-                                    <dt>Role</dt>
-                                    <dd>
-                                        Curriculum design, drafting, assessment,
-                                        source mapping
-                                    </dd>
-                                    <dt>Span</dt>
-                                    <dd>Aug – Sep 2026</dd>
                                     <dt>Modules</dt>
                                     <dd>13 drafted (weeks 1–4)</dd>
                                     <dt>Quizzes</dt>
@@ -1022,12 +1092,19 @@ window.PAGES["case-studies"] = {
                                 repeatable way to produce research-heavy content
                                 without publishing hallucinations.
                             </p>
+                            <p class="case-meta">
+                                <span>Discovery and orchestration; integrated two collaborators’ skill docs</span>
+                                <span>May – Jun 2026</span>
+                            </p>
                             <ul class="pills">
                                 <li class="pill pill--accent">AI operations</li>
                                 <li class="pill">Process design</li>
                                 <li class="pill">Prompt engineering</li>
                                 <li class="pill">Editorial standards</li>
                             </ul>
+                            <p class="case-shows">
+                                <b>What it shows</b> AI operations: agent specs and review gates that keep a human between the model and the reader.
+                            </p>
                         </header>
 
                         <figure class="case-video" data-case-video>
@@ -1173,13 +1250,6 @@ window.PAGES["case-studies"] = {
                             <aside class="sidebar" aria-label="Project facts: AI content model">
                                 <h4>At a glance</h4>
                                 <dl>
-                                    <dt>Role</dt>
-                                    <dd>
-                                        Discovery + orchestration; integrated 2
-                                        collaborators’ skill docs
-                                    </dd>
-                                    <dt>Span</dt>
-                                    <dd>May – Jun 2026</dd>
                                     <dt>Agents</dt>
                                     <dd>7 specs</dd>
                                     <dt>Skills</dt>
@@ -1208,6 +1278,10 @@ window.PAGES["case-studies"] = {
                                 for every state, money handled as integers, and a test suite on
                                 each. No single-page app.
                             </p>
+                            <p class="case-meta">
+                                <span>Sole developer (2026 rebuilds)</span>
+                                <span>2026</span>
+                            </p>
                             <ul class="pills">
                                 <li class="pill pill--accent">Laravel 13</li>
                                 <li class="pill">PHP 8.6</li>
@@ -1215,6 +1289,9 @@ window.PAGES["case-studies"] = {
                                 <li class="pill">Tailwind 4</li>
                                 <li class="pill">SQLite</li>
                             </ul>
+                            <p class="case-shows">
+                                <b>What it shows</b> Full-stack delivery: schema design, money held in integers, and a test suite on both applications.
+                            </p>
                         </header>
 
                         <figure class="case-video" data-case-video>
@@ -1329,10 +1406,6 @@ window.PAGES["case-studies"] = {
                             <aside class="sidebar" aria-label="Project facts: Full-stack applications">
                                 <h4>At a glance</h4>
                                 <dl>
-                                    <dt>Role</dt>
-                                    <dd>Sole developer (2026 rebuilds)</dd>
-                                    <dt>Span</dt>
-                                    <dd>2026</dd>
                                     <dt>Stack</dt>
                                     <dd>Laravel 13, PHP 8.6, Blade, Tailwind 4, Alpine, SQLite</dd>
                                     <dt>PDF</dt>
@@ -1441,12 +1514,19 @@ window.PAGES["case-studies"] = {
                                 Intercom, every article rewritten rather than re-uploaded, and
                                 moved in reviewable steps so coverage never dropped.
                             </p>
+                            <p class="case-meta">
+                                <span>Knowledge management specialist; Salesforce Knowledge admin</span>
+                                <span>Sep 2023 – Dec 2025</span>
+                            </p>
                             <ul class="pills">
                                 <li class="pill pill--accent">Intercom</li>
                                 <li class="pill">Salesforce Knowledge</li>
                                 <li class="pill">Content migration</li>
                                 <li class="pill">Governance</li>
                             </ul>
+                            <p class="case-shows">
+                                <b>What it shows</b> Migration and governance: a live knowledge base moved platform to platform with no gap in customer-facing coverage.
+                            </p>
                         </header>
 
                         <div class="case-grid">
@@ -1533,10 +1613,6 @@ window.PAGES["case-studies"] = {
                             <aside class="sidebar" aria-label="Project facts: Help-center migration">
                                 <h4>At a glance</h4>
                                 <dl>
-                                    <dt>Role</dt>
-                                    <dd>Knowledge management specialist; Salesforce Knowledge admin</dd>
-                                    <dt>Span</dt>
-                                    <dd>Sep 2023 – Dec 2025</dd>
                                     <dt>From</dt>
                                     <dd>Salesforce Knowledge</dd>
                                     <dt>To</dt>
@@ -1585,12 +1661,19 @@ window.PAGES["case-studies"] = {
                                 citation on every claim. Retrieval is hand-written BM25; the model
                                 never sees anything it was not given.
                             </p>
+                            <p class="case-meta">
+                                <span>Sole developer</span>
+                                <span>2026</span>
+                            </p>
                             <ul class="pills">
                                 <li class="pill pill--accent">Python</li>
                                 <li class="pill">BM25 retrieval</li>
                                 <li class="pill">Grounded generation</li>
                                 <li class="pill">Citations</li>
                             </ul>
+                            <p class="case-shows">
+                                <b>What it shows</b> Retrieval engineering: hand-written BM25 search over a committed snapshot, with a citation on every answer.
+                            </p>
                         </header>
 
                         <figure class="case-video" data-case-video>
@@ -1702,10 +1785,6 @@ window.PAGES["case-studies"] = {
                             <aside class="sidebar" aria-label="Project facts: Grounded assistant">
                                 <h4>At a glance</h4>
                                 <dl>
-                                    <dt>Role</dt>
-                                    <dd>Sole developer</dd>
-                                    <dt>Span</dt>
-                                    <dd>2026</dd>
                                     <dt>Stack</dt>
                                     <dd>Python 3.11+, standard-library HTTP, openai SDK</dd>
                                     <dt>Retrieval</dt>
@@ -1763,30 +1842,232 @@ window.PAGES["case-studies"] = {
                     </article>
                 </section>`,
 
-    `<section class="section" id="earlier">
+    `<section class="section" id="current">
                     <span class="section-num">04</span>
-                    <h2>
-                        Client sites, a study hub, and two side projects.
-                    </h2>
+                    <h2>Current work.</h2>
                     <p class="lede mb-4">
-                        The help center migration, the Laravel applications, and
-                        the grounded assistant now have full case studies above.
-                        What is left here is the client work and the
-                        self-directed builds: six production sites, an AWS study
-                        hub, three Boot.dev programs, and two side projects I
-                        built on my own time.
+                        What I am on right now, outside the day job: two browser
+                        projects I designed and shipped, and the coursework I
+                        keep running alongside them.
                     </p>
 
                     <div class="divider-top">
-                        <h3 class="subhead">Client sites, 2023</h3>
+                        <h3 class="subhead">Side projects</h3>
                         <p class="small muted">
-                            Six production sites in five months, each built or
-                            rebuilt to a client brief. Mostly HTML, CSS,
-                            JavaScript, and jQuery, with PHP and Bootstrap where
-                            the project needed them. Links open the live sites.
+                            Two browser projects, both plain HTML and ES modules
+                            with no build step: a toolkit of small utilities and
+                            a 3D map of my hometown. Links open the live pages.
                         </p>
+                        <div class="projects">
+                            <article class="project project--wide">
+                                <figure class="project__shot">
+                                    <a class="shot__link" data-lightbox data-lightbox-group="current" href="assets/projects/gelo-toolkit-1200.jpg">
+                                        <picture>
+                                            <source srcset="assets/projects/gelo-toolkit-600.webp 600w, assets/projects/gelo-toolkit-1200.webp 1200w" sizes="(min-width: 760px) 56vw, 92vw" type="image/webp">
+                                            <img src="assets/projects/gelo-toolkit-1200.jpg" srcset="assets/projects/gelo-toolkit-600.jpg 600w, assets/projects/gelo-toolkit-1200.jpg 1200w" sizes="(min-width: 760px) 56vw, 92vw" width="1200" height="833" loading="lazy" decoding="async" alt="Gelo’s Toolkit home page: a sidebar listing five role groups beside a grid of tool cards, starting with Knowledge Management.">
+                                        </picture>
+                                    </a>
+                                </figure>
+                                <div class="project__body">
+                                    <span class="case-kicker">2026 · Side project</span>
+                                    <h4>Gelo’s Toolkit</h4>
+                                    <p>
+                                        Twenty-four small browser tools grouped
+                                        by role: knowledge management,
+                                        enablement and training, web
+                                        development, technical writing, and an
+                                        everyday bucket. Color checks, Markdown
+                                        tables, diffs, JSON and CSV, image
+                                        resizing, currency and salary
+                                        conversion, all in one static page. No
+                                        framework, no accounts, no build step;
+                                        67 tests cover the pure logic.
+                                    </p>
+                                    <ul class="pills">
+                                        <li class="pill">Vanilla JS</li>
+                                        <li class="pill">ES modules</li>
+                                        <li class="pill">24 tools</li>
+                                    </ul>
+                                    <a href="https://gelogabz.github.io/gelo-toolkit/" target="_blank" rel="noopener">Open the toolkit<span class="visually-hidden"> (opens in a new tab)</span>
+                                        <span aria-hidden="true">↗</span></a>
+                                </div>
+                            </article>
 
-                        <div class="site-grid">
+                            <article class="project project--wide project--flip">
+                                <figure class="project__shot">
+                                    <a class="shot__link" data-lightbox data-lightbox-group="current" href="assets/projects/gubat-map-1200.jpg">
+                                        <picture>
+                                            <source srcset="assets/projects/gubat-map-600.webp 600w, assets/projects/gubat-map-1200.webp 1200w" sizes="(min-width: 760px) 56vw, 92vw" type="image/webp">
+                                            <img src="assets/projects/gubat-map-1200.jpg" srcset="assets/projects/gubat-map-600.jpg 600w, assets/projects/gubat-map-1200.jpg 1200w" sizes="(min-width: 760px) 56vw, 92vw" width="1200" height="675" loading="lazy" decoding="async" alt="The Gubat Interactive Map at golden hour: the town and its bay seen from the air, with the minimap, mode bar, and speed readout drawn over the scene.">
+                                        </picture>
+                                    </a>
+                                </figure>
+                                <div class="project__body">
+                                    <span class="case-kicker">2026 · Side project</span>
+                                    <h4>Gubat Interactive Map</h4>
+                                    <p>
+                                        An interactive 3D map of Gubat,
+                                        Sorsogon, built after mrdoob’s Slop New
+                                        York. Walk, drive, cycle, or fly through
+                                        the town, then open the street atlas
+                                        with the M key. Streets, coastline,
+                                        blocks, and water come from
+                                        OpenStreetMap; the 4,508 buildings are
+                                        satellite-derived footprints; the town’s
+                                        own landmarks sit where the town knows
+                                        them, and traffic drives the real street
+                                        graph. three.js on WebGPU, no build
+                                        step, 244 tests.
+                                    </p>
+                                    <ul class="pills">
+                                        <li class="pill">three.js</li>
+                                        <li class="pill">WebGPU</li>
+                                        <li class="pill">OpenStreetMap</li>
+                                    </ul>
+                                    <a href="https://gelogabz.github.io/gubat-interactive-map-proj/" target="_blank" rel="noopener">Open the map<span class="visually-hidden"> (opens in a new tab)</span>
+                                        <span aria-hidden="true">↗</span></a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="divider-top">
+                        <h3 class="subhead">Coursework and study</h3>
+                        <p class="small muted">
+                            A self-directed AWS course, a Python static site
+                            generator that catalogs every Boot.dev project I have
+                            finished, and two guided builds from that course.
+                        </p>
+                        <div class="projects">
+                            <article class="project">
+                                <figure class="project__shot">
+                                    <a class="shot__link" data-lightbox data-lightbox-group="current" href="assets/projects/static-site-gen-1200.jpg">
+                                        <picture>
+                                            <source srcset="assets/projects/static-site-gen-600.webp 600w, assets/projects/static-site-gen-1200.webp 1200w" sizes="(min-width: 760px) 45vw, 92vw" type="image/webp">
+                                            <img src="assets/projects/static-site-gen-1200.jpg" srcset="assets/projects/static-site-gen-600.jpg 600w, assets/projects/static-site-gen-1200.jpg 1200w" sizes="(min-width: 760px) 45vw, 92vw" width="1200" height="833" loading="lazy" decoding="async" alt="The static-site-gen home page: a short introduction above a list of Boot.dev project write-ups, one line each.">
+                                        </picture>
+                                    </a>
+                                </figure>
+                                <span class="case-kicker">2026 · Boot.dev</span>
+                                <h4>Static site generator</h4>
+                                <p>
+                                    A Markdown-to-HTML generator in plain Python.
+                                    It reads a folder of Markdown, renders each
+                                    file through one template, and writes the
+                                    site to <code>docs/</code>. The built site is
+                                    a running write-up of every Boot.dev project
+                                    I have finished.
+                                </p>
+                                <ul class="pills">
+                                    <li class="pill">Python</li>
+                                    <li class="pill">Markdown</li>
+                                </ul>
+                                <a href="https://gelogabz.github.io/static-site-gen/" target="_blank" rel="noopener">Visit the project site<span class="visually-hidden"> (opens in a new tab)</span>
+                                    <span aria-hidden="true">↗</span></a>
+                            </article>
+
+                            <article class="project">
+                                <figure class="project__shot">
+                                    <a class="shot__link" data-lightbox data-lightbox-group="current" href="assets/projects/aws-study-hub-1200.jpg">
+                                        <picture>
+                                            <source srcset="assets/projects/aws-study-hub-600.webp 600w, assets/projects/aws-study-hub-1200.webp 1200w" sizes="(min-width: 760px) 45vw, 92vw" type="image/webp">
+                                            <img src="assets/projects/aws-study-hub-1200.jpg" srcset="assets/projects/aws-study-hub-600.jpg 600w, assets/projects/aws-study-hub-1200.jpg 1200w" sizes="(min-width: 760px) 45vw, 92vw" width="1200" height="833" loading="lazy" decoding="async" alt="The AWS CLF-C02 study hub: a single-page course with a domain index and lesson links.">
+                                        </picture>
+                                    </a>
+                                </figure>
+                                <span class="case-kicker">2026 · Self-directed course</span>
+                                <h4>AWS exam prep course</h4>
+                                <p>
+                                    23 lessons across four exam domains,
+                                    weighted to the official blueprint, in a
+                                    single-file study hub, with a 40-entry
+                                    dated corrections register and an explicit
+                                    in-scope/out-of-scope service audit. Built
+                                    in ten days.
+                                </p>
+                                <ul class="pills">
+                                    <li class="pill">Instructional design</li>
+                                    <li class="pill">AWS</li>
+                                </ul>
+                            </article>
+
+                            <article class="project">
+                                <figure class="case-video" data-case-video>
+                                    <div class="case-video__frame">
+                                        <video class="case-video__media" poster="assets/video/asteroids-poster.webp" width="1600" height="900" muted loop playsinline preload="none" aria-label="A ten-second loop of Deep Field being played: the ship firing, asteroids splitting, and the score climbing.">
+                                            <source src="assets/video/asteroids.webm" type="video/webm">
+                                            <source src="assets/video/asteroids.mp4" type="video/mp4">
+                                        </video>
+                                        <img class="case-video__still" src="assets/video/asteroids-poster.webp" width="1600" height="900" alt="" loading="eager" decoding="async">
+                                    </div>
+                                    <figcaption>
+                                        <span class="case-video__text">
+                                            <b>Play, captured.</b> Waves that speed up, rocks
+                                            that split into smaller and faster pieces.
+                                            Ten-second loop, no sound.
+                                        </span>
+                                        <button class="case-video__toggle" type="button" data-video-toggle aria-label="Pause the clip">
+                                            <span class="case-video__icon" data-video-icon aria-hidden="true"></span>
+                                            <span data-video-label>Pause</span>
+                                        </button>
+                                    </figcaption>
+                                </figure>
+                                <span class="case-kicker">2026 · Boot.dev</span>
+                                <h4>Asteroids</h4>
+                                <p>
+                                    A Pygame arcade game: momentum and drag,
+                                    waves that speed up, rocks that split into
+                                    smaller and faster pieces, lives with a
+                                    respawn shield, particle debris, and a
+                                    persistent best score. Runs on the desktop
+                                    and in the browser from one codebase.
+                                </p>
+                                <ul class="pills">
+                                    <li class="pill">Python</li>
+                                    <li class="pill">Pygame</li>
+                                </ul>
+                            </article>
+
+                            <article class="project">
+                                <figure class="project__shot">
+                                    <a class="shot__link" data-lightbox data-lightbox-group="current" href="assets/projects/bookbot-report-1200.jpg">
+                                        <picture>
+                                            <source srcset="assets/projects/bookbot-report-600.webp 600w, assets/projects/bookbot-report-1200.webp 1200w" sizes="(min-width: 760px) 45vw, 92vw" type="image/webp">
+                                            <img src="assets/projects/bookbot-report-1200.jpg" srcset="assets/projects/bookbot-report-600.jpg 600w, assets/projects/bookbot-report-1200.jpg 1200w" sizes="(min-width: 760px) 45vw, 92vw" width="1200" height="923" loading="lazy" decoding="async" alt="A terminal reading report for Pride and Prejudice: word count, letter frequency drawn as horizontal bars, and the most common words ranked.">
+                                        </picture>
+                                    </a>
+                                </figure>
+                                <span class="case-kicker">2025 · Boot.dev</span>
+                                <h4>BookBot</h4>
+                                <p>
+                                    A command-line text analyzer. It reads a
+                                    book file, counts the words, then ranks
+                                    letter frequency and the most common words,
+                                    drawn as bars scaled to the largest value.
+                                    Standard library only; plain text so it
+                                    pipes.
+                                </p>
+                                <ul class="pills">
+                                    <li class="pill">Python</li>
+                                    <li class="pill">CLI</li>
+                                </ul>
+                            </article>
+                        </div>
+                    </div>
+                </section>`,
+
+    `<section class="section" id="earlier">
+                    <span class="section-num">05</span>
+                    <h2>Client sites, 2023.</h2>
+                    <p class="lede mb-4">
+                        Six production sites in five months for Japanese
+                        clients, each built or rebuilt to a client brief.
+                        Mostly HTML, CSS, JavaScript, and jQuery, with PHP and
+                        Bootstrap where the project needed them. Links open the
+                        live sites.
+                    </p>
+
+<div class="site-grid">
 <article class="site">
                                 <figure class="site__shot">
                                     <a class="shot__link" data-lightbox data-lightbox-group="sites" href="assets/sites/hyeg-400.jpg">
@@ -1951,215 +2232,10 @@ window.PAGES["case-studies"] = {
                                     <span aria-hidden="true">↗</span></a>
                             </article>
                         </div>
-                    </div>
-
-                    <div class="divider-top">
-                        <h3 class="subhead">Coursework projects.</h3>
-                        <p class="small muted">
-                            A self-directed AWS course, a Python static site
-                            generator that catalogs every Boot.dev project I have
-                            finished, and two guided builds from that course.
-                        </p>
-                        <div class="projects">
-                            <article class="project">
-                                <figure class="project__shot">
-                                    <a class="shot__link" data-lightbox data-lightbox-group="earlier" href="assets/projects/static-site-gen-1200.jpg">
-                                        <picture>
-                                            <source srcset="assets/projects/static-site-gen-600.webp 600w, assets/projects/static-site-gen-1200.webp 1200w" sizes="(min-width: 760px) 45vw, 92vw" type="image/webp">
-                                            <img src="assets/projects/static-site-gen-1200.jpg" srcset="assets/projects/static-site-gen-600.jpg 600w, assets/projects/static-site-gen-1200.jpg 1200w" sizes="(min-width: 760px) 45vw, 92vw" width="1200" height="833" loading="lazy" decoding="async" alt="The static-site-gen home page: a short introduction above a list of Boot.dev project write-ups, one line each.">
-                                        </picture>
-                                    </a>
-                                </figure>
-                                <span class="case-kicker">2026 · Boot.dev</span>
-                                <h4>Static site generator</h4>
-                                <p>
-                                    A Markdown-to-HTML generator in plain Python.
-                                    It reads a folder of Markdown, renders each
-                                    file through one template, and writes the
-                                    site to <code>docs/</code>. The built site is
-                                    a running write-up of every Boot.dev project
-                                    I have finished.
-                                </p>
-                                <ul class="pills">
-                                    <li class="pill">Python</li>
-                                    <li class="pill">Markdown</li>
-                                </ul>
-                                <a href="https://gelogabz.github.io/static-site-gen/" target="_blank" rel="noopener">Visit the project site<span class="visually-hidden"> (opens in a new tab)</span>
-                                    <span aria-hidden="true">↗</span></a>
-                            </article>
-
-                            <article class="project">
-                                <figure class="project__shot">
-                                    <a class="shot__link" data-lightbox data-lightbox-group="earlier" href="assets/projects/aws-study-hub-1200.jpg">
-                                        <picture>
-                                            <source srcset="assets/projects/aws-study-hub-600.webp 600w, assets/projects/aws-study-hub-1200.webp 1200w" sizes="(min-width: 760px) 45vw, 92vw" type="image/webp">
-                                            <img src="assets/projects/aws-study-hub-1200.jpg" srcset="assets/projects/aws-study-hub-600.jpg 600w, assets/projects/aws-study-hub-1200.jpg 1200w" sizes="(min-width: 760px) 45vw, 92vw" width="1200" height="833" loading="lazy" decoding="async" alt="The AWS CLF-C02 study hub: a single-page course with a domain index and lesson links.">
-                                        </picture>
-                                    </a>
-                                </figure>
-                                <span class="case-kicker">2026 · Self-directed course</span>
-                                <h4>AWS exam prep course</h4>
-                                <p>
-                                    23 lessons across four exam domains,
-                                    weighted to the official blueprint, in a
-                                    single-file study hub, with a 40-entry
-                                    dated corrections register and an explicit
-                                    in-scope/out-of-scope service audit. Built
-                                    in ten days.
-                                </p>
-                                <ul class="pills">
-                                    <li class="pill">Instructional design</li>
-                                    <li class="pill">AWS</li>
-                                </ul>
-                            </article>
-
-                            <article class="project">
-                                <figure class="case-video" data-case-video>
-                                    <div class="case-video__frame">
-                                        <video class="case-video__media" poster="assets/video/asteroids-poster.webp" width="1600" height="900" muted loop playsinline preload="none" aria-label="A ten-second loop of Deep Field being played: the ship firing, asteroids splitting, and the score climbing.">
-                                            <source src="assets/video/asteroids.webm" type="video/webm">
-                                            <source src="assets/video/asteroids.mp4" type="video/mp4">
-                                        </video>
-                                        <img class="case-video__still" src="assets/video/asteroids-poster.webp" width="1600" height="900" alt="" loading="eager" decoding="async">
-                                    </div>
-                                    <figcaption>
-                                        <span class="case-video__text">
-                                            <b>Play, captured.</b> Waves that speed up, rocks
-                                            that split into smaller and faster pieces.
-                                            Ten-second loop, no sound.
-                                        </span>
-                                        <button class="case-video__toggle" type="button" data-video-toggle aria-label="Pause the clip">
-                                            <span class="case-video__icon" data-video-icon aria-hidden="true"></span>
-                                            <span data-video-label>Pause</span>
-                                        </button>
-                                    </figcaption>
-                                </figure>
-                                <span class="case-kicker">2026 · Boot.dev</span>
-                                <h4>Asteroids</h4>
-                                <p>
-                                    A Pygame arcade game: momentum and drag,
-                                    waves that speed up, rocks that split into
-                                    smaller and faster pieces, lives with a
-                                    respawn shield, particle debris, and a
-                                    persistent best score. Runs on the desktop
-                                    and in the browser from one codebase.
-                                </p>
-                                <ul class="pills">
-                                    <li class="pill">Python</li>
-                                    <li class="pill">Pygame</li>
-                                </ul>
-                            </article>
-
-                            <article class="project">
-                                <figure class="project__shot">
-                                    <a class="shot__link" data-lightbox data-lightbox-group="earlier" href="assets/projects/bookbot-report-1200.jpg">
-                                        <picture>
-                                            <source srcset="assets/projects/bookbot-report-600.webp 600w, assets/projects/bookbot-report-1200.webp 1200w" sizes="(min-width: 760px) 45vw, 92vw" type="image/webp">
-                                            <img src="assets/projects/bookbot-report-1200.jpg" srcset="assets/projects/bookbot-report-600.jpg 600w, assets/projects/bookbot-report-1200.jpg 1200w" sizes="(min-width: 760px) 45vw, 92vw" width="1200" height="923" loading="lazy" decoding="async" alt="A terminal reading report for Pride and Prejudice: word count, letter frequency drawn as horizontal bars, and the most common words ranked.">
-                                        </picture>
-                                    </a>
-                                </figure>
-                                <span class="case-kicker">2025 · Boot.dev</span>
-                                <h4>BookBot</h4>
-                                <p>
-                                    A command-line text analyzer. It reads a
-                                    book file, counts the words, then ranks
-                                    letter frequency and the most common words,
-                                    drawn as bars scaled to the largest value.
-                                    Standard library only; plain text so it
-                                    pipes.
-                                </p>
-                                <ul class="pills">
-                                    <li class="pill">Python</li>
-                                    <li class="pill">CLI</li>
-                                </ul>
-                            </article>
-                        </div>
-                    </div>
-
-                    <div class="divider-top">
-                        <h3 class="subhead">Side projects, 2026</h3>
-                        <p class="small muted">
-                            Two browser projects, both plain HTML and ES modules
-                            with no build step: a toolkit of small utilities and
-                            a 3D map of my hometown. Links open the live pages.
-                        </p>
-                        <div class="projects">
-                            <article class="project project--wide">
-                                <figure class="project__shot">
-                                    <a class="shot__link" data-lightbox data-lightbox-group="earlier" href="assets/projects/gelo-toolkit-1200.jpg">
-                                        <picture>
-                                            <source srcset="assets/projects/gelo-toolkit-600.webp 600w, assets/projects/gelo-toolkit-1200.webp 1200w" sizes="(min-width: 760px) 56vw, 92vw" type="image/webp">
-                                            <img src="assets/projects/gelo-toolkit-1200.jpg" srcset="assets/projects/gelo-toolkit-600.jpg 600w, assets/projects/gelo-toolkit-1200.jpg 1200w" sizes="(min-width: 760px) 56vw, 92vw" width="1200" height="833" loading="lazy" decoding="async" alt="Gelo’s Toolkit home page: a sidebar listing five role groups beside a grid of tool cards, starting with Knowledge Management.">
-                                        </picture>
-                                    </a>
-                                </figure>
-                                <div class="project__body">
-                                    <span class="case-kicker">2026 · Side project</span>
-                                    <h4>Gelo’s Toolkit</h4>
-                                    <p>
-                                        Twenty-four small browser tools grouped
-                                        by role: knowledge management,
-                                        enablement and training, web
-                                        development, technical writing, and an
-                                        everyday bucket. Color checks, Markdown
-                                        tables, diffs, JSON and CSV, image
-                                        resizing, currency and salary
-                                        conversion, all in one static page. No
-                                        framework, no accounts, no build step;
-                                        67 tests cover the pure logic.
-                                    </p>
-                                    <ul class="pills">
-                                        <li class="pill">Vanilla JS</li>
-                                        <li class="pill">ES modules</li>
-                                        <li class="pill">24 tools</li>
-                                    </ul>
-                                    <a href="https://gelogabz.github.io/gelo-toolkit/" target="_blank" rel="noopener">Open the toolkit<span class="visually-hidden"> (opens in a new tab)</span>
-                                        <span aria-hidden="true">↗</span></a>
-                                </div>
-                            </article>
-
-                            <article class="project project--wide project--flip">
-                                <figure class="project__shot">
-                                    <a class="shot__link" data-lightbox data-lightbox-group="earlier" href="assets/projects/gubat-map-1200.jpg">
-                                        <picture>
-                                            <source srcset="assets/projects/gubat-map-600.webp 600w, assets/projects/gubat-map-1200.webp 1200w" sizes="(min-width: 760px) 56vw, 92vw" type="image/webp">
-                                            <img src="assets/projects/gubat-map-1200.jpg" srcset="assets/projects/gubat-map-600.jpg 600w, assets/projects/gubat-map-1200.jpg 1200w" sizes="(min-width: 760px) 56vw, 92vw" width="1200" height="675" loading="lazy" decoding="async" alt="The Gubat Interactive Map at golden hour: the town and its bay seen from the air, with the minimap, mode bar, and speed readout drawn over the scene.">
-                                        </picture>
-                                    </a>
-                                </figure>
-                                <div class="project__body">
-                                    <span class="case-kicker">2026 · Side project</span>
-                                    <h4>Gubat Interactive Map</h4>
-                                    <p>
-                                        An interactive 3D map of Gubat,
-                                        Sorsogon, built after mrdoob’s Slop New
-                                        York. Walk, drive, cycle, or fly through
-                                        the town, then open the street atlas
-                                        with the M key. Streets, coastline,
-                                        blocks, and water come from
-                                        OpenStreetMap; the 4,508 buildings are
-                                        satellite-derived footprints; the town’s
-                                        own landmarks sit where the town knows
-                                        them, and traffic drives the real street
-                                        graph. three.js on WebGPU, no build
-                                        step, 244 tests.
-                                    </p>
-                                    <ul class="pills">
-                                        <li class="pill">three.js</li>
-                                        <li class="pill">WebGPU</li>
-                                        <li class="pill">OpenStreetMap</li>
-                                    </ul>
-                                    <a href="https://gelogabz.github.io/gubat-interactive-map-proj/" target="_blank" rel="noopener">Open the map<span class="visually-hidden"> (opens in a new tab)</span>
-                                        <span aria-hidden="true">↗</span></a>
-                                </div>
-                            </article>
-                        </div>
-                    </div>
                 </section>`,
 
     `<section class="section" id="training">
-                    <span class="section-num">05</span>
+                    <span class="section-num">06</span>
                     <h2>How I learned the work.</h2>
                     <p class="lede mb-4">
                         No computer science degree. A bootcamp, a stack of
@@ -2225,7 +2301,7 @@ window.PAGES["case-studies"] = {
                 </section>`,
 
     `<section class="section" id="engineering">
-                    <span class="section-num">06</span>
+                    <span class="section-num">07</span>
                     <h2>How the work is built.</h2>
                     <p class="lede">
                         The reference and briefing sites are static: no
@@ -2535,7 +2611,7 @@ Rules:
                 </section>`,
 
     `<section class="section" id="evidence">
-                    <span class="section-num">07</span>
+                    <span class="section-num">08</span>
                     <h2>What the repositories show.</h2>
                     <p class="lede mt-2">
                         Every figure on this page traces to a repository or a
@@ -2681,7 +2757,7 @@ Rules:
                 </section>`,
 
     `<section class="section" id="limits">
-                    <span class="section-num">08</span>
+                    <span class="section-num">09</span>
                     <h2>Scope and limits.</h2>
                     <p class="lede mb-4">
                         These are the gaps I would fix first and the things a

@@ -41,9 +41,6 @@
 
     /* ---- On-dark (forest) surfaces -------------------------------------- */
     --on-dark: #f4ecdc; /* 8.88:1 on forest */
-    --on-dark-muted: #b9c7bd; /* 5.94:1 on forest */
-    --on-dark-accent: #9fe3d4; /* 7.16:1 on forest */
-    --on-dark-rule: rgba(244, 236, 220, 0.18);
 
     /* ---- Typography ----------------------------------------------------- */
     --font-display:
@@ -79,41 +76,55 @@
 /* ==========================================================================
    Dark theme
    Set on <html> by the inline script in index.html before first paint.
-   A green-tinted charcoal, not pure black: the desk, sheet, raised cards,
-   and panels sit on four close but distinct surfaces. The palette keeps the
-   paper warmth in the text and the teal accent, so it still reads as the
-   same newspaper at night.
-   Contrast on #131c18: khaki 14.81, muted 9.91, muted-2 8.28, accent 11.94.
-   On raised #1c2a24: khaki 12.72, muted 8.51, muted-2 7.11, accent 10.25.
-   On panels #22332c: khaki 11.33, muted 7.58, accent 9.13.
+
+   The reading surface is a near-neutral charcoal (#0f1211, ~9% saturation),
+   not a green panel. Long-form text on a saturated surface reads as tinted
+   and tired; the green identity lives in the accents and in the raised cards
+   and panels (#1a2220 / #1e2825), which carry more colour because they hold
+   less text. The desk behind the sheet stays a shade darker than the sheet,
+   so the page still reads as a lit sheet on a desk rather than a hole.
+
+   The text ladder is deliberately shallower than light mode's. Light runs
+   14.8 (ink) → 5.8 (muted) → 4.6 (floor): a 3x range. Matching that ratio on
+   dark would push the floor under 4.5:1, so dark runs 12.8 → 6.3. Wide enough
+   that secondary copy recedes; shallow enough to stay legible.
+
+   Contrast on #0f1211: ink 12.79, ink-2 11.34, muted 6.31, accent 8.63,
+   accent-hover 11.03.
+   On raised #1a2220: ink 11.02, ink-2 9.78, muted 5.44, accent 7.44.
+   On panels #1e2825: ink 10.29, muted 5.08, accent 6.95.
    ========================================================================== */
 [data-theme="dark"] {
     color-scheme: dark;
 
-    --khaki: #131c18; /* page / sheet */
-    --khaki-2: #1c2a24; /* raised surface */
-    --khaki-3: #0a100e; /* desk behind the sheet */
-    --lint: #31574b; /* selection wash */
-    --lint-soft: #1c2a24; /* tinted surface */
+    --khaki: #0f1211; /* page / sheet */
+    --khaki-2: #1a2220; /* raised surface */
+    --khaki-3: #070a09; /* desk behind the sheet */
+    --lint: #2c4a41; /* selection wash */
+    --lint-soft: #1a2220; /* tinted surface */
 
-    /* Panels and the code block: a slightly lighter green surface rather than
-     a black fill, so they read as raised stock instead of holes. */
-    --forest: #22332c;
+    /* Panels and the code block: a lighter green surface rather than a black
+     fill, so they read as raised stock instead of holes. */
+    --forest: #1e2825;
 
-    --ink: #f4ecdc;
-    --ink-2: #dbe7dd;
-    --muted: #b9c7bd;
-    --muted-2: #a6b7ad;
+    --ink: #ded4bd;
+    --ink-2: #c2ccbb;
+    --muted: #8a9990;
+    /* In dark mode muted-2 collapses into muted. The raised surface is only
+       1.16:1 above the page, so a second, dimmer step cannot clear 4.5:1 on
+       it; keeping one secondary level is better than shipping one that fails. */
+    --muted-2: #8a9990;
 
     --rule: rgba(244, 236, 220, 0.14);
     --rule-strong: rgba(244, 236, 220, 0.32);
 
-    --teal-800: #9fe3d4;
-    --teal-900: #c9f2e8;
+    --teal-800: #67bfac;
+    --teal-900: #85d5c3;
 
     --bg: var(--khaki);
-    --stat-ink: #f4ecdc;
+    --stat-ink: var(--teal-800);
     --surface-raised: var(--khaki-2);
+    --on-dark: var(--ink);
 
     --shadow-md:
         0 1px 0 rgba(0, 0, 0, 0.3), 0 18px 40px -26px rgba(0, 0, 0, 0.9);

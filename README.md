@@ -37,7 +37,7 @@ npm test
 
 The suite starts its own server and checks links, assets, semantic structure, responsive
 overflow, accessibility, the theme toggle, the contents drawer, the lightbox, clip playback,
-the no-JavaScript fallback, and print styles.
+the no-JavaScript fallback, print styles, and that the Markdown copies are current.
 
 ## Notes
 
@@ -47,6 +47,10 @@ the no-JavaScript fallback, and print styles.
 - Most case studies open with a ten-second silent clip of the interface working. Clips
   autoplay only while in view, stop off screen, and stay still for readers who asked for
   reduced motion. The stills and diagrams open in the same viewer.
+- **Markdown copies live in [`markdown_versions/`](markdown_versions/).** The pages are
+  JavaScript-rendered; these generated `.md` files carry the same text for sending to a person
+  or an AI agent. Run `npm run markdown` after any content change — `npm test` fails when they
+  fall behind.
 - Off the Clock links out to **LeaveNothing** (<https://gelogabz.github.io/leavenothing-blog/>),
   a separate Astro site that holds the full photo archive and the essays. The portfolio page is
   a curated front door; the journal is the archive. The journal links back in its footer.

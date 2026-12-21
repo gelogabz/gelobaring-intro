@@ -31,9 +31,6 @@
         --surface-raised: #ffffff;
 
         --on-dark: #000000;
-        --on-dark-muted: #333333;
-        --on-dark-accent: #00493a;
-        --on-dark-rule: #cccccc;
     }
 
     body {
@@ -205,8 +202,7 @@
     .projects,
     .site-grid,
     .flow,
-    .layers,
-    .paths ul,
+    .capabilities,
     .principles ol,
     .grid-2 {
         display: block;
@@ -233,6 +229,17 @@
 
     .project--wide .project__shot {
         margin-bottom: 0.6rem;
+    }
+
+    .toolkit {
+        columns: 1;
+        column-rule: none;
+    }
+
+    .toolkit-card {
+        padding-bottom: 0.7rem;
+        margin-bottom: 0.7rem;
+        border-bottom-color: #cccccc;
     }
 
     .hl-card,
@@ -296,52 +303,22 @@
         margin-bottom: 0.9rem;
     }
 
-    .paths,
     .notes {
         padding: 0.7rem;
         border: 1px solid #999999;
         background: #ffffff;
     }
 
-    /* ---- Dark supplement becomes a plain ruled panel ------------------- */
-    .panel-dark {
-        padding: 0.9rem;
-        border: 1px solid #999999;
-        background: #ffffff !important;
-        color: #000000 !important;
-    }
-
-    .panel-dark h2,
-    .panel-dark h3,
-    .panel-dark h4,
-    .panel-dark p,
-    .panel-dark .lede,
-    .panel-dark .flow-step p,
-    .panel-dark .layer p,
-    .panel-dark .flow-note,
-    .panel-dark .layer .mono,
-    .panel-dark .eyebrow,
-    .panel-dark .section-num,
-    .panel-dark .mono {
-        color: #000000 !important;
-    }
-
-    .panel-dark .flow-step,
-    .panel-dark .layer {
-        background: #ffffff !important;
-        border-color: #cccccc !important;
-    }
-
-    .flow,
-    .layers {
+    .flow {
         border: 1px solid #cccccc;
         background: #cccccc;
     }
 
     .flow-step,
-    .layer {
+    .capability {
         margin-bottom: 0;
         border-bottom: 1px solid #cccccc;
+        background: #ffffff;
     }
 
     .principles {
@@ -549,13 +526,12 @@
     .project,
     .site,
     .flow-step,
-    .layer,
+    .capability,
     .notes,
     .shot,
     .case-video,
     .code-wrap,
     .table-wrap,
-    .paths,
     .stat-box,
     .index-box,
     .notice-box,

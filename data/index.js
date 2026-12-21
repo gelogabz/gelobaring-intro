@@ -150,7 +150,7 @@ window.PAGES.index = {
             { label: "AWS" },
           ],
           link: {
-            href: "case-studies.html#earlier",
+            href: "case-studies.html#current",
             label: "Read more",
           },
         },
@@ -235,7 +235,7 @@ window.PAGES.index = {
         },
       ],
       footnoteHtml:
-        'More detail on the earlier projects is in <a href="case-studies.html#earlier">the case studies</a>.',
+        'More detail on the projects behind these roles is in <a href="case-studies.html">the case studies</a>.',
     },
 
     {
