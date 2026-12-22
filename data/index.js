@@ -310,11 +310,12 @@ window.PAGES.index = {
         },
         {
           label: "AI & automation",
-          body: "Agent specs, review gates, and source-grounded drafting.",
+          body: "Agent specs, review gates, source-grounded drafting, and the multi-agent harness they run in.",
           items: [
             "Claude",
             "Gemini",
             "OpenRouter / Ollama",
+            "Hermes Agent",
             "Custom GPT",
             "Multi-agent workflows",
             "Prompt architecture",

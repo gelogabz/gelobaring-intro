@@ -219,9 +219,9 @@ Listing, pricing, co-sell, and the vocabulary that differs on each platform.
 
 ### AI & automation
 
-Agent specs, review gates, and source-grounded drafting.
+Agent specs, review gates, source-grounded drafting, and the multi-agent harness they run in.
 
-**Tags:** Claude · Gemini · OpenRouter / Ollama · Custom GPT · Multi-agent workflows · Prompt architecture · Retrieval-augmented generation (BM25) · AI knowledge-bot management & source curation
+**Tags:** Claude · Gemini · OpenRouter / Ollama · Hermes Agent · Custom GPT · Multi-agent workflows · Prompt architecture · Retrieval-augmented generation (BM25) · AI knowledge-bot management & source curation
 
 ### Web & design
 
