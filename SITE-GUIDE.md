@@ -83,6 +83,7 @@ gelobaring-intro/
 │   ├── og-card.png         1200×630 social card
 │   ├── og-card.svg         social-card source
 │   ├── og-photography.png  1200×630 picture-desk social card
+│   ├── fleuron-gb.png      the GB brush mark, 240×151, used as a CSS mask for the page fleuron
 │   ├── photography/        9 plates as JPEG + WebP at 1600w, 800w, plus 1200w for the two portraits
 │   ├── sites/              six client home-page screenshots, JPEG + WebP at 800w and 400w
 │   ├── projects/           project screenshots (cases E–G and earlier cards), JPEG + WebP at 1200w and 600w
@@ -291,9 +292,10 @@ when editing.
 
 ## Themes
 
-Light is the default: khaki `#f4ecdc`. Dark uses a green-tinted charcoal page
-`#131c18`, raised surfaces `#1c2a24`, and panels `#22332c` — no pure black. The desk behind
-the sheet is `#0a100e`.
+Light is the default: cool grey paper `#e7e8e6`. Dark uses a cool blue-green slate page
+`#121a1c`, raised surfaces `#1b2527`, and panels `#1c2c2c` — no pure black. The desk behind
+the sheet is `#080e10`. Both themes sit on the cool side of neutral on purpose, so light and
+dark read as one site rather than two.
 
 - On first visit the theme follows the visitor's OS (`prefers-color-scheme`).
 - The theme button in the masthead and in the footer toggles it. Both stay in sync, the visible
@@ -307,7 +309,7 @@ the sheet is `#0a100e`.
 
 Only the semantic roles change between themes: `--bg`, `--ink`, `--ink-2`, `--muted`,
 `--muted-2`, `--teal-800`, `--rule`, `--stat-ink`, `--surface-raised`. `--forest` becomes a
-lighter green panel in dark mode so panels, the code block, and button hovers read as raised
+lighter slate panel in dark mode so panels, the code block, and button hovers read as raised
 stock rather than black holes.
 
 ## Design tokens
@@ -315,10 +317,10 @@ stock rather than black holes.
 | Token        | Value     | Role                                                 |
 | ------------ | --------- | ---------------------------------------------------- |
 | `--teal`     | `#00a385` | Accent fills, rules, markers: **not text on light** |
-| `--teal-800` | `#00614f` | Derived: text-safe accent (6.33:1 on khaki)          |
+| `--teal-800` | `#00614f` | Derived: text-safe accent (6.05:1 on paper)          |
 | `--forest`   | `#00493a` | Dark panels, headings, strong numbers                |
-| `--lint`     | `#d7d7a8` | Highlight wash                                       |
-| `--khaki`    | `#f4ecdc` | Page background (light)                              |
+| `--lint`     | `#ccd6d2` | Highlight wash                                       |
+| `--khaki`    | `#e7e8e6` | Page background (light)                              |
 | `--black`    | `#001f17` | Body text (light theme); dark ink is overridden      |
 
 Dark mode is a full override of the semantic block, not a filter: the desk, sheet, raised
@@ -326,9 +328,14 @@ cards, and panels sit on four close but distinct surfaces, and product screensho
 (`brightness(0.84)`) so light-UI captures do not glare off the dark page. The lightbox shows
 them undimmed.
 
-Typography: **Outfit** for display and UI labels, **Google Sans Flex** for body copy. The
-Google Fonts request loads Outfit 400/500/600/700/800 and Google Sans Flex 400/500/600/700 —
-the weights the CSS uses for the masthead, headlines, and labels.
+Typography: **Outfit** for display and UI labels, **Lato** for body copy. The
+Google Fonts request loads Outfit 400/500/600/700/800 and Lato 400/700/900 plus 400/700 italic.
+Lato has no 500 or 600, so the few body-font rules that ask for 600 (`strong`, `figcaption b`,
+the sidebar and notes headings) resolve to 700 — the intended weight, not a synthesis.
+
+Lato replaced Google Sans Flex on 2026-12-23. It is a narrower humanist face with a smaller
+x-height, so body copy sets a little tighter at the same size. Every label that uses Outfit is
+untouched.
 
 **Body copy sits at 1.62 line-height** (`body`), with 1.55–1.6 on summaries and 1.5 on
 figcaptions — all inside the 1.5–1.75 band, so line-height is not a lever here.
@@ -348,6 +355,25 @@ masthead tagline's `clamp()` floor was raised to match.
   outer border, the paper background, and the faint horizontal texture. The body behind it is
   the desk tone; a small responsive body padding and a soft shadow make the sheet read as
   paper on a desk. Both are removed in print.
+- `.sheet::after`: the paper grain — a 200×200 generated SVG noise tile, multiplied over the
+  sheet at 6% and `pointer-events: none`, so it sits above the text the way texture sits on
+  stock. **Light only.** On the dark sheet, screen blending below about 30% is invisible and
+  overlay above it reads as video static, so `[data-theme="dark"] .sheet::after` is
+  `display: none`, and print turns it off too — ink on paper is already grained.
+- `.fleuron` / `.fleuron__mark`: the ornament at **every section boundary**, injected by
+  `js/main.js`. Two rules flank the GB mark, which is `assets/fleuron-gb.png` used as a CSS
+  mask so it takes `--stat-ink` (forest in light, mint in dark). Two sizes: `.fleuron--lead`
+  (large mark, double rules) closes the lead, and `.fleuron--section` (small mark, single
+  hairline) carries the rest. Each boundary adds `.lead--ornamented` or `.section--ornamented`
+  to the block that follows, which drops that block's own rule — so the mark replaces the line
+  rather than adding a second one. Counts: portfolio 5, case studies 9, KM 7, picture desk 3.
+  Decorative: `aria-hidden="true"`. The `.case` dividers inside a section keep plain hairlines;
+  seven more ornaments there would be too many.
+- `.hero-note`: the supporting paragraphs under a lead's `.hero-deck`, same 56ch measure at
+  a smaller size. The case-studies lead carries two, because its aside column (nine contents
+  entries plus a scope block) is taller than a three-line deck; without them the text column
+  ended 240px above the aside. Keep this pattern for long asides only — on the other three
+  leads the aside and the text already finish together.
 - `.masthead`: utility strip (date, edition, theme toggle), then a three-column grid: left
   ear, centered kicker/title/tagline, right ear. The title is **The AGB Gazette**; the kicker
   is **Gelo Baring · Portfolio** on the portfolio and case studies, **Gelo Baring · KM
@@ -363,11 +389,44 @@ masthead tagline's `clamp()` floor was raised to match.
   They mirror the contents-drawer order and give the reader a way to keep moving without
   scrolling back to the top. Hidden in print.
 - `.colophon__top`: the **Back to top** link in the footer. Hidden in print.
+- **Rules and borders — one hierarchy, and only one line per boundary.** This is the rule to
+  keep. A 2026-12-23 pass counted 114 border declarations and cut them to 87, because every
+  block was a bordered box nested inside another bordered box.
+  - **`--ink` (strong)** is the sheet's own frame and nothing else: `.sheet`'s outer border,
+    `.masthead`'s bottom, the `.masthead__ear` verticals, `.paper-nav`, the `.lead` and
+    `.footer` doubles, the `.fleuron` rules, and the controls that must read as objects
+    (`.btn`, `.toc-toggle`, `.toc__panel`, `.lightbox`, `.case-video__toggle`, `thead th`).
+  - **`--rule-strong` (hairline)** is every internal division: `.section`, `.case`, tables,
+    `.role`, `.toolkit-card`, `.sidebar`, `.case-head`, `.code-head`, `.box-label`, the block
+    headings, and the media frames.
+  - **No box around a grid.** `.highlights`, `.skills`, `.training`, `.interests`, `.flow`,
+    `.capabilities`, `.projects`, `.site-grid` and `.stats` draw their internal lines with
+    `gap: 1px` over a `--rule-strong` background, and carry no outer border.
+  - **No frame inside a frame.** `.plate__link img`, `.site__shot`, `.project__shot`,
+    `.byline-avatar img` and `.author-card__portrait img` carry no border of their own; the
+    frame around them is the one line.
+  - **One rule per boundary.** A block that already has a rule above it does not get a second
+    one from a child (`.career`, `.timeline`, `.principles`, `.colophon`). The fleuron follows
+    the same rule by replacing the boundary it decorates.
+  - Nothing draws a line for decoration alone: no dotted rule under a meta line, no rule above
+    a link.
 - Page transitions — `@view-transition { navigation: auto; }` in `styles.css` enables
-  cross-document view transitions. The root snapshots use a 5deg paper fold (2.5deg below
-  600px) for 300ms with a light opacity fade. Chrome/Edge 126+ and Safari 18.2+ animate it;
-  Firefox ignores the rule and navigates instantly. Same-page anchors and external links do
-  not animate, and `prefers-reduced-motion` turns the fold off.
+  cross-document view transitions. It is a **220ms crossfade**: the outgoing snapshot animates
+  opacity 1 → 0 and the incoming one 0 → 1 over the same duration, with `mix-blend-mode:
+  plus-lighter` on the incoming snapshot so the two alphas sum to 1 on every frame.
+  Chrome/Edge 126+ and Safari 18.2+ animate it; Firefox ignores the rule and navigates
+  instantly. Same-page anchors and external links do not animate, and `prefers-reduced-motion`
+  turns it off.
+  - **The crossfade is an accessibility requirement, not a style preference.** Fading the old
+    page out before the new one starts — a sequential fade — leaves a frame with no content,
+    so the whole viewport swings to the desk tone and back on every navigation. Measured at 5%
+    playback speed: the sequential version hit a flat frame (pixel standard deviation 0.0)
+    with an 80-point luminance swing, while the crossfade never drops below 63 and swings 8.
+    A full-screen luminance flash is a migraine and photosensitivity trigger. Do not
+    reintroduce a sequential fade, and do not remove the `plus-lighter` blend — it is what
+    keeps the paper tone constant.
+  - History: a 5deg paper fold until 2026-12-23, then a sequential fade for part of that day,
+    reverted the same day on Gelo's report. The `--page-turn-*` tokens are gone.
 - Dateline — `js/main.js` fills `[data-dateline]` with today's date in `Asia/Manila` and
   `[data-updated]` with `document.lastModified`. The static text in the HTML is the no-JS
   fallback; changing a page updates its footer stamp automatically.
@@ -436,45 +495,51 @@ masthead tagline's `clamp()` floor was raised to match.
 
 Light theme:
 
-| Pair                            | Ratio      | Verdict                   |
-| ------------------------------- | ---------- | ------------------------- |
-| Ink `#001f17` on khaki          | 14.80:1    | AAA                       |
-| Forest `#00493a` on khaki       | 8.88:1     | AAA                       |
-| `--teal-800` `#00614f` on khaki | 6.33:1     | AA                        |
-| Muted `#4a5f56` on khaki        | 5.84:1     | AA                        |
-| **Teal `#00a385` on khaki**     | **2.72:1** | **Fails: graphics only** |
+| Pair                              | Ratio      | Verdict                   |
+| --------------------------------- | ---------- | ------------------------- |
+| Ink `#001f17` on paper            | 14.14:1    | AAA                       |
+| Ink-2 `#1d3a30` on paper          | 10.05:1    | AAA                       |
+| Forest `#00493a` on paper         | 8.48:1     | AAA                       |
+| `--teal-800` `#00614f` on paper   | 6.05:1     | AA                        |
+| Muted `#47564f` on paper          | 6.30:1     | AA                        |
+| Muted-2 `#52635b` on paper        | 5.19:1     | AA                        |
+| **Teal `#00a385` on paper**       | **2.60:1** | **Fails: graphics only** |
 
-Dark theme, measured against the page `#0f1211`:
+Dark theme, measured against the page `#121a1c`:
 
-| Pair                            | Ratio   | Verdict |
-| ------------------------------- | ------- | ------- |
-| Ink `#ded4bd` on page           | 12.79:1 | AAA     |
-| Ink-2 `#c2ccbb` on page         | 11.34:1 | AAA     |
-| `--teal-900` `#85d5c3` on page  | 11.03:1 | AAA     |
-| `--teal-800` `#67bfac` on page  | 8.63:1  | AAA     |
-| Muted `#8a9990` on page         | 6.31:1  | AAA     |
+| Pair                             | Ratio   | Verdict |
+| -------------------------------- | ------- | ------- |
+| Ink `#dde6e4` on page            | 13.87:1 | AAA     |
+| Ink-2 `#c0cfcb` on page          | 10.95:1 | AAA     |
+| `--teal-900` `#a2e0cd` on page   | 11.83:1 | AAA     |
+| `--teal-800` `#7cc9b4` on page   | 9.13:1  | AAA     |
+| Muted `#92a5a2` on page          | 6.83:1  | AAA     |
+| Muted-2 `#849795` on page        | 5.75:1  | AA      |
 
-`--muted-2` collapses into `--muted` in dark mode. The raised surface sits only 1.16:1 above
-the page, so a second, dimmer step cannot clear 4.5:1 on it — one secondary level is better
-than shipping one that fails.
+The raised surface sits only 1.13:1 above the page, which is tight: `--muted-2` clears 4.5:1
+on it by 0.6, so a dimmer floor would fail there. Keep the floor where it is.
 
-On raised `#1a2220` surfaces: ink 11.02, ink-2 9.78, accent 7.44, muted 5.44.
-On panels `#1e2825`: ink 10.29, accent 6.95, muted 5.08.
+On raised `#1b2527` surfaces: ink 12.32, ink-2 9.72, accent 8.11, muted 6.06, muted-2 5.10.
+On panels `#1c2c2c`: ink 11.42, ink-2 9.01, accent 7.52, muted 5.62.
 
 Two rules the dark theme is built on, both learned the hard way:
 
-1. **The reading surface is nearly neutral.** `#0f1211` is ~9% saturation: a charcoal with a
-   whisper of green, not a green panel. Long-form text on a saturated surface reads tinted
-   and tiring. The green identity lives in the accents, in the raised cards (`#1a2220`), and
-   in the panels (`#1e2825`) — surfaces that hold less text and can carry more colour. The
-   desk (`#070a09`) stays a shade darker than the sheet, so the page still reads as a lit
-   sheet on a desk rather than a hole in one.
+1. **The reading surface stays cool and quiet.** `#121a1c` is a blue-green slate, close to
+   neutral: long-form text on a saturated surface reads tinted and tiring. The green identity
+   lives in the accents, in the raised cards (`#1b2527`), and in the panels (`#1c2c2c`) —
+   surfaces that hold less text and can carry more colour. The desk (`#080e10`) stays a shade
+   darker than the sheet, so the page still reads as a lit sheet on a desk rather than a hole
+   in one.
 2. **The ladder is shallower than light mode's, and that is deliberate.** Light runs
-   14.8 → 12.2 → 5.8 → 4.6; dark runs 12.8 → 11.3 → 6.3. Copying light's *ratio* (muted at
-   ~39% of ink) would push the floor under 4.5:1. The 2026-12-21 revision pulled the whole
-   ladder down from 14.8/9.9/8.3/11.9: every pair passed AAA, but at those levels secondary
-   copy competed with the body text and the accents glowed, which read as flat and washed
-   out. High contrast is not the same thing as hierarchy.
+   14.14 → 10.05 → 6.30 → 5.19; dark runs 13.87 → 10.95 → 6.83 → 5.75. Copying light's
+   *ratio* (muted at ~45% of ink) would push the floor under 4.5:1 on the raised surface. The
+   2026-12-21 revision pulled the whole ladder down from 14.8/9.9/8.3/11.9: every pair passed
+   AAA, but at those levels secondary copy competed with the body text and the accents glowed,
+   which read as flat and washed out. High contrast is not the same thing as hierarchy.
+
+Both themes were repainted on 2026-12-23, from the khaki and green-charcoal pair to cool grey
+and cool slate, after a side-by-side comparison page (`random/theme-sample.html` — scratch,
+not part of the build).
 
 If you add a color, measure it in both themes before it becomes text.
 
@@ -783,7 +848,10 @@ Plate 09 (`40-daraga-church-mayon`) was copied from the LeaveNothing repo to cov
       motion shows the poster and never starts a clip on its own
 - [x] Every plate has alt text and a visible caption; the grid reflows to one column on phones
 - [x] Contrast measured for every text/background pair
-- [x] `prefers-reduced-motion` respected
+- [x] `prefers-reduced-motion` respected, and the page transition never flashes: the
+      crossfade holds the paper tone instead of dipping to the desk colour, because a
+      full-screen luminance swing is a photosensitivity trigger (see *Newspaper
+      components* -> page transitions)
 - [x] All images have alt text (decorative signature and byline avatar use `alt=""`)
 - [x] Responsive from 320px to 1440px, no page-level horizontal scroll
 - [x] Press states use the independent `translate` property, never `transform`. Several

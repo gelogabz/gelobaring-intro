@@ -10,6 +10,10 @@ _The AGB Gazette · Case Studies Edition · <https://gelogabz.github.io/gelobari
 
 Seven projects, from a knowledge-system reference to two full-stack applications and a grounded AI assistant. Each case covers the problem, what I built, the decisions behind it, and the limits of the evidence.
 
+Every number on this page is one I can point at. Where a figure comes from a prototype and not from production use, the case says so. Anything I could not verify stayed off the page, and the Limits section collects what the work does not prove.
+
+Read one case or read them in order. Case A is the deepest single example. Case F is the one that ran against a live help center, where the customer-facing coverage could not go dark.
+
 By Gelo Baring · Philippines · UTC+8 · 2015–2026
 
 [Back to portfolio](https://gelogabz.github.io/gelobaring-intro/index.html)

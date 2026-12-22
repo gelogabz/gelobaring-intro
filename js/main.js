@@ -30,6 +30,41 @@
     })
     .filter(Boolean);
 
+  /* ---- 0. Fleuron ----------------------------------------------------- */
+  /* The GB mark as a section divider. Every boundary gets one, and each
+     boundary gives up its own rule so the mark replaces that line rather than
+     doubling it. The lead gets the large ornament; section-to-section
+     boundaries get the small one, so repetition stays quiet. */
+  (function addFleurons() {
+    var main = document.getElementById("main");
+    if (!main) return;
+
+    function makeFleuron(modifier) {
+      var fleuron = document.createElement("div");
+      fleuron.className = "fleuron" + (modifier ? " fleuron--" + modifier : "");
+      fleuron.setAttribute("aria-hidden", "true");
+      fleuron.appendChild(document.createElement("span")).className =
+        "fleuron__mark";
+      return fleuron;
+    }
+
+    var lead = main.querySelector(".lead");
+    var sections = Array.prototype.slice.call(
+      main.querySelectorAll(":scope > .section"),
+    );
+    if (!sections.length) return;
+
+    sections.forEach(function (section, index) {
+      section.parentNode.insertBefore(
+        makeFleuron(index === 0 ? "lead" : "section"),
+        section,
+      );
+      section.classList.add("section--ornamented");
+    });
+
+    if (lead) lead.classList.add("lead--ornamented");
+  })();
+
   /* ---- 1. Reading progress ------------------------------------------- */
   var ticking = false;
 
@@ -369,7 +404,7 @@
     if (meta) {
       meta.setAttribute(
         "content",
-        theme === "dark" ? "#131c18" : "#f4ecdc",
+        theme === "dark" ? "#121a1c" : "#e7e8e6",
       );
     }
     var toggles = document.querySelectorAll("[data-theme-toggle]");

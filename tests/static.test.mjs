@@ -99,7 +99,12 @@ test("every local asset reference resolves", () => {
   ]);
   for (const [path, source] of sources) {
     for (const match of source.matchAll(/(?:src|href|srcset|poster)="([^"]+)"/g)) {
-      for (const candidate of match[1].split(",")) {
+      const value = match[1].trim();
+      // A value that starts with a scheme is not a local path. Skip it whole:
+      // font URLs carry commas inside the family list, and splitting on those
+      // first would read `family=Lato:ital` as a file name.
+      if (/^(?:https?:|mailto:|tel:|data:|#)/.test(value)) continue;
+      for (const candidate of value.split(",")) {
         const reference = candidate.trim().split(/\s+/)[0];
         if (!reference || /^(?:https?:|mailto:|tel:|data:|#)/.test(reference)) {
           continue;
