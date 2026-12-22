@@ -15,8 +15,7 @@ window.PAGES["km-standards-alignment"] = {
                             I do not hold a knowledge management certification.
                             This page maps five frameworks (ISO 30401,
                             CKM/MCKM, ITIL 4, KCS, and APQC) against the work
-                            on this site, with the gaps stated up front rather
-                            than buried at the end.
+                            on this site, with the gaps stated up front.
                         </p>
                         <p class="lead__byline">
                             <picture class="byline-avatar">
@@ -87,9 +86,7 @@ window.PAGES["km-standards-alignment"] = {
                         <p class="lede">
                             I am not CKM, MCKM, ITIL 4, KCS, or APQC certified.
                             Formal certification is the next step, and this page
-                            will change when it happens. Until then it claims
-                            alignment, not equivalence: each row names the work
-                            that supports it, and each framework keeps its gap.
+                            will change when it happens. Until then it claims alignment only: each row names the work that supports it, and each framework keeps its gap.
                         </p>
                     </div>
 
@@ -160,7 +157,7 @@ window.PAGES["km-standards-alignment"] = {
                                         Case-driven capture, review gates,
                                         guideline-backed adoption.
                                     </td>
-                                    <td>Strongest overall.</td>
+                                    <td>Strongest match.</td>
                                 </tr>
                                 <tr>
                                     <th scope="row">APQC KM framework</th>
@@ -180,14 +177,14 @@ window.PAGES["km-standards-alignment"] = {
                     </div>
 
                     <p class="small muted mt-3">
-                        Match means evidence on this site, not a score. Where a
+                        Match means evidence on this site. It is not a score. Where a
                         row says partial, section 07 explains why.
                     </p>
                 </section>`,
 
     `<section class="section" id="iso">
                     <span class="section-num">02</span>
-                    <h2>ISO 30401: a management system, not a checklist.</h2>
+                    <h2>ISO 30401: a management system.</h2>
                     <p class="lede mb-4">
                         The first global management-system standard for
                         knowledge management, structured like ISO 9001 or
@@ -231,9 +228,7 @@ window.PAGES["km-standards-alignment"] = {
                                         content that cannot be traced.
                                     </td>
                                     <td>
-                                        Diagnosed AI hallucinations down to
-                                        their structural cause rather than
-                                        patching individual answers.
+                                        Diagnosed AI hallucinations down to their structural cause before patching individual answers.
                                         <a href="case-studies.html#case-d">AI content operations →</a>
                                     </td>
                                 </tr>
@@ -244,8 +239,7 @@ window.PAGES["km-standards-alignment"] = {
                                         documented information.
                                     </td>
                                     <td>
-                                        A 507-term reference with source
-                                        attribution and curated cross-links,
+                                        A 507-term reference with source attribution and cross-links,
                                         built to a written schema.
                                         <a href="case-studies.html#case-a">Reference platform →</a>
                                     </td>
@@ -259,9 +253,7 @@ window.PAGES["km-standards-alignment"] = {
                                     </td>
                                     <td>
                                         A two-gate AI content pipeline and a
-                                        13-module onboarding curriculum, both
-                                        operating as systems rather than static
-                                        documents.
+                                        13-module onboarding curriculum, both running as documented systems.
                                         <a href="case-studies.html#case-d">Pipeline →</a>
                                         <a href="case-studies.html#case-curriculum">Curriculum →</a>
                                     </td>
@@ -285,9 +277,7 @@ window.PAGES["km-standards-alignment"] = {
                                         Continual, evidence-based refinement.
                                     </td>
                                     <td>
-                                        Restructured a bot's source layer after
-                                        catching a hallucination, instead of
-                                        fixing the one bad answer.
+                                        Restructured a bot's source layer after catching a hallucination; fixing the bad answer alone would have left the cause in place.
                                         <a href="case-studies.html#case-d">Pipeline →</a>
                                     </td>
                                 </tr>
@@ -341,8 +331,7 @@ window.PAGES["km-standards-alignment"] = {
                                     <th scope="row">Taxonomy and information architecture</th>
                                     <td>
                                         Built a 507-term reference with a
-                                        taxonomy, aliases, and 1,477 curated
-                                        cross-links.
+                                        taxonomy, aliases, and 1,477 cross-links.
                                         <a href="case-studies.html#case-a">Reference platform →</a>
                                     </td>
                                 </tr>
@@ -456,8 +445,7 @@ window.PAGES["km-standards-alignment"] = {
                                 <tr>
                                     <th scope="row">Capture from real cases</th>
                                     <td>
-                                        Content and fixes came from real support
-                                        patterns, not written in the abstract.
+                                        Content and fixes came out of real support patterns.
                                         <a href="#kcs-example">Example below →</a>
                                     </td>
                                 </tr>
@@ -473,9 +461,7 @@ window.PAGES["km-standards-alignment"] = {
                                 <tr>
                                     <th scope="row">Evolve loop</th>
                                     <td>
-                                        Tracked article usage and performance
-                                        data to decide what to revise, rather
-                                        than revising by instinct.
+                                        Tracked article usage and performance data to decide what to revise.
                                         <a href="index.html#career">Career →</a>
                                     </td>
                                 </tr>
@@ -504,9 +490,7 @@ window.PAGES["km-standards-alignment"] = {
                                 Zendesk Knowledge (the structure, the article
                                 standard, and the writing) while the team was
                                 already using it. I trained colleagues in the
-                                company's country markets, and the other markets
-                                adopted the same structure and article standard
-                                instead of starting their own.
+                                company's country markets, and the other markets adopted the same structure and article standard.
                             </p>
                             <p>
                                 Because I sat on the Training &amp; Quality
@@ -540,8 +524,7 @@ window.PAGES["km-standards-alignment"] = {
                         content and IT, and people and culture) plus a maturity
                         model for how developed the capability is. Three levers
                         are well evidenced. The fourth is partial, for a
-                        specific reason: adoption came through a process I
-                        helped set, not through a culture program.
+                        specific reason: adoption came through a process I helped set.
                     </p>
 
                     <div class="table-wrap" tabindex="0" role="region" aria-labelledby="apqc-caption">
@@ -576,9 +559,7 @@ window.PAGES["km-standards-alignment"] = {
                                 <tr>
                                     <th scope="row">Content and IT</th>
                                     <td>
-                                        Built the systems (reference platform,
-                                        AI pipeline, custom GPT) rather than
-                                        only operating tools someone else chose.
+                                        Built the systems (reference platform, AI pipeline, custom GPT) as well as operating tools someone else chose.
                                         <a href="case-studies.html#case-a">Reference platform →</a>
                                         <a href="case-studies.html#case-d">Pipeline →</a>
                                     </td>
@@ -588,8 +569,7 @@ window.PAGES["km-standards-alignment"] = {
                                     <td>
                                         Partial. The Zendesk knowledge base
                                         became part of Customer Experience
-                                        quality guidelines, which drove adoption
-                                        through process rather than culture work.
+                                        quality guidelines, which drove adoption through process.
                                         <a href="#kcs-example">See the example →</a>
                                     </td>
                                 </tr>
@@ -611,8 +591,7 @@ window.PAGES["km-standards-alignment"] = {
                         <ul>
                             <li>
                                 <strong>No certifications held.</strong> Not
-                                CKM, MCKM, ITIL 4, KCS, or APQC certified. That
-                                is cost and timing, not lack of interest. Formal
+                                CKM, MCKM, ITIL 4, KCS, or APQC certified. That is a matter of cost and timing; the interest is there. Formal
                                 certification is the next step, and this page
                                 will say so when it happens.
                             </li>
@@ -634,24 +613,16 @@ window.PAGES["km-standards-alignment"] = {
                             </li>
                             <li>
                                 <strong>Culture change (ITIL 4).</strong>
-                                Adoption in the Zendesk example came from
-                                quality guidelines and process authority, not a
-                                culture campaign. I have not run org-wide
-                                adoption work that depended on persuasion
-                                rather than policy.
+                                Adoption in the Zendesk example came from quality guidelines and process authority. I have not run org-wide adoption work that depended on persuasion.
                             </li>
                             <li>
                                 <strong>People and culture (APQC).</strong>
-                                The same gap in APQC's own terms. The lever is
-                                partial, not absent: process-driven adoption is
-                                still adoption, but it is not the same as
-                                changing how an organization values knowledge.
+                                The same gap in APQC's own terms. The lever is partial: process-driven adoption still counts, but it is not the same as changing how an organization values knowledge.
                             </li>
                             <li>
                                 <strong>No case study for the Zendesk
                                     build.</strong>
-                                The strongest single example on this page is a
-                                paragraph, not a documented case. There are no
+                                The strongest single example on this page is a paragraph, with no documented case behind it. There are no
                                 usage charts, no before-and-after repeat-contact
                                 counts, and no retention data.
                             </li>
@@ -659,8 +630,7 @@ window.PAGES["km-standards-alignment"] = {
                                 <strong>These mappings are my reading.</strong>
                                 No assessor, auditor, or certification body has
                                 reviewed them. Where a framework's language is
-                                ambiguous, I chose the reading that fits the
-                                evidence rather than the most flattering one.
+                                ambiguous, I chose the reading that fits the evidence.
                             </li>
                         </ul>
                     </div>

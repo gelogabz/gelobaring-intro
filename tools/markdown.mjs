@@ -43,8 +43,7 @@ export const PAGES = [
 
 /* Runs inside the page. Kept self-contained: Playwright serializes this
    function, so it cannot reach anything outside its own body. */
-export function extractMarkdown() {
-  var SITE = "https://gelogabz.github.io/gelobaring-intro/";
+export function extractMarkdown(siteOrigin) {
   var SKIP =
     "svg, button, noscript, script, style, dialog, .toc, .progress, .toc-toggle, " +
     ".skip, .paper-nav, .section-next, .lightbox, .visually-hidden, .case-video__toggle, " +
@@ -54,7 +53,7 @@ export function extractMarkdown() {
     if (!href) return "";
     if (/^(?:https?:|mailto:|tel:|data:)/.test(href)) return href;
     if (href.charAt(0) === "#") return href;
-    return SITE + href.replace(/^\.\//, "");
+    return siteOrigin + href.replace(/^\.\//, "");
   }
 
   function norm(text) {
@@ -174,7 +173,7 @@ export function extractMarkdown() {
       var tag = child.tagName.toLowerCase();
       if (tag === "dt") term = inlineOf(child);
       else if (tag === "dd") {
-        lines.push("- **" + term + "** — " + inlineOf(child));
+        lines.push("- **" + term + "**: " + inlineOf(child));
       }
     });
     return lines.join("\n");
@@ -390,7 +389,7 @@ export function renderPage(page, extracted) {
         item.href && !item.href.startsWith("mailto:") && item.href !== item.value
           ? ` <${item.href}>`
           : "";
-      return `- **${item.label}** — ${item.value}${url}`;
+      return `- **${item.label}**: ${item.value}${url}`;
     })
     .join("\n");
 
@@ -422,7 +421,7 @@ export async function buildMarkdown({ origin, browser }) {
     for (const entry of PAGES) {
       await page.goto(`${origin}/${entry.html}`, { waitUntil: "networkidle" });
       await page.waitForTimeout(150);
-      const extracted = await page.evaluate(extractMarkdown);
+      const extracted = await page.evaluate(extractMarkdown, SITE_ORIGIN);
       files[entry.out] = renderPage(entry, extracted);
     }
   } finally {

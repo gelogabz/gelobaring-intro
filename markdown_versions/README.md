@@ -11,7 +11,7 @@ Plain-Markdown copies of the four portfolio pages, so the content can be read, s
 
 ## Generated, not hand-written
 
-These files are **generated**. Each page is rendered in a headless browser first, so what is here is exactly what the site shows. Do not edit them by hand — the next build overwrites the change.
+These files are **generated**. Each page is rendered in a headless browser first, so what is here is exactly what the site shows. Do not edit them by hand; the next build overwrites the change.
 
 Regenerate after any content change:
 

@@ -1737,12 +1737,6 @@ figcaption b {
     }
 }
 
-@media (min-width: 980px) {
-    .projects--3 {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-}
-
 .project {
     padding: 1.05rem;
     background: var(--bg);

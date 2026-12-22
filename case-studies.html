@@ -24,7 +24,7 @@
         <meta property="og:locale" content="en_PH" />
         <meta
             property="og:description"
-            content="Seven case studies from Gelo Baring — knowledge systems, a help-center migration, two full-stack Laravel applications, and a grounded AI assistant."
+            content="Seven case studies from Gelo Baring: knowledge systems, a help-center migration, two full-stack Laravel applications, and a grounded AI assistant."
         />
         <meta property="og:type" content="article" />
         <meta
@@ -46,7 +46,7 @@
         <meta name="twitter:title" content="Case Studies — Gelo Baring" />
         <meta
             name="twitter:description"
-            content="Seven case studies from Gelo Baring — knowledge systems, a help-center migration, two full-stack Laravel applications, and a grounded AI assistant."
+            content="Seven case studies from Gelo Baring: knowledge systems, a help-center migration, two full-stack Laravel applications, and a grounded AI assistant."
         />
         <meta
             name="twitter:image"
@@ -100,85 +100,26 @@
         <script>
             (function () {
                 "use strict";
-                var STORAGE_KEY = "showcase-theme";
-                var root = document.documentElement;
-                var system = window.matchMedia("(prefers-color-scheme: dark)");
                 var stored = null;
                 try {
-                    stored = localStorage.getItem(STORAGE_KEY);
+                    stored = localStorage.getItem("showcase-theme");
                 } catch (e) {
                     /* Storage can be blocked (private mode); the page still works. */
                 }
-
-                function current() {
-                    if (stored === "light" || stored === "dark") return stored;
-                    return system.matches ? "dark" : "light";
-                }
-
-                function apply(theme) {
-                    root.setAttribute("data-theme", theme);
-                    var meta = document.querySelector(
-                        'meta[name="theme-color"]',
+                var theme =
+                    stored === "light" || stored === "dark"
+                        ? stored
+                        : window.matchMedia("(prefers-color-scheme: dark)")
+                              .matches
+                          ? "dark"
+                          : "light";
+                document.documentElement.setAttribute("data-theme", theme);
+                var meta = document.querySelector('meta[name="theme-color"]');
+                if (meta) {
+                    meta.setAttribute(
+                        "content",
+                        theme === "dark" ? "#131c18" : "#f4ecdc",
                     );
-                    if (meta) {
-                        meta.setAttribute(
-                            "content",
-                            theme === "dark" ? "#131c18" : "#f4ecdc",
-                        );
-                    }
-                    var toggles = document.querySelectorAll(
-                        "[data-theme-toggle]",
-                    );
-                    for (var i = 0; i < toggles.length; i++) {
-                        var isDark = theme === "dark";
-                        toggles[i].setAttribute(
-                            "aria-label",
-                            isDark
-                                ? "Switch to light mode"
-                                : "Switch to dark mode",
-                        );
-                        var label =
-                            toggles[i].querySelector("[data-theme-label]");
-                        if (label)
-                            label.textContent = isDark
-                                ? "Light mode"
-                                : "Dark mode";
-                    }
-                }
-
-                function toggle() {
-                    stored = current() === "dark" ? "light" : "dark";
-                    try {
-                        localStorage.setItem(STORAGE_KEY, stored);
-                    } catch (e) {
-                        /* Storage can be blocked (private mode); the page still works. */
-                    }
-                    apply(stored);
-                }
-
-                apply(current());
-
-                function wire() {
-                    apply(current());
-                    var toggles = document.querySelectorAll(
-                        "[data-theme-toggle]",
-                    );
-                    for (var i = 0; i < toggles.length; i++) {
-                        toggles[i].addEventListener("click", toggle);
-                    }
-                }
-
-                if (document.readyState === "loading") {
-                    document.addEventListener("DOMContentLoaded", wire);
-                } else {
-                    wire();
-                }
-
-                if (typeof system.addEventListener === "function") {
-                    system.addEventListener("change", function (event) {
-                        if (stored === "light" || stored === "dark") return;
-                        apply(event.matches ? "dark" : "light");
-                    });
                 }
             })();
         </script>
@@ -190,7 +131,7 @@
                 "name": "Gelo Baring",
                 "jobTitle": "Knowledge Systems and Web Development",
                 "url": "https://gelogabz.github.io/gelobaring-intro/case-studies.html",
-                "dateModified": "2026-12-21",
+                "dateModified": "2026-12-23",
                 "email": "mailto:gabrielgelo93@gmail.com",
                 "sameAs": [
                     "https://www.linkedin.com/in/gelobaring/",
@@ -387,7 +328,7 @@
                     >
                     <span
                         >Client sites are named; employers are anonymized and
-                        repository links are shared on request — happy to talk
+                        repository links are shared on request. Happy to talk
                         through both in an interview.</span
                     >
                     <span data-updated>Last updated December 2026.</span>

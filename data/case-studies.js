@@ -169,8 +169,7 @@ window.PAGES["case-studies"] = {
                     </div>
 
                     <p class="muted small mt-3 measure-narrow">
-                        That is one instance of a pattern I keep meeting: a
-                        help center built for cases instead of readers, a
+                        That is one instance of a pattern I keep meeting: a help center organized around the ticketing queue, a
                         curriculum that does not exist, an internal tool
                         nobody maintains. The fix is never more
                         documentation. It is <em>one place</em> where the
@@ -185,7 +184,7 @@ window.PAGES["case-studies"] = {
                     <p class="lede mb-4">
                         A glossary, a help center, a curriculum, two Laravel
                         applications, a 3D map of my hometown. Different
-                        mediums, one method: find where the truth actually
+                        mediums, one method: find where the truth
                         lives, decide what a reader needs, make it usable, and
                         keep it current. What changes between projects is the
                         format. The discipline does not.
@@ -195,8 +194,7 @@ window.PAGES["case-studies"] = {
                         <li class="flow-step">
                             <h3>Find the truth</h3>
                             <p>
-                                Every project starts from the source that
-                                actually decides things: the platform contracts
+                                Every project starts from the source that decides things: the platform contracts
                                 behind a marketplace term, the tickets behind a
                                 help center, the official blueprint behind a
                                 course, the real street network behind a map.
@@ -241,8 +239,7 @@ window.PAGES["case-studies"] = {
                             <p>
                                 Taxonomy, reference architecture, migration, and
                                 content governance, all pointed at the same
-                                goal: a help center built for readers instead of
-                                for cases.
+                                goal: a help center built for readers.
                             </p>
                             <p class="capability__proof">
                                 <a href="#case-a">Reference platform</a> ·
@@ -284,8 +281,7 @@ window.PAGES["case-studies"] = {
                             <p>
                                 Agent specs, review gates, and source-grounded
                                 retrieval: drafting that stays traceable, and an
-                                assistant that answers only from what it
-                                actually retrieved.
+                                assistant that answers only from what it retrieved.
                             </p>
                             <p class="capability__proof">
                                 <a href="#case-d">AI content model</a> ·
@@ -306,11 +302,11 @@ window.PAGES["case-studies"] = {
                             <li>
                                 <strong>Ship something reviewable.</strong>
                                 Deliver in phases a collaborator can
-                                inspect, not one big reveal at the end.
+                                inspect, so progress never waits on one big reveal.
                             </li>
                             <li>
                                 <strong>Record the trade-off.</strong> Every
-                                meaningful choice gets its rationale and the
+                                choice gets its rationale and the
                                 alternative I rejected.
                             </li>
                             <li>
@@ -497,7 +493,7 @@ window.PAGES["case-studies"] = {
                                             <strong>507 terms</strong> with
                                             aliases, difficulty, category,
                                             audience, use cases, and 1,477
-                                            curated cross-links.
+                                            cross-links.
                                         </li>
                                         <li>
                                             <strong>21 learning paths</strong>
@@ -515,7 +511,7 @@ window.PAGES["case-studies"] = {
                                         <li>
                                             36 comparison rows across up to
                                             seven platforms, derived from the
-                                            alias graph instead of a second
+                                            alias graph, so there is no second
                                             hand-maintained table.
                                         </li>
                                         <li>
@@ -610,7 +606,7 @@ window.PAGES["case-studies"] = {
                                     <figcaption>
                                         <b>Comparison.</b> The same concept
                                         across seven platforms, with explicit
-                                        gaps rather than invented equivalence.
+                                        gaps where platforms have no equivalent.
                                     </figcaption>
                                 </figure>
                                 <figure>
@@ -631,8 +627,8 @@ window.PAGES["case-studies"] = {
                                     <figcaption>
                                         <b>Learning paths.</b> Role-based entry
                                         points, difficulty labels, and
-                                        prerequisite hints. A curriculum, not a
-                                        link list.
+                                        prerequisite hints. A curriculum with an
+                                        order to it.
                                     </figcaption>
                                 </figure>
                             </div>
@@ -804,7 +800,7 @@ window.PAGES["case-studies"] = {
                                             <strong>Export to self-contained HTML
                                                 and print/PDF</strong>, because the real distribution
                                             channel was email and a forwarded
-                                            file, not a website.
+                                            file.
                                         </li>
                                         <li>
                                             A glossary drawer embedded as a
@@ -818,8 +814,8 @@ window.PAGES["case-studies"] = {
                                 <section class="block">
                                     <h4>Decisions</h4>
                                     <p class="decision">
-                                        <strong>Topic-first, not
-                                            platform-first.</strong>
+                                        <strong>Comparison over
+                                            convenience.</strong>
                                         A section per hyperscaler would have
                                         been easier to write and worse to read.
                                         Organizing by theme forces the
@@ -829,18 +825,16 @@ window.PAGES["case-studies"] = {
                                     <p class="decision">
                                         <strong>Every claim gets a source,
                                             inline.</strong>
-                                        Not a bibliography at the bottom. The
-                                        link sits under the claim it supports,
-                                        because the reader’s next move is
-                                        usually “show me.”
+                                        The link sits under the claim it supports,
+                                        so the reader never has to chase a
+                                        bibliography at the bottom; their next
+                                        move is usually “show me.”
                                     </p>
                                     <p class="decision">
-                                        <strong>Reuse the glossary instead of
-                                            rewriting it.</strong>
+                                        <strong>Reuse the glossary.</strong>
                                         Definitions live in one place. The
-                                        briefing links into the reference
-                                        instead of maintaining a second,
-                                        drifting copy.
+                                        briefing links into the reference, so
+                                        there is no second, drifting copy.
                                     </p>
                                 </section>
 
@@ -1011,10 +1005,9 @@ window.PAGES["case-studies"] = {
                                     <p class="decision">
                                         <strong>Source map before prose.</strong>
                                         The first artifact was a two-column
-                                        source map, not a lesson. If a topic had
-                                        no authoritative source, it was marked
-                                        as a gap instead of filled with
-                                        plausible prose.
+                                        source map. If a topic had no authoritative
+                                        source, it was marked as a gap and left
+                                        blank.
                                     </p>
                                     <p class="decision">
                                         <strong>Make the pairing rule
@@ -1028,10 +1021,9 @@ window.PAGES["case-studies"] = {
                                         <strong>Keep answers out of the quiz
                                             files.</strong>
                                         Week 1–2 keys live as SHA-256 hashes in
-                                        a separate file. The file says plainly
-                                        that this is obfuscation, not security.
-                                        The point is to keep casual viewers from
-                                        reading answers in the quiz source.
+                                        a separate file, which states plainly that
+                                        the hash only stops casual reading. It keeps
+                                        plain-text answers out of the quiz source.
                                     </p>
                                     <p class="decision">
                                         <strong>Keep drafting and publishing
@@ -1046,8 +1038,8 @@ window.PAGES["case-studies"] = {
                                 <section class="block">
                                     <h4>Scope and limits</h4>
                                     <p>
-                                        Drafted and reviewed, not delivered to a
-                                        live cohort. Weeks 5–6 and the capstone
+                                        The curriculum was drafted and reviewed
+                                        but never delivered to a live cohort. Weeks 5–6 and the capstone
                                         are mapped but not written. There is no
                                         completion, retention, or
                                         assessment-outcome data yet. This case
@@ -1138,7 +1130,8 @@ window.PAGES["case-studies"] = {
                             <figcaption>
                                 <b>Review gates.</b> The reasoning report is
                                 reviewed before the draft is opened; a rejected
-                                topic costs one read, not a rewrite.
+                                topic costs one read; a bad draft would
+                                have cost a rewrite.
                             </figcaption>
                         </figure>
 
@@ -1233,8 +1226,8 @@ window.PAGES["case-studies"] = {
                                     <h4>Scope and limits</h4>
                                     <p>
                                         This was a designed and piloted
-                                        operating model, not an automated
-                                        system. Agents ran as prompted sessions
+                                        operating model. Nothing ran automatically:
+                                        agents worked as prompted sessions
                                         with a human in the loop. There was no
                                         orchestration code, scheduler, or
                                         evaluation harness. The value is in the
@@ -1349,8 +1342,7 @@ window.PAGES["case-studies"] = {
                                         <li>
                                             <strong>State as types.</strong> Dog status
                                             (<code>available → under review → adopted →
-                                            rehomed</code>) and application status are PHP enums,
-                                            not magic integers, so an illegal transition is caught
+                                            rehomed</code>) and application status are PHP enums, so an illegal transition is caught
                                             before it runs.
                                         </li>
                                         <li>
@@ -1363,7 +1355,7 @@ window.PAGES["case-studies"] = {
                                 <section class="block">
                                     <h4>Decisions</h4>
                                     <p class="decision">
-                                        <strong>Server-rendered, not a single-page app.</strong>
+                                        <strong>Server-rendered pages.</strong>
                                         Blade and Tailwind, with Alpine only where a form needed
                                         live arithmetic. Two apps with no shared client state did
                                         not need a JavaScript framework, and the simpler stack is
@@ -1384,14 +1376,14 @@ window.PAGES["case-studies"] = {
                                     <p class="decision">
                                         <strong>Soft deletes keep the ledger.</strong> Deleting a
                                         document never destroys it, and a deleted invoice keeps its
-                                        number reserved instead of letting the next one reuse it.
+                                        number reserved so the next one cannot reuse it.
                                     </p>
                                 </section>
 
                                 <section class="block">
                                     <h4>Scope and limits</h4>
                                     <p>
-                                        Both are portfolio rebuilds, not production deployments.
+                                        Both are portfolio rebuilds, and neither has been deployed.
                                         SQLite is the default database; nothing here is load-tested
                                         or behind a CDN. The billing workspace is anonymized: the
                                         original was an internal tool for a Japanese web studio, and
@@ -1511,7 +1503,7 @@ window.PAGES["case-studies"] = {
                             </h3>
                             <p class="case-summary">
                                 A live support knowledge base moved from Salesforce Knowledge to
-                                Intercom, every article rewritten rather than re-uploaded, and
+                                Intercom, every article rewritten in the move, and
                                 moved in reviewable steps so coverage never dropped.
                             </p>
                             <p class="case-meta">
@@ -1535,7 +1527,7 @@ window.PAGES["case-studies"] = {
                                     <h4>Problem</h4>
                                     <p>
                                         The help center had grown inside Salesforce Knowledge, which
-                                        was built for cases, not for reading. Articles were hard to
+                                        was built around support cases. Articles were hard to
                                         scan, search was weak, and the authoring model did not fit a
                                         small team. The platform had to change, but the help
                                         center is the surface customers hit the moment something
@@ -1552,14 +1544,13 @@ window.PAGES["case-studies"] = {
                                             it.</strong> I administered the Salesforce Knowledge base
                                             first (permissions, article types, and the authoring
                                             workflow), so the case for moving came from someone
-                                            who had run the current system, not from a wish for a new
-                                            one.
+                                            who had run the current system.
                                         </li>
                                         <li>
-                                            <strong>Rewrote rather than re-uploaded.</strong> Every
-                                            article was reworked to a consistent skeleton (why it
-                                            matters, the mechanics, the steps, a check) rather
-                                            than pasted across with the old structure intact.
+                                            <strong>Rewrote every article.</strong> Each one was
+                                            reworked to a consistent skeleton (why it matters,
+                                            the mechanics, the steps, a check), so nothing was
+                                            pasted across with the old structure intact.
                                         </li>
                                         <li>
                                             <strong>Moved in reviewable steps.</strong> The work went
@@ -1579,8 +1570,8 @@ window.PAGES["case-studies"] = {
                                     <h4>Decisions</h4>
                                     <p class="decision">
                                         <strong>Measure before you move.</strong> The migration was
-                                        scoped by reading the whole corpus first, not by estimating
-                                        it, so the plan matched what was actually there.
+                                        scoped by reading the whole corpus first, so the plan
+                                        matched what was there.
                                     </p>
                                     <p class="decision">
                                         <strong>The rewrite is the point.</strong> A like-for-like
@@ -1716,7 +1707,7 @@ window.PAGES["case-studies"] = {
                                     <h4>What I built</h4>
                                     <ul>
                                         <li>
-                                            <strong>Answers from the site, not the model.</strong>
+                                            <strong>Answers built from retrieved pages.</strong>
                                             Every reply is written from retrieved passages and carries
                                             bracketed citations that link back to the source page.
                                         </li>
@@ -1729,7 +1720,7 @@ window.PAGES["case-studies"] = {
                                         <li>
                                             <strong>Says when it does not know.</strong> If the
                                             snapshot holds no answer, it says so and points at the
-                                            nearest related service instead of inventing one.
+                                            nearest related service.
                                         </li>
                                         <li>
                                             <strong>Three backends, one path.</strong> OpenRouter
@@ -1755,13 +1746,13 @@ window.PAGES["case-studies"] = {
                                         is what keeps the answers tied to the source.
                                     </p>
                                     <p class="decision">
-                                        <strong>A committed snapshot, not a live crawl.</strong>
+                                        <strong>A committed snapshot.</strong>
                                         Rendering the guides with a headless browser once and
                                         committing the result makes the answers reproducible and the
                                         tests hermetic.
                                     </p>
                                     <p class="decision">
-                                        <strong>Citations are a feature, not decoration.</strong>
+                                        <strong>Citations are part of the answer.</strong>
                                         Numbered chips that jump to the source list are what make a
                                         grounded answer checkable at a glance.
                                     </p>
@@ -1773,8 +1764,8 @@ window.PAGES["case-studies"] = {
                                         Built out from a Boot.dev function-calling exercise into a
                                         standalone tool: guided coursework at the start,
                                         self-directed from there. The corpus is a point-in-time
-                                        snapshot, not a live feed, and the interface is a
-                                        single-purpose demo, not a production service.
+                                        snapshot, and the interface is a single-purpose demo.
+                                        Neither runs in production.
                                     </p>
                                     <p class="small muted mb-0">
                                         <a href="#limits">See the full limits list ↓</a>
@@ -2309,8 +2300,8 @@ window.PAGES["case-studies"] = {
                         applications and the Python assistant take the other
                         path: a real runtime, a schema, and tests. Same
                         instinct either way: solve the problem in the smallest
-                        surface that works, and derive state instead of
-                        duplicating it.
+                        surface that works, and derive state from one
+                        source.
                     </p>
 
                     <div class="case-grid mt-5">
@@ -2335,7 +2326,7 @@ window.PAGES["case-studies"] = {
                                     <em>“cppp”</em> still finds <em>CPPO</em>
                                     with no search index and no dependency. The
                                     assistant ranks its corpus with hand-written
-                                    BM25 rather than an embeddings service. Both
+                                    BM25 and no embeddings service. Both
                                     reach for the smallest tool that does the
                                     job.
                                 </p>
@@ -2350,20 +2341,21 @@ window.PAGES["case-studies"] = {
                                     keyboard, and a documented contrast floor.
                                     Some of it is imperfect (see
                                     <a href="#limits">Limits</a>), but it was
-                                    designed in, not bolted on.
+                                    designed in from the start.
                                 </p>
                             </section>
                             <section class="block">
                                 <h3>Make failure modes explicit</h3>
                                 <p>
-                                    The ingestion job aborts instead of
-                                    overwriting the archive when a source parses
-                                    to zero entries, a guard added after a
+                                    The ingestion job aborts when a
+                                    source parses to zero entries, leaving the
+                                    archive untouched. The guard went in after a
                                     near-miss that would have deleted 1,607
                                     records. The adoption cascade runs in one
                                     transaction, so two fosters cannot promise
                                     the same dog twice. An illegal state change
-                                    is a type error, not a bad row.
+                                    fails as a type error before it can become a
+                                    bad row.
                                 </p>
                             </section>
                         </div>
@@ -2466,9 +2458,9 @@ allComparableTerms.forEach((t) =&gt; {
                                 <figure class="code-wrap">
                                     <figcaption class="code-head">
                                         <span>app/Enums/DogStatus.php — a dog's lifecycle</span>
-                                        <span>Laravel · PHP 8.6 enums, not magic integers</span>
+                                        <span>Laravel · PHP 8.6 enums for typed state</span>
                                     </figcaption>
-                                    <pre tabindex="0" aria-label="Code sample: State as an enum"><code><span class="c-com">// An illegal transition is a type error, not a row with the wrong number.</span>
+                                    <pre tabindex="0" aria-label="Code sample: State as an enum"><code><span class="c-com">// An illegal transition fails before it can become a row with a wrong status.</span>
 <span class="c-key">enum</span> DogStatus: <span class="c-key">string</span>
 {
     <span class="c-key">case</span> Available = <span class="c-str">'available'</span>;
@@ -2599,8 +2591,8 @@ Rules:
 
                     <p class="small muted mt-2 measure-wide">
                         Seven samples, one habit: keep the logic in the smallest
-                        surface that works and derive state instead of copying
-                        it. The comparison table is generated from the alias
+                        surface that works and derive state from one
+                        source. The comparison table is generated from the alias
                         graph at runtime; the adoption cascade runs in one
                         transaction; the assistant answers only from what it
                         retrieved.
@@ -2689,8 +2681,8 @@ Rules:
                     </div>
 
                     <p class="small muted mt-2 measure-wide">
-                        These are output counts, not impact metrics. I did not
-                        instrument usage, completion, or repeat-question volume.
+                        These are output counts. None of them is an impact
+                        metric, and I did not instrument usage, completion, or repeat-question volume.
                         See <a href="#limits">Limits</a> for what that means and
                         what I would measure next.
                     </p>
@@ -2733,7 +2725,7 @@ Rules:
                             <span class="what">
                                 Rebrand migration executed in seven
                                 independently reviewable steps; scope measured
-                                before execution, not estimated.
+                                before execution.
                             </span>
                         </li>
                         <li>
@@ -2768,14 +2760,14 @@ Rules:
                         <h3>Limitations</h3>
                         <ul>
                             <li>
-                                <strong>Prototypes, not production systems.</strong>
+                                <strong>Prototypes.</strong>
                                 The reference, briefing, and curriculum projects
                                 are static and solo-built. There is no server,
                                 no auth, no analytics pipeline, and no load
                                 testing.
                             </li>
                             <li>
-                                <strong>The curriculum is drafted, not
+                                <strong>The curriculum has never been
                                     delivered.</strong>
                                 Weeks 5–6 and the capstone are mapped but not
                                 written. There is no completion, retention, or
@@ -2792,7 +2784,7 @@ Rules:
                             </li>
                             <li>
                                 <strong>The applications and the assistant are
-                                    rebuilds, not products.</strong>
+                                    rebuilds.</strong>
                                 The two Laravel applications run locally against
                                 seeded demo data, and the assistant answers from
                                 a point-in-time snapshot. None of the three is
@@ -2806,7 +2798,8 @@ Rules:
                                 <code>whats-new.js</code> is ~842 KB. Both load
                                 before first paint on their pages, with no
                                 code-splitting or prerender. It is optimized for
-                                authoring speed, not first-load performance.
+                                authoring speed, at the cost of first-load
+                                performance.
                             </li>
                             <li>
                                 <strong>I did not measure impact.</strong>
@@ -2821,8 +2814,7 @@ Rules:
                                 one.
                             </li>
                             <li>
-                                <strong>The AI pipeline was piloted, not
-                                    automated.</strong>
+                                <strong>The AI pipeline was a pilot.</strong>
                                 Agents ran as prompted sessions. There was no
                                 orchestration code or evaluation harness, and no
                                 output reached publication without a human gate.
@@ -2830,12 +2822,12 @@ Rules:
                             <li>
                                 <strong>The briefing prototype still has rough
                                     edges.</strong>
-                                The persona control reorders instead of
-                                filtering (All and Tracker produce the same
-                                order), 28 drafted topic objects were left
+                                The persona control reorders cards where filtering
+                                would have been clearer (All and Tracker produce
+                                the same order), 28 drafted topic objects were left
                                 orphaned, and dark-mode print did not reset the
-                                colors. Those are prototype costs, not hidden
-                                defects.
+                                colors. Those are prototype costs, listed here
+                                on purpose.
                             </li>
                             <li>
                                 <strong>Documentation drifted.</strong> A few

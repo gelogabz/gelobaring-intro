@@ -1,6 +1,6 @@
 # The AGB Gazette
 
-Portfolio site for **Gelo Baring** — knowledge systems, help centers, client websites, and
+Portfolio site for **Gelo Baring**: knowledge systems, help centers, client websites, and
 front-end work across 2015–2026.
 
 The site is a four-page broadsheet built with plain HTML, CSS, and JavaScript. No framework,
@@ -13,7 +13,7 @@ Live site: <https://gelogabz.github.io/gelobaring-intro/>
 | Page                                        | What it covers                                                                                    |
 | ------------------------------------------- | ------------------------------------------------------------------------------------------------- |
 | [Portfolio](index.html)                     | Highlights, career, skills, toolkit, training, and contact                                        |
-| [Case Studies](case-studies.html)           | Seven case studies — the 2026 knowledge system, a help-center migration, two Laravel apps, and a grounded AI assistant — plus client work, evidence, and limits |
+| [Case Studies](case-studies.html)           | Seven case studies (the 2026 knowledge system, a help-center migration, two Laravel apps, and a grounded AI assistant), plus client work, evidence, and limits |
 | [KM Standards](km-standards-alignment.html) | ISO 30401, CKM/MCKM, ITIL 4, KCS, and APQC mapped against the work, with limits stated up front   |
 | [Off the Clock](photography.html)           | Nine photographs, one from each of nine subjects, plus a handoff to the field journal and an after-hours essay |
 
@@ -52,8 +52,8 @@ the no-JavaScript fallback, print styles, and that the Markdown copies are curre
   or an AI agent. Run `npm run markdown` after any content change — `npm test` fails when they
   fall behind.
 - Off the Clock links out to **LeaveNothing** (<https://gelogabz.github.io/leavenothing-blog/>),
-  a separate Astro site that holds the full photo archive and the essays. The portfolio page is
-  a curated front door; the journal is the archive. The journal links back in its footer.
+  a separate Astro site that holds the full archive and the essays; this page shows nine plates
+  from it, and the journal links back in its footer.
 
 Architecture, content map, design tokens, publishing steps, and accessibility notes live in
 [SITE-GUIDE.md](SITE-GUIDE.md).

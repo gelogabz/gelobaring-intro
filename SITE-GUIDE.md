@@ -21,14 +21,14 @@ project kept out of the repo.
   it, with a visible Limits section. No certifications are claimed.
 - `photography.html` is the picture desk: a 3×3 grid of nine photographs, one from each of
   nine subjects in the LeaveNothing journal, a handoff to that journal, and an after-hours
-  essay. It is a curated front door, not the archive; the full collection lives in the journal.
+  essay. It is a selection from the archive; the full collection lives in the journal.
 
 Employers are anonymized throughout. Client sites are named and linked because they are public
 work.
 
 ### LeaveNothing journal
 
-Off the Clock is a curated front door. The full photo archive and the essays live in
+Off the Clock is nine plates selected from the journal. The full photo archive and the essays live in
 **LeaveNothing**, a separate Astro site at <https://gelogabz.github.io/leavenothing-blog/>,
 in its own repo (`gelogabz/leavenothing-blog`). The portfolio shows nine plates, one from
 each of nine subjects in the journal's taxonomy, and links out in three places: the hero CTA,
@@ -56,7 +56,7 @@ gelobaring-intro/
 │   └── markdown.test.mjs   fails when markdown_versions/ falls behind the site
 ├── tools/
 │   ├── markdown.mjs        renders each page to Markdown (shared by the build and the test)
-│   └── build-markdown.mjs  `npm run markdown` — writes markdown_versions/*.md
+│   └── build-markdown.mjs  `npm run markdown` writes markdown_versions/*.md
 ├── css/
 │   ├── tokens.css          design system: palette, type scale, spacing, z-index
 │   ├── styles.css          newspaper structure: masthead, nav, lead, ruled grids, plates
@@ -72,7 +72,7 @@ gelobaring-intro/
 │   ├── render.js           builds <main> from the page's data module
 │   ├── lightbox.js         shared image viewer: case-study stills and picture-desk plates
 │   ├── video.js            case-study clip playback: play in view, pause off screen
-│   └── main.js             reading progress, drawer controls, pager, print, dateline
+│   └── main.js             reading progress, drawer controls, pager, print, dateline, theme toggle
 ├── assets/
 │   ├── 02–06.png           anonymized product screenshots (1440w fallback)
 │   ├── 02–06.webp          same screenshots, smaller
@@ -138,44 +138,44 @@ and compares; `npm run markdown` is the only thing that writes).
 
 | What                                | Where                                                                                            |
 | ----------------------------------- | ------------------------------------------------------------------------------------------------ |
-| Masthead, ears, date strip          | all four HTML files — `.masthead`                                                                |
-| Page navigation                     | all four HTML files — `.paper-nav` (four page links only)                                        |
-| Contents list (per page)            | `data/contents.js` — keyed by `<body data-page>`                                                 |
+| Masthead, ears, date strip          | all four HTML files: `.masthead`                                                                |
+| Page navigation                     | all four HTML files: `.paper-nav` (four page links only)                                        |
+| Contents list (per page)            | `data/contents.js`: keyed by `<body data-page>`                                                 |
 | Contents drawer                     | `js/contents.js` renders it; `js/main.js` handles open/close                                     |
-| Page body and section shells        | `js/render.js` — builds `<main>` from the page data module                                       |
+| Page body and section shells        | `js/render.js`: builds `<main>` from the page data module                                       |
 | Lead story, sidebar, byline         | `data/index.js`, `data/case-studies.js`, `data/km-standards-alignment.js`, `data/photography.js` |
-| Highlight cards                     | `data/index.js` — `sections[0].items`                                                            |
-| Career history                      | `data/index.js` — the `career` section                                                           |
-| Skills and capabilities             | `data/index.js` — the `skills` section                                                           |
-| Toolkit tools and practices         | `data/index.js` — the `toolkit` section                                                          |
-| Training and education              | `data/index.js` — the `training` section                                                         |
-| Contact details                     | all four HTML files — `.contact` block                                                           |
+| Highlight cards                     | `data/index.js`: `sections[0].items`                                                            |
+| Career history                      | `data/index.js`: the `career` section                                                           |
+| Skills and capabilities             | `data/index.js`: the `skills` section                                                           |
+| Toolkit tools and practices         | `data/index.js`: the `toolkit` section                                                          |
+| Training and education              | `data/index.js`: the `training` section                                                         |
+| Contact details                     | all four HTML files: `.contact` block                                                           |
 | Author portrait and byline          | `index.html` — `.author-card`; `js/render.js` — `.byline-avatar`                                 |
-| Case-study copy                     | `data/case-studies.js` — the `#work` part                                                        |
-| Current work (side projects, study)  | `data/case-studies.js` — the `#current` part                                                     |
-| Earlier work, client sites          | `data/case-studies.js` — the `#earlier` part                                                     |
-| Client site screenshots             | `assets/sites/` — six home-page captures                                                         |
-| Engineering notes, code samples     | `data/case-studies.js` — the `#engineering` part                                                 |
-| Evidence table and timeline         | `data/case-studies.js` — the `#evidence` part                                                    |
-| Limits                              | `data/case-studies.js` — the `#limits` part                                                      |
-| Standards mapping, framework tables | `data/km-standards-alignment.js` — one part per framework                                        |
-| Photo plates and captions           | `data/photography.js` — the `#gallery` part                                                      |
-| Journal handoff copy                | `data/photography.js` — the `#journal` part                                                      |
-| Photo files                         | `assets/photography/` — nine plates, resized from `old/assets/images/`                           |
-| LeaveNothing journal URL            | `data/photography.js` — three places: hero CTA, notice box, journal section                       |
+| Case-study copy                     | `data/case-studies.js`: the `#work` part                                                        |
+| Current work (side projects, study)  | `data/case-studies.js`: the `#current` part                                                     |
+| Earlier work, client sites          | `data/case-studies.js`: the `#earlier` part                                                     |
+| Client site screenshots             | `assets/sites/`: six home-page captures                                                         |
+| Engineering notes, code samples     | `data/case-studies.js`: the `#engineering` part                                                 |
+| Evidence table and timeline         | `data/case-studies.js`: the `#evidence` part                                                    |
+| Limits                              | `data/case-studies.js`: the `#limits` part                                                      |
+| Standards mapping, framework tables | `data/km-standards-alignment.js`: one part per framework                                        |
+| Photo plates and captions           | `data/photography.js`: the `#gallery` part                                                      |
+| Journal handoff copy                | `data/photography.js`: the `#journal` part                                                      |
+| Photo files                         | `assets/photography/`: nine plates, resized from `old/assets/images/`                           |
+| LeaveNothing journal URL            | `data/photography.js`, in three places (hero CTA, notice box, journal section)                       |
 | Lightbox                            | `js/lightbox.js` (stills, diagrams, and picture-desk plates)                                     |
-| Case-study clips                    | `data/case-studies.js` — the seven `case-video` figures (cases A–E and G, plus the Asteroids card) |
-| Clip playback                       | `js/video.js` — play in view, pause off screen, honour reduced motion                            |
-| Clip files                          | `assets/video/` — seven clips, MP4 + WebM + WebP poster                                          |
-| Clip source project                 | `video/` — the gitignored HyperFrames project that renders them                                  |
+| Case-study clips                    | `data/case-studies.js`: the seven `case-video` figures (cases A–E and G, plus the Asteroids card) |
+| Clip playback                       | `js/video.js`: play in view, pause off screen, honour reduced motion                            |
+| Clip files                          | `assets/video/`: seven clips, MP4 + WebM + WebP poster                                          |
+| Clip source project                 | `video/`: the gitignored HyperFrames project that renders them                                  |
 | Favicon                             | `assets/favicon-32.png`, `favicon-180.png`, `favicon-512.png`                                    |
 | Colors, fonts, spacing              | `css/tokens.css` only                                                                            |
-| Dark theme                          | `css/tokens.css` — the `[data-theme="dark"]` block                                               |
+| Dark theme                          | `css/tokens.css`: the `[data-theme="dark"]` block                                               |
 | Component styling                   | `css/styles.css`                                                                                 |
 | PDF behavior                        | `css/print.css`                                                                                  |
-| Theme bootstrap                     | all four HTML files — inline `<script>` in `<head>`                                              |
+| Theme bootstrap                     | all four HTML files: inline pre-paint script in `<head>`; toggle logic in `js/main.js`            |
 | Print button, contents state, pager | `js/main.js`                                                                                     |
-| Dateline and last updated           | `js/main.js` — `[data-dateline]`, `[data-updated]`                                               |
+| Dateline and last updated           | `js/main.js`: `[data-dateline]`, `[data-updated]`                                               |
 
 ### Page structure
 
@@ -300,8 +300,9 @@ the sheet is `#0a100e`.
   label switches between **Dark mode** and **Light mode**, and the accessible name switches
   between **Switch to dark mode** and **Switch to light mode**.
 - The choice is stored in `localStorage` under `showcase-theme` and survives reloads.
-- The bootstrap is inline in `<head>` so the attribute is set before first paint — no white
-  flash. With JavaScript disabled the page shows the `<noscript>` notice instead of content.
+- The pre-paint bootstrap is inline in `<head>` so the attribute, theme-color meta, and stored
+  choice are set before first paint — no white flash. `js/main.js` wires the toggles, labels,
+  and OS listener. With JavaScript disabled the page shows the `<noscript>` notice instead of content.
 - Print always renders light, whichever theme is active on screen.
 
 Only the semantic roles change between themes: `--bg`, `--ink`, `--ink-2`, `--muted`,
@@ -313,7 +314,7 @@ stock rather than black holes.
 
 | Token        | Value     | Role                                                 |
 | ------------ | --------- | ---------------------------------------------------- |
-| `--teal`     | `#00a385` | Accent fills, rules, markers — **not text on light** |
+| `--teal`     | `#00a385` | Accent fills, rules, markers: **not text on light** |
 | `--teal-800` | `#00614f` | Derived: text-safe accent (6.33:1 on khaki)          |
 | `--forest`   | `#00493a` | Dark panels, headings, strong numbers                |
 | `--lint`     | `#d7d7a8` | Highlight wash                                       |
@@ -327,7 +328,7 @@ them undimmed.
 
 Typography: **Outfit** for display and UI labels, **Google Sans Flex** for body copy. The
 Google Fonts request loads Outfit 400/500/600/700/800 and Google Sans Flex 400/500/600/700 —
-the weights the CSS actually uses for the masthead, headlines, and labels.
+the weights the CSS uses for the masthead, headlines, and labels.
 
 **Body copy sits at 1.62 line-height** (`body`), with 1.55–1.6 on summaries and 1.5 on
 figcaptions — all inside the 1.5–1.75 band, so line-height is not a lever here.
@@ -343,25 +344,25 @@ masthead tagline's `clamp()` floor was raised to match.
 
 ### Newspaper components
 
-- `.sheet` — the ruled broadsheet that wraps the masthead, nav, main, and footer. It sets the
+- `.sheet`: the ruled broadsheet that wraps the masthead, nav, main, and footer. It sets the
   outer border, the paper background, and the faint horizontal texture. The body behind it is
   the desk tone; a small responsive body padding and a soft shadow make the sheet read as
   paper on a desk. Both are removed in print.
-- `.masthead` — utility strip (date, edition, theme toggle), then a three-column grid: left
+- `.masthead`: utility strip (date, edition, theme toggle), then a three-column grid: left
   ear, centered kicker/title/tagline, right ear. The title is **The AGB Gazette**; the kicker
   is **Gelo Baring · Portfolio** on the portfolio and case studies, **Gelo Baring · KM
   Standards** on the mapping page, and **Gelo Baring · Off the Clock** on the picture desk. The title is a `<p>`, not the page `h1`; each page keeps one `h1` in the lead.
-- `.paper-nav` — the page-level navigation bar. It is a wrapping flex row of bordered cells
+- `.paper-nav`: the page-level navigation bar. It is a wrapping flex row of bordered cells
   linking the four pages; links invert to ink when active or hovered. It is not a section
   index.
-- `.toc` / `.toc-toggle` — the floating contents drawer and its fixed trigger. The drawer is
+- `.toc` / `.toc-toggle`: the floating contents drawer and its fixed trigger. The drawer is
   a native `<dialog>` with a right-side panel, numbered section links, a close button, and a
   backdrop. The trigger is a vertical tab on desktop and a pill on small screens. Hidden in
   print.
-- `.section-next` — previous / next links injected at the end of each section by `main.js`.
+- `.section-next`: previous / next links injected at the end of each section by `main.js`.
   They mirror the contents-drawer order and give the reader a way to keep moving without
   scrolling back to the top. Hidden in print.
-- `.colophon__top` — the **Back to top** link in the footer. Hidden in print.
+- `.colophon__top`: the **Back to top** link in the footer. Hidden in print.
 - Page transitions — `@view-transition { navigation: auto; }` in `styles.css` enables
   cross-document view transitions. The root snapshots use a 5deg paper fold (2.5deg below
   600px) for 300ms with a light opacity fade. Chrome/Edge 126+ and Safari 18.2+ animate it;
@@ -370,65 +371,65 @@ masthead tagline's `clamp()` floor was raised to match.
 - Dateline — `js/main.js` fills `[data-dateline]` with today's date in `Asia/Manila` and
   `[data-updated]` with `document.lastModified`. The static text in the HTML is the no-JS
   fallback; changing a page updates its footer stamp automatically.
-- `.lead` — the lead story grid: headline, deck, byline, and calls to action on the left; a
+- `.lead`: the lead story grid: headline, deck, byline, and calls to action on the left; a
   signature, stat box, and notice on the right. The detail page swaps the stat box for an
   edition index.
-- `.highlights` / `.hl-card` — the nine-card portfolio grid. Two columns at 760px, three at
+- `.highlights` / `.hl-card`: the nine-card portfolio grid. Two columns at 760px, three at
   1060px. Each card is a flex column so the link sits at the bottom, and the link's `::after`
   covers the card for a full-card target. Cards carry `P. 01`–`P. 09` page labels.
-- `.skills` / `.skill` — a hairline grid of six capabilities. Same breakpoints as the
+- `.skills` / `.skill`: a hairline grid of six capabilities. Same breakpoints as the
   highlights grid, with automatic `01`–`06` numbering.
-- `.toolkit` / `.toolkit-card` — the six tool groups as two CSS columns with a
+- `.toolkit` / `.toolkit-card`: the six tool groups as two CSS columns with a
   `column-rule` between them; each card is a rule-topped block that cannot be split across
   the column (`break-inside: avoid`). Columns rather than a grid because the groups are
   wildly different lengths — a grid row would stretch the short group into empty space.
   One column below 760px.
-- `.projects` / `.project` — the project grid used by current work (one column, two from
+- `.projects` / `.project`: the project grid used by current work (one column, two from
   760px). `.project--wide` spans both columns and splits into a screenshot and a
   `.project__body` text column at 760px; the two side-project cards use it.
   `.project--wide.project--flip` moves the screenshot to the second column so the pair
   alternates. Below 760px both stack picture-first.
-- `.training` / `.training__item` — the training and education grid: three columns on
+- `.training` / `.training__item`: the training and education grid: three columns on
   desktop, two at 760px, one on phones. Each item carries a provider/date label.
-- `.interests` / `.interest` — the four-card after-hours grid on the picture desk: four
+- `.interests` / `.interest`: the four-card after-hours grid on the picture desk: four
   columns on desktop, two at 700px, one on phones.
-- `.case` / `.case-grid` — each case study is a feature with a ruled head, a body column, and
+- `.case` / `.case-grid`: each case study is a feature with a ruled head, a body column, and
   a sidebar for facts and links. The head carries the kicker, headline, summary, a `.case-meta`
   line (role and span), the skill pills, and a `.case-shows` takeaway; the measured numbers
   stay in the sidebar. **Every case opens with a `3px double` rule**, including the first:
   `#work` now starts with the lede and the `.glance` index, so Case A needs the separator as
   much as the rest. (The old `.case:first-of-type { border-top: 0 }` was written when Case A
   sat directly under the section head; it is gone.)
-- `.glance` — the seven-case index table at the top of `#work`: case, one-line purpose, skills,
+- `.glance`: the seven-case index table at the top of `#work`: case, one-line purpose, skills,
   span, each row linking to its case. It replaces the old `.paths` jump list.
-- `.flow` — the four-step method grid (find the truth, decide what matters, make it usable,
+- `.flow`: the four-step method grid (find the truth, decide what matters, make it usable,
   keep it current) in `#system`.
-- `.capabilities` / `.capability` — the four capability cards in `#system` (knowledge
+- `.capabilities` / `.capability`: the four capability cards in `#system` (knowledge
   management, enablement and learning, web and front-end, AI and automation), each with a
   label, a headline, a description, and `.capability__proof` links to the work that shows it.
-- `.plates-grid` / `.plate` — the picture-desk grid. CSS grid: one column on phones, two from
+- `.plates-grid` / `.plate`: the picture-desk grid. CSS grid: one column on phones, two from
   620px, three from 960px, so the nine plates land as a 3×3 on desktop. Each `.plate` is a
   bordered figure with a plate number, title, subject, and a one-line note. Grid tiles crop to
   a uniform 4:3 with `object-fit: cover`; the lightbox and the journal show each frame
   uncropped. The crops are disabled in print.
-- `.lightbox` — the native `<dialog>` viewer injected by `js/lightbox.js` and shared by the
+- `.lightbox`: the native `<dialog>` viewer injected by `js/lightbox.js` and shared by the
   case-study stills and the picture-desk plates. Arrow keys move within a group; Escape and
   the close button dismiss it and return focus to the link that opened it. Each link points at
   the full-size file; the script intercepts the click. Groups come from `data-lightbox-group`
   (`case-a` … `case-g`, `current`, `sites`).
-- `.case-video` — a clip: a bordered frame holding the `<video>`, a `figcaption`
+- `.case-video`: a clip: a bordered frame holding the `<video>`, a `figcaption`
   row with the caption and a play/pause button, and a still that only shows in print. The
   button sits under the frame, never over the picture. It carries the case-study openings and
   the Asteroids card. `js/video.js` starts the clip when half
   of it is on screen, pauses it when it leaves, and leaves it still under
   `prefers-reduced-motion: reduce`. There is no `autoplay` attribute; the script decides.
-- `.field-notes` / `.pullquote` — the after-hours essay and the ruled pull quote on the picture desk.
-- `.code-tabs` — the tabbed code showcase in the engineering section: a `role="tablist"` row
+- `.field-notes` / `.pullquote`: the after-hours essay and the ruled pull quote on the picture desk.
+- `.code-tabs`: the tabbed code showcase in the engineering section: a `role="tablist"` row
   over `role="tabpanel"` panels, each panel reusing `.code-wrap` for its caption and `<pre>`.
   Selection and arrow / Home / End keys are wired in `main.js` (roving tabindex, one panel at
   a time). The wrapper keeps `id="code-snippets"`, which Case A links to. Print hides the tab
   bar and stacks every sample.
-- `.pills` — a list reset, so pill lists can use `<ul>` / `<li>` without browser markers or
+- `.pills`: a list reset, so pill lists can use `<ul>` / `<li>` without browser markers or
   indentation. The case studies content still uses `<span class="pill">` inside `.pills`.
 
 ### Contrast (measured, not assumed)
@@ -441,7 +442,7 @@ Light theme:
 | Forest `#00493a` on khaki       | 8.88:1     | AAA                       |
 | `--teal-800` `#00614f` on khaki | 6.33:1     | AA                        |
 | Muted `#4a5f56` on khaki        | 5.84:1     | AA                        |
-| **Teal `#00a385` on khaki**     | **2.72:1** | **Fails — graphics only** |
+| **Teal `#00a385` on khaki**     | **2.72:1** | **Fails: graphics only** |
 
 Dark theme, measured against the page `#0f1211`:
 
@@ -484,7 +485,7 @@ to re-check them:
 
 | Claim                                    | Where                                                                                                                                                    |
 | ---------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 507 terms, 1,477 curated cross-links     | `marketplaceglossary-prototype-gelobaring/data/terms.js`                                                                                                 |
+| 507 terms, 1,477 cross-links     | `marketplaceglossary-prototype-gelobaring/data/terms.js`                                                                                                 |
 | 21 paths / 269 steps                     | `.../data/learning-paths.js`                                                                                                                             |
 | 37 walkthroughs / 194 steps / 486 checks | `.../data/walkthroughs.js`                                                                                                                               |
 | 36 comparison rows                       | `.../app/compare-data.js` (derived from aliases)                                                                                                         |
@@ -528,7 +529,7 @@ Deliberate wording choices:
 - **~11k lines** of hand-written application code, excluding data modules and tooling
   (`app/`, page scripts, CSS, and HTML). Including the ingestion script and the `temp/`
   samples pushes the count to ~13.7k; the site uses the narrower, deployable figure.
-- **Curated cross-links**, not "typed" — the `related` entries are hand-authored.
+- **Cross-links** (`related`) are hand-authored.
 - **Term difficulty is assigned per term against a rubric**, not derived from data.
 - **Comparison rows are derived from the alias graph**, not parsed from prose.
 - **13 monitored sources** feed the archive; a separate **16-source monitoring set** drives the
@@ -677,8 +678,8 @@ Screenshots are 1440px wide. Each has a WebP source, a PNG fallback, and 720w va
 The six 2023 client cards in `#earlier` each carry a home-page capture in `assets/sites/`.
 Captures are taken at 1440×900 with a headless browser, then resized to 800×500 and 400×250:
 
-- `slug-800.jpg/.webp` — 2x card image, 800×500
-- `slug-400.jpg/.webp` — 1x fallback, 400×250
+- `slug-800.jpg/.webp`: 2x card image, 800×500
+- `slug-400.jpg/.webp`: 1x fallback, 400×250
 
 The JPEGs use quality 72 and the WebPs use `cwebp -q 80` (800w) or `-q 78` (400w). Images are
 `loading="lazy"`, declared 800×500, and use the card grid's `sizes`. HYEG links to
@@ -690,9 +691,9 @@ page changes, and keep the frame free of cookie banners, logged-in views, or per
 Each 2026 case study opens with a ten-second, silent, looping clip of the interface working,
 shot from the real prototypes. They live in `assets/video/`:
 
-- `case-{a,b,c,d}.mp4` — H.264, CRF 23, 1600×900
-- `case-{a,b,c,d}.webm` — VP9
-- `case-{a,b,c,d}-poster.webp` — the first-frame still, used as the `poster` and the print image
+- `case-{a,b,c,d}.mp4`: H.264, CRF 23, 1600×900
+- `case-{a,b,c,d}.webm`: VP9
+- `case-{a,b,c,d}-poster.webp`: the first-frame still, used as the `poster` and the print image
 
 The clips are muted and loop, so they may autoplay; `js/video.js` — not the markup — decides
 when. There is deliberately no `autoplay` attribute, so a reader with reduced motion (or no
@@ -718,9 +719,9 @@ The original is 6528×4896 with EXIF orientation 6 (rotate 90° clockwise). Brow
 that tag, but command-line tools do not, so crop from the browser-oriented 4896×6528 image
 or bake the rotation first.
 
-- `gelo-avatar-80.jpg/.webp` and `-160` — 1x/2x for the 32px circular byline avatar on all
+- `gelo-avatar-80.jpg/.webp` and `-160`: 1x/2x for the 32px circular byline avatar on all
   four pages. Decorative (`alt=""`) because “By Gelo Baring” is adjacent.
-- `gelo-portrait-320.jpg/.webp` and `-640` — 1x/2x for the 160×200 contact portrait in the
+- `gelo-portrait-320.jpg/.webp` and `-640`: 1x/2x for the 160×200 contact portrait in the
   portfolio footer. The crop is 4:5 and keeps the full face and chest, not just the head.
 
 Crops are taken with browser canvas from the oriented image, exported as JPEG, then converted
@@ -736,9 +737,9 @@ taxonomy (mountains, forest, coast, water, plants, people, built, churches, sky)
 drawn from the full set in `old/assets/images/` and resized into `assets/photography/`. Each
 plate has at least four web files:
 
-- `slug.jpg` and `slug.webp` — 1600px on the long edge, used as the high-density `srcset`
+- `slug.jpg` and `slug.webp`: 1600px on the long edge, used as the high-density `srcset`
   candidate and, through its WebP source, by the lightbox.
-- `slug-800.jpg` and `slug-800.webp` — 800px on the long edge, the default grid image.
+- `slug-800.jpg` and `slug-800.webp`: 800px on the long edge, the default grid image.
 
 The two portrait plates (`08-crater-lake`, `27-rain-lilies`) also ship `slug-1200.jpg` and
 `slug-1200.webp` at 1200×900. Without that middle step the browser jumps from 600w to 1200w
@@ -751,7 +752,7 @@ HTML equal to the 1600px file's real dimensions. The originals stay in `old/`; d
 them from the site.
 
 The nine plates are the only photo assets kept in `assets/photography/`. The other 27 sets
-were deleted when the page became a curated front door; the full collection lives in the
+were deleted when the page became a nine-plate selection; the full collection lives in the
 LeaveNothing repo, which has its own copies under `src/assets/photography/`. To swap a plate,
 keep the same file pattern and update the `<picture>` `srcset`, `width`, `height`, alt text,
 and caption together.
@@ -807,7 +808,7 @@ the escape hatch.
 The files are **generated, never hand-written**. `tools/markdown.mjs` opens each page in a
 headless browser, walks the rendered DOM, and writes Markdown; `tools/build-markdown.mjs`
 (`npm run markdown`) writes the four files. Because the source is the rendered page, the text
-matches what the site actually shows, including anything built by `js/render.js`.
+matches what the site shows, including anything built by `js/render.js`.
 
 ```sh
 npm run markdown     # rewrite markdown_versions/*.md
@@ -824,7 +825,7 @@ How the converter reads the page:
 - `.case-meta`, `.hl-card__meta`, and `.lead__byline` join their spans with ` · `, because
   the site separates them with CSS rather than characters.
 - `.glance`, the standards tables, and the evidence table become GFM tables; `<pre>` becomes a
-  fenced code block; `<dl>` becomes a `- **Term** — definition` list.
+  fenced code block; `<dl>` becomes a `- **Term**: definition` list.
 - Images and clips become `![alt text](path)` — the description travels, the file does not.
   Decorative images (`alt=""`), buttons, icons, the contents dialog, and the section pagers are
   dropped.
@@ -883,5 +884,5 @@ How the converter reads the page:
 
 ## Internal docs
 
-- `../private/SHOWCASE-BRIEFING.md` — private prep notes, evidence index, interview talking points,
+- `../private/SHOWCASE-BRIEFING.md`: private prep notes, evidence index, interview talking points,
   and claims to avoid. **Not for publication.**

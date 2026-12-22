@@ -3,7 +3,7 @@
    Rendered into <main id="main"> by js/render.js. Each part is one top-level
    block from the page; edit copy here, not in the HTML shell.
 
-   This page is a curated front door, not the archive. It shows nine plates,
+   This page is a front door to the archive. It shows nine plates,
    one from each of nine subjects in the LeaveNothing journal taxonomy, then
    hands the reader off to the journal for the full set.
    ========================================================================== */

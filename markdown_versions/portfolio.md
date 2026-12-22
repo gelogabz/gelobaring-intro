@@ -285,6 +285,6 @@ Two years of engineering coursework.
 
 ## Contact
 
-- **Email** — gabrielgelo93@gmail.com
-- **LinkedIn** — /in/gelobaring <https://www.linkedin.com/in/gelobaring/>
-- **GitHub** — /gelogabz <https://github.com/gelogabz>
+- **Email**: gabrielgelo93@gmail.com
+- **LinkedIn**: /in/gelobaring <https://www.linkedin.com/in/gelobaring/>
+- **GitHub**: /gelogabz <https://github.com/gelogabz>

@@ -50,13 +50,13 @@ The clearest example is cloud marketplaces. They are where software companies li
 | **Contract of record** | Agreement | Entitlement | Subscription |
 | **Committed spend** | Enterprise Discount Program (EDP) | MACC | Committed Use Discount |
 
-That is one instance of a pattern I keep meeting: a help center built for cases instead of readers, a curriculum that does not exist, an internal tool nobody maintains. The fix is never more documentation. It is *one place* where the vocabulary, the mechanics, and the next action live together and stay current.
+That is one instance of a pattern I keep meeting: a help center organized around the ticketing queue, a curriculum that does not exist, an internal tool nobody maintains. The fix is never more documentation. It is *one place* where the vocabulary, the mechanics, and the next action live together and stay current.
 
 ## 02 · How the work fits together.
 
-A glossary, a help center, a curriculum, two Laravel applications, a 3D map of my hometown. Different mediums, one method: find where the truth actually lives, decide what a reader needs, make it usable, and keep it current. What changes between projects is the format. The discipline does not.
+A glossary, a help center, a curriculum, two Laravel applications, a 3D map of my hometown. Different mediums, one method: find where the truth lives, decide what a reader needs, make it usable, and keep it current. What changes between projects is the format. The discipline does not.
 
-1. **Find the truth** — Every project starts from the source that actually decides things: the platform contracts behind a marketplace term, the tickets behind a help center, the official blueprint behind a course, the real street network behind a map.
+1. **Find the truth** — Every project starts from the source that decides things: the platform contracts behind a marketplace term, the tickets behind a help center, the official blueprint behind a course, the real street network behind a map.
 2. **Decide what matters** — Knowing a thing and publishing it are different calls. Candidates get scored, most of them are cut, and the reason is written down.
 3. **Make it usable** — The reader ends up with one place where the vocabulary, the mechanics, and the next action live together: a search, a path, a walkthrough, a working form, or a map.
 4. **Keep it current** — Sources are watched, claims carry citations, and a review gate stands between a draft and a reader. Nothing ships on its own.
@@ -65,16 +65,16 @@ A glossary, a help center, a curriculum, two Laravel applications, a 3D map of m
 
 Four capabilities, and the work that proves each one.
 
-- **Knowledge management · Make the truth findable** — Taxonomy, reference architecture, migration, and content governance, all pointed at the same goal: a help center built for readers instead of for cases. [Reference platform](#case-a) · [Help-center migration](#case-f) · [KM standards mapping](https://gelogabz.github.io/gelobaring-intro/km-standards-alignment.html)
+- **Knowledge management · Make the truth findable** — Taxonomy, reference architecture, migration, and content governance, all pointed at the same goal: a help center built for readers. [Reference platform](#case-a) · [Help-center migration](#case-f) · [KM standards mapping](https://gelogabz.github.io/gelobaring-intro/km-standards-alignment.html)
 - **Enablement & learning · Make it teachable** — Curriculum design, assessment, and enablement material: a seven-week onboarding path, an AWS study course, and the practice builds I keep running. [Onboarding curriculum](#case-c) · [AWS course and Boot.dev builds](#current)
 - **Web & front-end · Build the thing** — Static, data-driven sites and full-stack applications: no framework where none is needed, Laravel where the domain asks for it, and WebGPU when the work is a 3D town. [Full-stack applications](#case-e) · [Gelo’s Toolkit, Gubat map](#current)
-- **AI & automation · Keep it honest at volume** — Agent specs, review gates, and source-grounded retrieval: drafting that stays traceable, and an assistant that answers only from what it actually retrieved. [AI content model](#case-d) · [Grounded assistant](#case-g)
+- **AI & automation · Keep it honest at volume** — Agent specs, review gates, and source-grounded retrieval: drafting that stays traceable, and an assistant that answers only from what it retrieved. [AI content model](#case-d) · [Grounded assistant](#case-g)
 
 ### Working principles
 
 1. **Start with the decision.** Write down what the reader needs to do differently before choosing a format or a tool.
-2. **Ship something reviewable.** Deliver in phases a collaborator can inspect, not one big reveal at the end.
-3. **Record the trade-off.** Every meaningful choice gets its rationale and the alternative I rejected.
+2. **Ship something reviewable.** Deliver in phases a collaborator can inspect, so progress never waits on one big reveal.
+3. **Record the trade-off.** Every choice gets its rationale and the alternative I rejected.
 4. **Check the source.** If a claim cannot be traced, it does not ship. It gets flagged and checked.
 
 ## 03 · Seven projects, from a reference to a full-stack app.
@@ -115,10 +115,10 @@ New hires, sales engineers, and partner managers kept asking the same twenty que
 
 #### What I built
 
-- **507 terms** with aliases, difficulty, category, audience, use cases, and 1,477 curated cross-links.
+- **507 terms** with aliases, difficulty, category, audience, use cases, and 1,477 cross-links.
 - **21 learning paths** (269 steps) sequenced by role and prerequisite, with per-step progress saved locally.
 - **37 guided walkthroughs** (194 steps) with 486 “before you move on” checks. The operational layer the glossary alone could not provide.
-- 36 comparison rows across up to seven platforms, derived from the alias graph instead of a second hand-maintained table.
+- 36 comparison rows across up to seven platforms, derived from the alias graph, so there is no second hand-maintained table.
 - A **What’s New** feed: 1,761 entries from 13 monitored sources, ingested by a scheduled Node script.
 
 #### Decisions
@@ -137,19 +137,19 @@ A static, solo-built prototype. There is no server, auth, analytics pipeline, or
 
 #### At a glance
 
-- **Commits** — 319
-- **Code** — ~11k lines JS/CSS/HTML
-- **Data** — ~40k lines of content
-- **Pages** — 8
-- **Stack** — ES modules, CSS, GitHub Actions
+- **Commits**: 319
+- **Code**: ~11k lines JS/CSS/HTML
+- **Data**: ~40k lines of content
+- **Pages**: 8
+- **Stack**: ES modules, CSS, GitHub Actions
 
 ![Cross-platform comparison table with a concept column and one column per platform, showing equivalent product names or a dash where no equivalent exists.](https://gelogabz.github.io/gelobaring-intro/assets/02-compare.png)
 
-***Comparison.** The same concept across seven platforms, with explicit gaps rather than invented equivalence.*
+***Comparison.** The same concept across seven platforms, with explicit gaps where platforms have no equivalent.*
 
 ![Learning paths hub with a role selector at the top and path cards showing difficulty, term count, estimated time, and prerequisite chips.](https://gelogabz.github.io/gelobaring-intro/assets/03-paths.png)
 
-***Learning paths.** Role-based entry points, difficulty labels, and prerequisite hints. A curriculum, not a link list.*
+***Learning paths.** Role-based entry points, difficulty labels, and prerequisite hints. A curriculum with an order to it.*
 
 ![What's New feed with platform and type filters, entries grouped by month, and a second column listing monitored documentation sources.](https://gelogabz.github.io/gelobaring-intro/assets/04-whats-new.png)
 
@@ -188,16 +188,16 @@ Marketplace rules change constantly: fee structures, co-sell eligibility, commit
 - A two-layer architecture: a scannable **feed** for triage and a long-form **edition** page for depth, sharing one data layer.
 - **43 topic objects** across **5 editions** (15 published), ~6,300 words of published analysis, every hyperscaler section carrying a source.
 - A **persona model** (Explorer / Tracker) that reorders the page by intent: learning or monitoring.
-- **Export to self-contained HTML and print/PDF**, because the real distribution channel was email and a forwarded file, not a website.
+- **Export to self-contained HTML and print/PDF**, because the real distribution channel was email and a forwarded file.
 - A glossary drawer embedded as a 480px iframe, so a reader can resolve a term without losing their place.
 
 #### Decisions
 
-**Topic-first, not platform-first.** A section per hyperscaler would have been easier to write and worse to read. Organizing by theme forces the comparison and surfaces where the platforms diverge.
+**Comparison over convenience.** A section per hyperscaler would have been easier to write and worse to read. Organizing by theme forces the comparison and surfaces where the platforms diverge.
 
-**Every claim gets a source, inline.** Not a bibliography at the bottom. The link sits under the claim it supports, because the reader’s next move is usually “show me.”
+**Every claim gets a source, inline.** The link sits under the claim it supports, so the reader never has to chase a bibliography at the bottom; their next move is usually “show me.”
 
-**Reuse the glossary instead of rewriting it.** Definitions live in one place. The briefing links into the reference instead of maintaining a second, drifting copy.
+**Reuse the glossary.** Definitions live in one place. The briefing links into the reference, so there is no second, drifting copy.
 
 #### Scope and limits
 
@@ -207,11 +207,11 @@ A nine-day prototype built with sample data. The editions show the architecture 
 
 #### At a glance
 
-- **Commits** — 27
-- **Code** — ~5k lines
-- **Editions** — 5
-- **Topics** — 43 drafted, 15 published
-- **Stack** — ES modules, CSS, no build
+- **Commits**: 27
+- **Code**: ~5k lines
+- **Editions**: 5
+- **Topics**: 43 drafted, 15 published
+- **Stack**: ES modules, CSS, no build
 
 **Case C · Curriculum**
 
@@ -247,27 +247,27 @@ New hires were expected to learn a contractual, regional, multi-platform product
 
 #### Decisions
 
-**Source map before prose.** The first artifact was a two-column source map, not a lesson. If a topic had no authoritative source, it was marked as a gap instead of filled with plausible prose.
+**Source map before prose.** The first artifact was a two-column source map. If a topic had no authoritative source, it was marked as a gap and left blank.
 
 **Make the pairing rule structural.** Every module folder has a matching quiz folder, and a module without a quiz fails review. No orphan modules or quizzes.
 
-**Keep answers out of the quiz files.** Week 1–2 keys live as SHA-256 hashes in a separate file. The file says plainly that this is obfuscation, not security. The point is to keep casual viewers from reading answers in the quiz source.
+**Keep answers out of the quiz files.** Week 1–2 keys live as SHA-256 hashes in a separate file, which states plainly that the hash only stops casual reading. It keeps plain-text answers out of the quiz source.
 
 **Keep drafting and publishing separate.** The repository is the drafting layer. Publishing to the internal LMS is an explicit, approved step. Nothing is live by default.
 
 #### Scope and limits
 
-Drafted and reviewed, not delivered to a live cohort. Weeks 5–6 and the capstone are mapped but not written. There is no completion, retention, or assessment-outcome data yet. This case covers the design, sourcing, and assessment structure.
+The curriculum was drafted and reviewed but never delivered to a live cohort. Weeks 5–6 and the capstone are mapped but not written. There is no completion, retention, or assessment-outcome data yet. This case covers the design, sourcing, and assessment structure.
 
 [See the full limits list ↓](#limits)
 
 #### At a glance
 
-- **Modules** — 13 drafted (weeks 1–4)
-- **Quizzes** — 13 · 146 questions
-- **Source map** — 246 rows, weeks 1–6
-- **Commits** — 108
-- **Stack** — Markdown, structured quiz schema
+- **Modules**: 13 drafted (weeks 1–4)
+- **Quizzes**: 13 · 146 questions
+- **Source map**: 246 rows, weeks 1–6
+- **Commits**: 108
+- **Stack**: Markdown, structured quiz schema
 
 **Case D · Operations model**
 
@@ -287,7 +287,7 @@ Discovery and orchestration; integrated two collaborators’ skill docs · May �
 
 ![Pipeline diagram: sources feed a discovery agent, which writes a reasoning report. Gate 1 is a human review of the reasoning before a draft is opened. The draft then goes through Gate 2, which verifies claims and sources before publishing.](https://gelogabz.github.io/gelobaring-intro/assets/agent-gate.svg)
 
-***Review gates.** The reasoning report is reviewed before the draft is opened; a rejected topic costs one read, not a rewrite.*
+***Review gates.** The reasoning report is reviewed before the draft is opened; a rejected topic costs one read; a bad draft would have cost a rewrite.*
 
 #### Problem
 
@@ -311,17 +311,17 @@ Research-heavy content has two failure modes: it is slow, or it is confidently w
 
 #### Scope and limits
 
-This was a designed and piloted operating model, not an automated system. Agents ran as prompted sessions with a human in the loop. There was no orchestration code, scheduler, or evaluation harness. The value is in the contracts and the review design, and in knowing what was missing.
+This was a designed and piloted operating model. Nothing ran automatically: agents worked as prompted sessions with a human in the loop. There was no orchestration code, scheduler, or evaluation harness. The value is in the contracts and the review design, and in knowing what was missing.
 
 [See the full limits list ↓](#limits)
 
 #### At a glance
 
-- **Agents** — 7 specs
-- **Skills** — 3 documents, ~1,240 lines
-- **Runs** — 2 documented
-- **Output** — 3 drafts, 10 topics
-- **Status** — Piloted, human-in-the-loop
+- **Agents**: 7 specs
+- **Skills**: 3 documents, ~1,240 lines
+- **Runs**: 2 documented
+- **Output**: 3 drafts, 10 topics
+- **Status**: Piloted, human-in-the-loop
 
 **Case E · Full-stack web development**
 
@@ -347,31 +347,31 @@ The rest of this site shows front ends. The harder half of the work lives behind
 
 - **A billing workspace** for a small web studio: invoices and estimates with line items, clients with lifetime totals, a dashboard for the month (billed, collected, outstanding, overdue), and an A4 PDF for each document with an embedded Japanese serif face.
 - **A dog-adoption platform:** searchable listings, one application per adopter per dog, a foster workspace that approves or declines, and a public rehoming record for every dog placed.
-- **State as types.** Dog status (`available → under review → adopted → rehomed`) and application status are PHP enums, not magic integers, so an illegal transition is caught before it runs.
+- **State as types.** Dog status (`available → under review → adopted → rehomed`) and application status are PHP enums, so an illegal transition is caught before it runs.
 - **65 tests** across the two apps (PHPUnit), with Laravel Pint on both.
 
 #### Decisions
 
-**Server-rendered, not a single-page app.** Blade and Tailwind, with Alpine only where a form needed live arithmetic. Two apps with no shared client state did not need a JavaScript framework, and the simpler stack is easier to test and to hand over.
+**Server-rendered pages.** Blade and Tailwind, with Alpine only where a form needed live arithmetic. Two apps with no shared client state did not need a JavaScript framework, and the simpler stack is easier to test and to hand over.
 
 **Money is an integer.** Yen, in integers, with tax computed server-side in one service class and mirrored in the form, so the live preview never disagrees with the saved record.
 
 **Approving one applicant closes the rest.** The cascade runs in a transaction: one approval marks the dog adopted and closes every other pending application for it, so two fosters can never promise the same dog twice.
 
-**Soft deletes keep the ledger.** Deleting a document never destroys it, and a deleted invoice keeps its number reserved instead of letting the next one reuse it.
+**Soft deletes keep the ledger.** Deleting a document never destroys it, and a deleted invoice keeps its number reserved so the next one cannot reuse it.
 
 #### Scope and limits
 
-Both are portfolio rebuilds, not production deployments. SQLite is the default database; nothing here is load-tested or behind a CDN. The billing workspace is anonymized: the original was an internal tool for a Japanese web studio, and the screenshots use invented companies.
+Both are portfolio rebuilds, and neither has been deployed. SQLite is the default database; nothing here is load-tested or behind a CDN. The billing workspace is anonymized: the original was an internal tool for a Japanese web studio, and the screenshots use invented companies.
 
 [See the full limits list ↓](#limits)
 
 #### At a glance
 
-- **Stack** — Laravel 13, PHP 8.6, Blade, Tailwind 4, Alpine, SQLite
-- **PDF** — dompdf with a registered Japanese face
-- **Tests** — 65 (PHPUnit), Pint
-- **Deployed** — No — local, seeded demo data
+- **Stack**: Laravel 13, PHP 8.6, Blade, Tailwind 4, Alpine, SQLite
+- **PDF**: dompdf with a registered Japanese face
+- **Tests**: 65 (PHPUnit), Pint
+- **Deployed**: No — local, seeded demo data
 
 ![Billing dashboard with billed, collected, outstanding and overdue totals for the month, a twelve-month billing chart, an overdue queue, and an open estimate pipeline.](https://gelogabz.github.io/gelobaring-intro/assets/projects/billing-dashboard-1200.jpg)
 
@@ -393,7 +393,7 @@ Both are portfolio rebuilds, not production deployments. SQLite is the default d
 
 ### Moving a help center without the customers noticing.
 
-A live support knowledge base moved from Salesforce Knowledge to Intercom, every article rewritten rather than re-uploaded, and moved in reviewable steps so coverage never dropped.
+A live support knowledge base moved from Salesforce Knowledge to Intercom, every article rewritten in the move, and moved in reviewable steps so coverage never dropped.
 
 Knowledge management specialist; Salesforce Knowledge admin · Sep 2023 – Dec 2025
 
@@ -403,18 +403,18 @@ Knowledge management specialist; Salesforce Knowledge admin · Sep 2023 – Dec 
 
 #### Problem
 
-The help center had grown inside Salesforce Knowledge, which was built for cases, not for reading. Articles were hard to scan, search was weak, and the authoring model did not fit a small team. The platform had to change, but the help center is the surface customers hit the moment something breaks, so a migration that went wrong would be the most visible failure the team could ship.
+The help center had grown inside Salesforce Knowledge, which was built around support cases. Articles were hard to scan, search was weak, and the authoring model did not fit a small team. The platform had to change, but the help center is the surface customers hit the moment something breaks, so a migration that went wrong would be the most visible failure the team could ship.
 
 #### What I did
 
-- **Ran the platform before proposing to leave it.** I administered the Salesforce Knowledge base first (permissions, article types, and the authoring workflow), so the case for moving came from someone who had run the current system, not from a wish for a new one.
-- **Rewrote rather than re-uploaded.** Every article was reworked to a consistent skeleton (why it matters, the mechanics, the steps, a check) rather than pasted across with the old structure intact.
+- **Ran the platform before proposing to leave it.** I administered the Salesforce Knowledge base first (permissions, article types, and the authoring workflow), so the case for moving came from someone who had run the current system.
+- **Rewrote every article.** Each one was reworked to a consistent skeleton (why it matters, the mechanics, the steps, a check), so nothing was pasted across with the old structure intact.
 - **Moved in reviewable steps.** The work went in ordered passes that could each be reviewed and rolled back on their own, so the migration never depended on one big cut-over.
 - **Held the line on coverage.** The goal was that a customer never noticed the platform changed: same answers, better structure, no gap in between.
 
 #### Decisions
 
-**Measure before you move.** The migration was scoped by reading the whole corpus first, not by estimating it, so the plan matched what was actually there.
+**Measure before you move.** The migration was scoped by reading the whole corpus first, so the plan matched what was there.
 
 **The rewrite is the point.** A like-for-like platform swap would have carried the old problems across. Treating the move as a rewrite is what made the help center easier to read afterward.
 
@@ -428,10 +428,10 @@ This was staff work inside a company, so the detail here is the public part: the
 
 #### At a glance
 
-- **From** — Salesforce Knowledge
-- **To** — Intercom Help Center
-- **Content** — Markdown, custom CSS/HTML
-- **Constraint** — Zero loss of customer-facing coverage
+- **From**: Salesforce Knowledge
+- **To**: Intercom Help Center
+- **Content**: Markdown, custom CSS/HTML
+- **Constraint**: Zero loss of customer-facing coverage
 
 ![The public help center home page: a search field over a headline asking how the team can help, a getting-started row, and category cards for products and guides.](https://gelogabz.github.io/gelobaring-intro/assets/projects/help-center-1200.jpg)
 
@@ -459,9 +459,9 @@ The site it answers from is a client-rendered app with no usable search. Pointin
 
 #### What I built
 
-- **Answers from the site, not the model.** Every reply is written from retrieved passages and carries bracketed citations that link back to the source page.
+- **Answers built from retrieved pages.** Every reply is written from retrieved passages and carries bracketed citations that link back to the source page.
 - **A hand-written BM25 retriever.** About 1,100 documents across two corpora (the site's directory index and its rendered how-to guides), ranked with BM25 and no retrieval dependency.
-- **Says when it does not know.** If the snapshot holds no answer, it says so and points at the nearest related service instead of inventing one.
+- **Says when it does not know.** If the snapshot holds no answer, it says so and points at the nearest related service.
 - **Three backends, one path.** OpenRouter (free models, the default), a local Ollama model, or Gemini's free tier, all through the OpenAI-compatible API.
 - **Offline retrieval.** `--offline` prints the ranked passages without calling a model, so the retriever can be inspected on its own.
 
@@ -469,22 +469,22 @@ The site it answers from is a client-rendered app with no usable search. Pointin
 
 **Retrieval is deterministic and model-free.** The corpus is a committed snapshot, so the assistant runs with no network access and gives the same answer twice. The model only ever sees the passages that were retrieved, which is what keeps the answers tied to the source.
 
-**A committed snapshot, not a live crawl.** Rendering the guides with a headless browser once and committing the result makes the answers reproducible and the tests hermetic.
+**A committed snapshot.** Rendering the guides with a headless browser once and committing the result makes the answers reproducible and the tests hermetic.
 
-**Citations are a feature, not decoration.** Numbered chips that jump to the source list are what make a grounded answer checkable at a glance.
+**Citations are part of the answer.** Numbered chips that jump to the source list are what make a grounded answer checkable at a glance.
 
 #### Scope and limits
 
-Built out from a Boot.dev function-calling exercise into a standalone tool: guided coursework at the start, self-directed from there. The corpus is a point-in-time snapshot, not a live feed, and the interface is a single-purpose demo, not a production service.
+Built out from a Boot.dev function-calling exercise into a standalone tool: guided coursework at the start, self-directed from there. The corpus is a point-in-time snapshot, and the interface is a single-purpose demo. Neither runs in production.
 
 [See the full limits list ↓](#limits)
 
 #### At a glance
 
-- **Stack** — Python 3.11+, standard-library HTTP, openai SDK
-- **Retrieval** — Hand-written BM25, ~1,100 docs
-- **Backends** — OpenRouter, Ollama, Gemini
-- **Tests** — 8 (pytest)
+- **Stack**: Python 3.11+, standard-library HTTP, openai SDK
+- **Retrieval**: Hand-written BM25, ~1,100 docs
+- **Backends**: OpenRouter, Ollama, Gemini
+- **Tests**: 8 (pytest)
 
 ![The Bayan web interface answering a question, with the answer text and a numbered list of source pages below it.](https://gelogabz.github.io/gelobaring-intro/assets/projects/bayan-ui-1200.jpg)
 
@@ -692,7 +692,7 @@ Two years of engineering coursework.
 
 ## 07 · How the work is built.
 
-The reference and briefing sites are static: no framework, no bundler, no server. The Laravel applications and the Python assistant take the other path: a real runtime, a schema, and tests. Same instinct either way: solve the problem in the smallest surface that works, and derive state instead of duplicating it.
+The reference and briefing sites are static: no framework, no bundler, no server. The Laravel applications and the Python assistant take the other path: a real runtime, a schema, and tests. Same instinct either way: solve the problem in the smallest surface that works, and derive state from one source.
 
 ### Derive, don’t duplicate
 
@@ -700,25 +700,25 @@ Terms, paths, and case content live in plain data modules; the applications keep
 
 ### Solve it in the smallest surface
 
-Exact substring search runs first; a subsequence scorer backs it up, so *“cppp”* still finds *CPPO* with no search index and no dependency. The assistant ranks its corpus with hand-written BM25 rather than an embeddings service. Both reach for the smallest tool that does the job.
+Exact substring search runs first; a subsequence scorer backs it up, so *“cppp”* still finds *CPPO* with no search index and no dependency. The assistant ranks its corpus with hand-written BM25 and no embeddings service. Both reach for the smallest tool that does the job.
 
 ### Accessibility is a constraint
 
-Keyboard-operable cards, focus trapping in modals, `aria-live` regions for filtered results, 44px touch targets, skip links, a code viewer that works from the keyboard, and a documented contrast floor. Some of it is imperfect (see [Limits](#limits)), but it was designed in, not bolted on.
+Keyboard-operable cards, focus trapping in modals, `aria-live` regions for filtered results, 44px touch targets, skip links, a code viewer that works from the keyboard, and a documented contrast floor. Some of it is imperfect (see [Limits](#limits)), but it was designed in from the start.
 
 ### Make failure modes explicit
 
-The ingestion job aborts instead of overwriting the archive when a source parses to zero entries, a guard added after a near-miss that would have deleted 1,607 records. The adoption cascade runs in one transaction, so two fosters cannot promise the same dog twice. An illegal state change is a type error, not a bad row.
+The ingestion job aborts when a source parses to zero entries, leaving the archive untouched. The guard went in after a near-miss that would have deleted 1,607 records. The adoption cascade runs in one transaction, so two fosters cannot promise the same dog twice. An illegal state change fails as a type error before it can become a bad row.
 
 ### Stack
 
-- **Static sites** — Browser ES modules, hand-written CSS, no build
-- **Applications** — Laravel 13, Blade, SQLite, Vite
-- **Assistant** — Python, standard-library HTTP
-- **Data** — JS modules + CSV mirrors; SQLite
-- **Automation** — Node scripts, GitHub Actions cron
-- **Tests** — PHPUnit, pytest, Playwright
-- **Hosting** — GitHub Pages
+- **Static sites**: Browser ES modules, hand-written CSS, no build
+- **Applications**: Laravel 13, Blade, SQLite, Vite
+- **Assistant**: Python, standard-library HTTP
+- **Data**: JS modules + CSV mirrors; SQLite
+- **Automation**: Node scripts, GitHub Actions cron
+- **Tests**: PHPUnit, pytest, Playwright
+- **Hosting**: GitHub Pages
 
 *app/search.js — subsequence scoring vanilla JS, no dependencies*
 
@@ -776,10 +776,10 @@ export const rows = Object.values(groups)
   .sort((a, b) => conceptLabel(a).localeCompare(conceptLabel(b)));
 ```
 
-*app/Enums/DogStatus.php — a dog's lifecycle Laravel · PHP 8.6 enums, not magic integers*
+*app/Enums/DogStatus.php — a dog's lifecycle Laravel · PHP 8.6 enums for typed state*
 
 ```
-// An illegal transition is a type error, not a row with the wrong number.
+// An illegal transition fails before it can become a row with a wrong status.
 enum DogStatus: string
 {
     case Available = 'available';
@@ -893,7 +893,7 @@ def build_user_prompt(question, passages):
     )
 ```
 
-Seven samples, one habit: keep the logic in the smallest surface that works and derive state instead of copying it. The comparison table is generated from the alias graph at runtime; the adoption cascade runs in one transaction; the assistant answers only from what it retrieved.
+Seven samples, one habit: keep the logic in the smallest surface that works and derive state from one source. The comparison table is generated from the alias graph at runtime; the adoption cascade runs in one transaction; the assistant answers only from what it retrieved.
 
 [Back to the case studies ↑](#work)
 
@@ -913,7 +913,7 @@ Every figure on this page traces to a repository or a document. Grouped here by 
 | Grounded assistant | ~1,100 documents in a hand-written BM25 index · 8 tests | the assistant repo |
 | Across all of it | ~11,000 lines of application code · ~15,000 lines of process docs · 454 commits | the repositories and their decision logs |
 
-These are output counts, not impact metrics. I did not instrument usage, completion, or repeat-question volume. See [Limits](#limits) for what that means and what I would measure next.
+These are output counts. None of them is an impact metric, and I did not instrument usage, completion, or repeat-question volume. See [Limits](#limits) for what that means and what I would measure next.
 
 ### 2026 timeline
 
@@ -921,7 +921,7 @@ These are output counts, not impact metrics. I did not instrument usage, complet
 - May 2026 Briefing platform prototyped in nine days. Content-operations model drafted with two collaborators.
 - June 2026 First full pipeline run with scored candidates and verification flags. Learning paths and walkthroughs shipped.
 - August – September 2026 Seven-week onboarding curriculum drafted: 13 modules, 13 quizzes (146 questions), and a 246-row source map covering weeks 1–6.
-- August – September 2026 Rebrand migration executed in seven independently reviewable steps; scope measured before execution, not estimated.
+- August – September 2026 Rebrand migration executed in seven independently reviewable steps; scope measured before execution.
 - October 2026 Term base reaches 507. Accessibility and accuracy passes; handover documentation completed.
 - November – December 2026 Portfolio rebuilt: the two Laravel applications and the grounded assistant written up as cases E–G, alongside the help-center migration and a tabbed code viewer.
 
@@ -931,14 +931,14 @@ These are the gaps I would fix first and the things a reviewer should not assume
 
 ### Limitations
 
-- **Prototypes, not production systems.** The reference, briefing, and curriculum projects are static and solo-built. There is no server, no auth, no analytics pipeline, and no load testing.
-- **The curriculum is drafted, not delivered.** Weeks 5–6 and the capstone are mapped but not written. There is no completion, retention, or assessment-outcome data yet.
+- **Prototypes.** The reference, briefing, and curriculum projects are static and solo-built. There is no server, no auth, no analytics pipeline, and no load testing.
+- **The curriculum has never been delivered.** Weeks 5–6 and the capstone are mapped but not written. There is no completion, retention, or assessment-outcome data yet.
 - **No automated tests on the static prototypes.** Quality there was enforced through schema rules, runtime guards, and human review. (The Laravel applications and the Python assistant do carry test suites: 65 PHPUnit tests and 8 pytest tests between them.)
-- **The applications and the assistant are rebuilds, not products.** The two Laravel applications run locally against seeded demo data, and the assistant answers from a point-in-time snapshot. None of the three is deployed, load-tested, or in front of real users.
-- **The reference loads all of its data up front.** `terms.js` is ~795 KB and `whats-new.js` is ~842 KB. Both load before first paint on their pages, with no code-splitting or prerender. It is optimized for authoring speed, not first-load performance.
+- **The applications and the assistant are rebuilds.** The two Laravel applications run locally against seeded demo data, and the assistant answers from a point-in-time snapshot. None of the three is deployed, load-tested, or in front of real users.
+- **The reference loads all of its data up front.** `terms.js` is ~795 KB and `whats-new.js` is ~842 KB. Both load before first paint on their pages, with no code-splitting or prerender. It is optimized for authoring speed, at the cost of first-load performance.
 - **I did not measure impact.** There is no usage analytics, completion data, or before/after count of repeat questions. The evidence is qualitative: the reference was embedded in the enablement flow, requests came through the glossary, and defects were reported and fixed. If I rebuilt it, I would instrument zero-result searches, term-detail views, path completion, and repeat-question volume from day one.
-- **The AI pipeline was piloted, not automated.** Agents ran as prompted sessions. There was no orchestration code or evaluation harness, and no output reached publication without a human gate.
-- **The briefing prototype still has rough edges.** The persona control reorders instead of filtering (All and Tracker produce the same order), 28 drafted topic objects were left orphaned, and dark-mode print did not reset the colors. Those are prototype costs, not hidden defects.
+- **The AI pipeline was a pilot.** Agents ran as prompted sessions. There was no orchestration code or evaluation harness, and no output reached publication without a human gate.
+- **The briefing prototype still has rough edges.** The persona control reorders cards where filtering would have been clearer (All and Tracker produce the same order), 28 drafted topic objects were left orphaned, and dark-mode print did not reset the colors. Those are prototype costs, listed here on purpose.
 - **Documentation drifted.** A few counts and claims in the docs fell behind the code. That is a real maintenance cost of writing ~15,000 lines of process documentation.
 - **Some accessibility work is incomplete.** No reduced-motion support in one product, incomplete focus management in two modals, and contrast claims that were partly aspirational.
 - **The evergreen guide was structured but never populated.** 23 sections defined with verification semantics; zero sections verified before the project ended.
@@ -947,6 +947,6 @@ These are the gaps I would fix first and the things a reviewer should not assume
 
 ## Contact
 
-- **Email** — gabrielgelo93@gmail.com
-- **LinkedIn** — /in/gelobaring <https://www.linkedin.com/in/gelobaring/>
-- **GitHub** — /gelogabz <https://github.com/gelogabz>
+- **Email**: gabrielgelo93@gmail.com
+- **LinkedIn**: /in/gelobaring <https://www.linkedin.com/in/gelobaring/>
+- **GitHub**: /gelogabz <https://github.com/gelogabz>

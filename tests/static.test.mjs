@@ -228,6 +228,15 @@ test("no inline event handlers, tracking embeds, or autoplay", () => {
   }
 });
 
+test("theme bootstrap is identical on every shell", () => {
+  const scripts = HTML_PAGES.map((page) => {
+    const match = texts[page].match(/<script>([\s\S]*?)<\/script>/);
+    assert.ok(match, `${page} has the inline theme bootstrap`);
+    return match[1];
+  });
+  assert.equal(new Set(scripts).size, 1, "theme bootstrap matches across pages");
+});
+
 test("scripts contain no debug leftovers or blocking dialogs", async () => {
   for (const file of SCRIPT_FILES) {
     const source = await read(`js/${file}`);

@@ -6,7 +6,7 @@
      npm run markdown
 
    The pages are rendered in a real browser first, so the Markdown always
-   matches what the site actually shows. tests/markdown.test.mjs fails when
+   matches what the site renders. tests/markdown.test.mjs fails when
    the committed files fall behind, so a stale copy cannot ship quietly.
    ========================================================================== */
 

@@ -342,6 +342,72 @@
     },
   );
 
+  /* ---- 9. Theme toggle ----------------------------------------------- */
+  var THEME_KEY = "showcase-theme";
+  var themeRoot = document.documentElement;
+  var themeSystem = window.matchMedia("(prefers-color-scheme: dark)");
+  var themeStored = null;
+  try {
+    themeStored = localStorage.getItem(THEME_KEY);
+  } catch (e) {
+    /* Storage can be blocked (private mode); the page still works. */
+  }
+
+  function storedTheme() {
+    return themeStored === "light" || themeStored === "dark"
+      ? themeStored
+      : null;
+  }
+
+  function currentTheme() {
+    return storedTheme() || (themeSystem.matches ? "dark" : "light");
+  }
+
+  function applyTheme(theme) {
+    themeRoot.setAttribute("data-theme", theme);
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) {
+      meta.setAttribute(
+        "content",
+        theme === "dark" ? "#131c18" : "#f4ecdc",
+      );
+    }
+    var toggles = document.querySelectorAll("[data-theme-toggle]");
+    for (var k = 0; k < toggles.length; k++) {
+      var isDark = theme === "dark";
+      toggles[k].setAttribute(
+        "aria-label",
+        isDark ? "Switch to light mode" : "Switch to dark mode",
+      );
+      var label = toggles[k].querySelector("[data-theme-label]");
+      if (label) label.textContent = isDark ? "Light mode" : "Dark mode";
+    }
+  }
+
+  function toggleTheme() {
+    themeStored = currentTheme() === "dark" ? "light" : "dark";
+    try {
+      localStorage.setItem(THEME_KEY, themeStored);
+    } catch (e) {
+      /* Storage can be blocked (private mode); the page still works. */
+    }
+    applyTheme(themeStored);
+  }
+
+  applyTheme(currentTheme());
+  Array.prototype.forEach.call(
+    document.querySelectorAll("[data-theme-toggle]"),
+    function (button) {
+      button.addEventListener("click", toggleTheme);
+    },
+  );
+  if (typeof themeSystem.addEventListener === "function") {
+    themeSystem.addEventListener("change", function (event) {
+      if (storedTheme()) return;
+      applyTheme(event.matches ? "dark" : "light");
+    });
+  }
+
   /* ---- Boot ----------------------------------------------------------- */
   if (progress) {
     window.addEventListener("scroll", onScroll, { passive: true });
