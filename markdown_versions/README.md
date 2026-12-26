@@ -2,12 +2,12 @@
 
 Plain-Markdown copies of the four portfolio pages, so the content can be read, sent, or handed to an AI agent without opening the site. The site stays JavaScript-rendered; this is the escape hatch.
 
-| File                     | Page                        |
-| ------------------------ | --------------------------- |
-| `portfolio.md`           | `index.html`                |
-| `case-studies.md`        | `case-studies.html`         |
+| File                        | Page                          |
+| --------------------------- | ----------------------------- |
+| `portfolio.md`              | `index.html`                  |
+| `case-studies.md`           | `case-studies.html`           |
 | `km-standards-alignment.md` | `km-standards-alignment.html` |
-| `photography.md`         | `photography.html`          |
+| `photography.md`            | `photography.html`            |
 
 ## Generated, not hand-written
 

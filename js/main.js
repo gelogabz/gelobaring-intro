@@ -402,10 +402,7 @@
     themeRoot.setAttribute("data-theme", theme);
     var meta = document.querySelector('meta[name="theme-color"]');
     if (meta) {
-      meta.setAttribute(
-        "content",
-        theme === "dark" ? "#121a1c" : "#e7e8e6",
-      );
+      meta.setAttribute("content", theme === "dark" ? "#121a1c" : "#e7e8e6");
     }
     var toggles = document.querySelectorAll("[data-theme-toggle]");
     for (var k = 0; k < toggles.length; k++) {

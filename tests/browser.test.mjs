@@ -159,7 +159,11 @@ test("cross-page links point at ids that exist", async () => {
       (wanted) => wanted.filter((id) => !document.getElementById(id)),
       [...ids],
     );
-    assert.deepEqual(missing, [], `${file} is missing ids: ${missing.join(", ")}`);
+    assert.deepEqual(
+      missing,
+      [],
+      `${file} is missing ids: ${missing.join(", ")}`,
+    );
     await context.close();
   }
 
@@ -423,7 +427,9 @@ test("a clip never draws its transport over the picture", async () => {
   });
   const overlaps = await page.evaluate(() =>
     [...document.querySelectorAll("[data-case-video]")].flatMap((clip) => {
-      const frame = clip.querySelector(".case-video__frame").getBoundingClientRect();
+      const frame = clip
+        .querySelector(".case-video__frame")
+        .getBoundingClientRect();
       const toggle = clip
         .querySelector("[data-video-toggle]")
         .getBoundingClientRect();
@@ -439,7 +445,8 @@ test("a clip never draws its transport over the picture", async () => {
   await context.close();
 });
 
-test("the picture desk lays the nine plates out as a 3x3 grid", async () => {  const { context, page } = await open("photography.html", {
+test("the picture desk lays the nine plates out as a 3x3 grid", async () => {
+  const { context, page } = await open("photography.html", {
     viewport: { width: 1280, height: 900 },
   });
   const tops = await page.evaluate(() =>

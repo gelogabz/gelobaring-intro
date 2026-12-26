@@ -31,7 +31,10 @@ window.PAGES = window.PAGES || {};
       alt: "A ridge line rising out of a sea of clouds at dawn, with grass in the foreground.",
       width: 1600,
       height: 1200,
-      variants: [["-800", 800], ["", 1600]],
+      variants: [
+        ["-800", 800],
+        ["", 1600],
+      ],
       eager: true,
     },
     {
@@ -44,7 +47,10 @@ window.PAGES = window.PAGES || {};
       alt: "Pine trees emerging from fog above a grassy slope.",
       width: 1600,
       height: 1200,
-      variants: [["-800", 800], ["", 1600]],
+      variants: [
+        ["-800", 800],
+        ["", 1600],
+      ],
     },
     {
       base: "06-terraces",
@@ -56,7 +62,10 @@ window.PAGES = window.PAGES || {};
       alt: "Terraced fields stepping down a mountainside under a beam of morning light.",
       width: 1600,
       height: 1200,
-      variants: [["-800", 800], ["", 1600]],
+      variants: [
+        ["-800", 800],
+        ["", 1600],
+      ],
     },
     {
       base: "08-crater-lake",
@@ -68,7 +77,11 @@ window.PAGES = window.PAGES || {};
       alt: "A person sitting on a grassy slope above a green crater lake ringed by mountains.",
       width: 1200,
       height: 1600,
-      variants: [["-800", 600], ["-1200", 900], ["", 1200]],
+      variants: [
+        ["-800", 600],
+        ["-1200", 900],
+        ["", 1200],
+      ],
     },
     {
       base: "23-low-tide",
@@ -80,7 +93,10 @@ window.PAGES = window.PAGES || {};
       alt: "The sun setting over a wide tidal flat, with dark clouds above and orange light reflected in the shallow water.",
       width: 1600,
       height: 1200,
-      variants: [["-800", 800], ["", 1600]],
+      variants: [
+        ["-800", 800],
+        ["", 1600],
+      ],
     },
     {
       base: "27-rain-lilies",
@@ -92,7 +108,11 @@ window.PAGES = window.PAGES || {};
       alt: "A row of white rain lilies with yellow centers growing along a stone path.",
       width: 1200,
       height: 1600,
-      variants: [["-800", 600], ["-1200", 900], ["", 1200]],
+      variants: [
+        ["-800", 600],
+        ["-1200", 900],
+        ["", 1200],
+      ],
     },
     {
       base: "28-sorsogon-capitol",
@@ -104,7 +124,10 @@ window.PAGES = window.PAGES || {};
       alt: "The curved facade of the Sorsogon Sports Arena, with arches and columns under heavy clouds.",
       width: 1600,
       height: 1200,
-      variants: [["-800", 800], ["", 1600]],
+      variants: [
+        ["-800", 800],
+        ["", 1600],
+      ],
     },
     {
       base: "34-branches-at-dusk",
@@ -116,7 +139,10 @@ window.PAGES = window.PAGES || {};
       alt: "Dark branches silhouetted against a dusk sky, with pink and orange clouds behind them.",
       width: 1600,
       height: 1200,
-      variants: [["-800", 800], ["", 1600]],
+      variants: [
+        ["-800", 800],
+        ["", 1600],
+      ],
     },
     {
       base: "40-daraga-church-mayon",
@@ -128,7 +154,10 @@ window.PAGES = window.PAGES || {};
       alt: "The dark volcanic-stone facade and bell tower of Daraga Church on the left, with Mayon volcano rising under heavy cloud on the right.",
       width: 1600,
       height: 1200,
-      variants: [["-800", 800], ["", 1600]],
+      variants: [
+        ["-800", 800],
+        ["", 1600],
+      ],
     },
   ];
 

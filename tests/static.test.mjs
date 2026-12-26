@@ -48,9 +48,11 @@ function dataContext() {
 const site = dataContext();
 
 test("case-study clips are silent, loopable, and never autoplay", () => {
-  const blocks = [...texts["data/case-studies.js"].matchAll(
-    /<figure class="case-video"[\s\S]*?<\/figure>/g,
-  )].map((match) => match[0]);
+  const blocks = [
+    ...texts["data/case-studies.js"].matchAll(
+      /<figure class="case-video"[\s\S]*?<\/figure>/g,
+    ),
+  ].map((match) => match[0]);
   assert.equal(
     blocks.length,
     7,
@@ -98,7 +100,9 @@ test("every local asset reference resolves", () => {
     site.PAGES.photography.parts.join(""),
   ]);
   for (const [path, source] of sources) {
-    for (const match of source.matchAll(/(?:src|href|srcset|poster)="([^"]+)"/g)) {
+    for (const match of source.matchAll(
+      /(?:src|href|srcset|poster)="([^"]+)"/g,
+    )) {
       const value = match[1].trim();
       // A value that starts with a scheme is not a local path. Skip it whole:
       // font URLs carry commas inside the family list, and splitting on those
@@ -128,7 +132,9 @@ test("navigation carries the same four page links on every shell", () => {
     const nav = texts[page].match(/<nav class="paper-nav"[\s\S]*?<\/nav>/);
     assert.ok(nav, `${page} has a paper-nav`);
     const labels = [
-      ...nav[0].replace(/<\/a\s*>/g, "</a>").matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/g),
+      ...nav[0]
+        .replace(/<\/a\s*>/g, "</a>")
+        .matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/g),
     ].map((m) => m[1].replace(/\s+/g, " ").trim());
     assert.deepEqual(labels, expected, page);
   }
@@ -239,7 +245,11 @@ test("theme bootstrap is identical on every shell", () => {
     assert.ok(match, `${page} has the inline theme bootstrap`);
     return match[1];
   });
-  assert.equal(new Set(scripts).size, 1, "theme bootstrap matches across pages");
+  assert.equal(
+    new Set(scripts).size,
+    1,
+    "theme bootstrap matches across pages",
+  );
 });
 
 test("scripts contain no debug leftovers or blocking dialogs", async () => {

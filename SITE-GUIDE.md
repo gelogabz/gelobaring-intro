@@ -137,46 +137,46 @@ and compares; `npm run markdown` is the only thing that writes).
 
 ## Edit it
 
-| What                                | Where                                                                                            |
-| ----------------------------------- | ------------------------------------------------------------------------------------------------ |
-| Masthead, ears, date strip          | all four HTML files: `.masthead`                                                                |
-| Page navigation                     | all four HTML files: `.paper-nav` (four page links only)                                        |
-| Contents list (per page)            | `data/contents.js`: keyed by `<body data-page>`                                                 |
-| Contents drawer                     | `js/contents.js` renders it; `js/main.js` handles open/close                                     |
-| Page body and section shells        | `js/render.js`: builds `<main>` from the page data module                                       |
-| Lead story, sidebar, byline         | `data/index.js`, `data/case-studies.js`, `data/km-standards-alignment.js`, `data/photography.js` |
-| Highlight cards                     | `data/index.js`: `sections[0].items`                                                            |
-| Career history                      | `data/index.js`: the `career` section                                                           |
-| Skills and capabilities             | `data/index.js`: the `skills` section                                                           |
-| Toolkit tools and practices         | `data/index.js`: the `toolkit` section                                                          |
-| Training and education              | `data/index.js`: the `training` section                                                         |
-| Contact details                     | all four HTML files: `.contact` block                                                           |
-| Author portrait and byline          | `index.html` — `.author-card`; `js/render.js` — `.byline-avatar`                                 |
-| Case-study copy                     | `data/case-studies.js`: the `#work` part                                                        |
-| Current work (side projects, study)  | `data/case-studies.js`: the `#current` part                                                     |
-| Earlier work, client sites          | `data/case-studies.js`: the `#earlier` part                                                     |
-| Client site screenshots             | `assets/sites/`: six home-page captures                                                         |
-| Engineering notes, code samples     | `data/case-studies.js`: the `#engineering` part                                                 |
-| Evidence table and timeline         | `data/case-studies.js`: the `#evidence` part                                                    |
-| Limits                              | `data/case-studies.js`: the `#limits` part                                                      |
-| Standards mapping, framework tables | `data/km-standards-alignment.js`: one part per framework                                        |
-| Photo plates and captions           | `data/photography.js`: the `#gallery` part                                                      |
-| Journal handoff copy                | `data/photography.js`: the `#journal` part                                                      |
-| Photo files                         | `assets/photography/`: nine plates, resized from `old/assets/images/`                           |
-| LeaveNothing journal URL            | `data/photography.js`, in three places (hero CTA, notice box, journal section)                       |
-| Lightbox                            | `js/lightbox.js` (stills, diagrams, and picture-desk plates)                                     |
+| What                                | Where                                                                                             |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------- |
+| Masthead, ears, date strip          | all four HTML files: `.masthead`                                                                  |
+| Page navigation                     | all four HTML files: `.paper-nav` (four page links only)                                          |
+| Contents list (per page)            | `data/contents.js`: keyed by `<body data-page>`                                                   |
+| Contents drawer                     | `js/contents.js` renders it; `js/main.js` handles open/close                                      |
+| Page body and section shells        | `js/render.js`: builds `<main>` from the page data module                                         |
+| Lead story, sidebar, byline         | `data/index.js`, `data/case-studies.js`, `data/km-standards-alignment.js`, `data/photography.js`  |
+| Highlight cards                     | `data/index.js`: `sections[0].items`                                                              |
+| Career history                      | `data/index.js`: the `career` section                                                             |
+| Skills and capabilities             | `data/index.js`: the `skills` section                                                             |
+| Toolkit tools and practices         | `data/index.js`: the `toolkit` section                                                            |
+| Training and education              | `data/index.js`: the `training` section                                                           |
+| Contact details                     | all four HTML files: `.contact` block                                                             |
+| Author portrait and byline          | `index.html` — `.author-card`; `js/render.js` — `.byline-avatar`                                  |
+| Case-study copy                     | `data/case-studies.js`: the `#work` part                                                          |
+| Current work (side projects, study) | `data/case-studies.js`: the `#current` part                                                       |
+| Earlier work, client sites          | `data/case-studies.js`: the `#earlier` part                                                       |
+| Client site screenshots             | `assets/sites/`: six home-page captures                                                           |
+| Engineering notes, code samples     | `data/case-studies.js`: the `#engineering` part                                                   |
+| Evidence table and timeline         | `data/case-studies.js`: the `#evidence` part                                                      |
+| Limits                              | `data/case-studies.js`: the `#limits` part                                                        |
+| Standards mapping, framework tables | `data/km-standards-alignment.js`: one part per framework                                          |
+| Photo plates and captions           | `data/photography.js`: the `#gallery` part                                                        |
+| Journal handoff copy                | `data/photography.js`: the `#journal` part                                                        |
+| Photo files                         | `assets/photography/`: nine plates, resized from `old/assets/images/`                             |
+| LeaveNothing journal URL            | `data/photography.js`, in three places (hero CTA, notice box, journal section)                    |
+| Lightbox                            | `js/lightbox.js` (stills, diagrams, and picture-desk plates)                                      |
 | Case-study clips                    | `data/case-studies.js`: the seven `case-video` figures (cases A–E and G, plus the Asteroids card) |
-| Clip playback                       | `js/video.js`: play in view, pause off screen, honour reduced motion                            |
-| Clip files                          | `assets/video/`: seven clips, MP4 + WebM + WebP poster                                          |
-| Clip source project                 | `video/`: the gitignored HyperFrames project that renders them                                  |
-| Favicon                             | `assets/favicon-32.png`, `favicon-180.png`, `favicon-512.png`                                    |
-| Colors, fonts, spacing              | `css/tokens.css` only                                                                            |
-| Dark theme                          | `css/tokens.css`: the `[data-theme="dark"]` block                                               |
-| Component styling                   | `css/styles.css`                                                                                 |
-| PDF behavior                        | `css/print.css`                                                                                  |
+| Clip playback                       | `js/video.js`: play in view, pause off screen, honour reduced motion                              |
+| Clip files                          | `assets/video/`: seven clips, MP4 + WebM + WebP poster                                            |
+| Clip source project                 | `video/`: the gitignored HyperFrames project that renders them                                    |
+| Favicon                             | `assets/favicon-32.png`, `favicon-180.png`, `favicon-512.png`                                     |
+| Colors, fonts, spacing              | `css/tokens.css` only                                                                             |
+| Dark theme                          | `css/tokens.css`: the `[data-theme="dark"]` block                                                 |
+| Component styling                   | `css/styles.css`                                                                                  |
+| PDF behavior                        | `css/print.css`                                                                                   |
 | Theme bootstrap                     | all four HTML files: inline pre-paint script in `<head>`; toggle logic in `js/main.js`            |
-| Print button, contents state, pager | `js/main.js`                                                                                     |
-| Dateline and last updated           | `js/main.js`: `[data-dateline]`, `[data-updated]`                                               |
+| Print button, contents state, pager | `js/main.js`                                                                                      |
+| Dateline and last updated           | `js/main.js`: `[data-dateline]`, `[data-updated]`                                                 |
 
 ### Page structure
 
@@ -193,18 +193,18 @@ and compares; `npm run markdown` is the only thing that writes).
 
 `case-studies.html`
 
-| #   | Section      | ID             | Role                                                               |
-| --- | ------------ | -------------- | ------------------------------------------------------------------ |
-| 01  | Context      | `#problem`     | The documentation problem and its cost                             |
-| 02  | How it fits  | `#system`      | The method, four capabilities, working principles                  |
-| 03  | Case studies | `#work`        | Seven cases, with an at-a-glance index above them                  |
-| 04  | Current work | `#current`     | Two side projects plus the AWS course and Boot.dev builds          |
-| 05  | Earlier work | `#earlier`     | Six client sites, 2023                                             |
-| 06  | Training     | `#training`    | Courses, awards, and education                                     |
-| 07  | Engineering  | `#engineering` | Architecture, code samples, delivery choices                       |
-| 08  | Evidence     | `#evidence`    | Output counts, sources, 2026 timeline                              |
-| 09  | Limits       | `#limits`      | What is not proven                                                 |
-| —   | Contact      | `#contact`     | Email, LinkedIn, GitHub                                            |
+| #   | Section      | ID             | Role                                                      |
+| --- | ------------ | -------------- | --------------------------------------------------------- |
+| 01  | Context      | `#problem`     | The documentation problem and its cost                    |
+| 02  | How it fits  | `#system`      | The method, four capabilities, working principles         |
+| 03  | Case studies | `#work`        | Seven cases, with an at-a-glance index above them         |
+| 04  | Current work | `#current`     | Two side projects plus the AWS course and Boot.dev builds |
+| 05  | Earlier work | `#earlier`     | Six client sites, 2023                                    |
+| 06  | Training     | `#training`    | Courses, awards, and education                            |
+| 07  | Engineering  | `#engineering` | Architecture, code samples, delivery choices              |
+| 08  | Evidence     | `#evidence`    | Output counts, sources, 2026 timeline                     |
+| 09  | Limits       | `#limits`      | What is not proven                                        |
+| —   | Contact      | `#contact`     | Email, LinkedIn, GitHub                                   |
 
 `km-standards-alignment.html`
 
@@ -221,12 +221,12 @@ and compares; `npm run markdown` is the only thing that writes).
 
 `photography.html`
 
-| #   | Section     | ID         | Role                                           |
-| --- | ----------- | ---------- | ---------------------------------------------- |
-| 01  | Plates      | `#gallery` | Nine plates in a 3×3 grid, one from each of nine journal subjects |
-| 02  | Field journal | `#journal` | Why the archive lives in LeaveNothing, plus the CTA |
-| 03  | After hours | `#notes`   | Essay, interests, pull quote, and print note   |
-| —   | Contact     | `#contact` | Email, LinkedIn, GitHub                        |
+| #   | Section       | ID         | Role                                                              |
+| --- | ------------- | ---------- | ----------------------------------------------------------------- |
+| 01  | Plates        | `#gallery` | Nine plates in a 3×3 grid, one from each of nine journal subjects |
+| 02  | Field journal | `#journal` | Why the archive lives in LeaveNothing, plus the CTA               |
+| 03  | After hours   | `#notes`   | Essay, interests, pull quote, and print note                      |
+| —   | Contact       | `#contact` | Email, LinkedIn, GitHub                                           |
 
 Section numbers, the contents labels in `data/contents.js`, the edition index in the lead
 sidebar, and the CSS section comments must stay in sync. Section copy and records live in
@@ -314,14 +314,14 @@ stock rather than black holes.
 
 ## Design tokens
 
-| Token        | Value     | Role                                                 |
-| ------------ | --------- | ---------------------------------------------------- |
+| Token        | Value     | Role                                                |
+| ------------ | --------- | --------------------------------------------------- |
 | `--teal`     | `#00a385` | Accent fills, rules, markers: **not text on light** |
-| `--teal-800` | `#00614f` | Derived: text-safe accent (6.05:1 on paper)          |
-| `--forest`   | `#00493a` | Dark panels, headings, strong numbers                |
-| `--lint`     | `#ccd6d2` | Highlight wash                                       |
-| `--khaki`    | `#e7e8e6` | Page background (light)                              |
-| `--black`    | `#001f17` | Body text (light theme); dark ink is overridden      |
+| `--teal-800` | `#00614f` | Derived: text-safe accent (6.05:1 on paper)         |
+| `--forest`   | `#00493a` | Dark panels, headings, strong numbers               |
+| `--lint`     | `#ccd6d2` | Highlight wash                                      |
+| `--khaki`    | `#e7e8e6` | Page background (light)                             |
+| `--black`    | `#001f17` | Body text (light theme); dark ink is overridden     |
 
 Dark mode is a full override of the semantic block, not a filter: the desk, sheet, raised
 cards, and panels sit on four close but distinct surfaces, and product screenshots are dimmed
@@ -413,7 +413,7 @@ masthead tagline's `clamp()` floor was raised to match.
 - Page transitions — `@view-transition { navigation: auto; }` in `styles.css` enables
   cross-document view transitions. It is a **220ms crossfade**: the outgoing snapshot animates
   opacity 1 → 0 and the incoming one 0 → 1 over the same duration, with `mix-blend-mode:
-  plus-lighter` on the incoming snapshot so the two alphas sum to 1 on every frame.
+plus-lighter` on the incoming snapshot so the two alphas sum to 1 on every frame.
   Chrome/Edge 126+ and Safari 18.2+ animate it; Firefox ignores the rule and navigates
   instantly. Same-page anchors and external links do not animate, and `prefers-reduced-motion`
   turns it off.
@@ -495,26 +495,26 @@ masthead tagline's `clamp()` floor was raised to match.
 
 Light theme:
 
-| Pair                              | Ratio      | Verdict                   |
-| --------------------------------- | ---------- | ------------------------- |
-| Ink `#001f17` on paper            | 14.14:1    | AAA                       |
-| Ink-2 `#1d3a30` on paper          | 10.05:1    | AAA                       |
-| Forest `#00493a` on paper         | 8.48:1     | AAA                       |
-| `--teal-800` `#00614f` on paper   | 6.05:1     | AA                        |
-| Muted `#47564f` on paper          | 6.30:1     | AA                        |
-| Muted-2 `#52635b` on paper        | 5.19:1     | AA                        |
-| **Teal `#00a385` on paper**       | **2.60:1** | **Fails: graphics only** |
+| Pair                            | Ratio      | Verdict                  |
+| ------------------------------- | ---------- | ------------------------ |
+| Ink `#001f17` on paper          | 14.14:1    | AAA                      |
+| Ink-2 `#1d3a30` on paper        | 10.05:1    | AAA                      |
+| Forest `#00493a` on paper       | 8.48:1     | AAA                      |
+| `--teal-800` `#00614f` on paper | 6.05:1     | AA                       |
+| Muted `#47564f` on paper        | 6.30:1     | AA                       |
+| Muted-2 `#52635b` on paper      | 5.19:1     | AA                       |
+| **Teal `#00a385` on paper**     | **2.60:1** | **Fails: graphics only** |
 
 Dark theme, measured against the page `#121a1c`:
 
-| Pair                             | Ratio   | Verdict |
-| -------------------------------- | ------- | ------- |
-| Ink `#dde6e4` on page            | 13.87:1 | AAA     |
-| Ink-2 `#c0cfcb` on page          | 10.95:1 | AAA     |
-| `--teal-900` `#a2e0cd` on page   | 11.83:1 | AAA     |
-| `--teal-800` `#7cc9b4` on page   | 9.13:1  | AAA     |
-| Muted `#92a5a2` on page          | 6.83:1  | AAA     |
-| Muted-2 `#849795` on page        | 5.75:1  | AA      |
+| Pair                           | Ratio   | Verdict |
+| ------------------------------ | ------- | ------- |
+| Ink `#dde6e4` on page          | 13.87:1 | AAA     |
+| Ink-2 `#c0cfcb` on page        | 10.95:1 | AAA     |
+| `--teal-900` `#a2e0cd` on page | 11.83:1 | AAA     |
+| `--teal-800` `#7cc9b4` on page | 9.13:1  | AAA     |
+| Muted `#92a5a2` on page        | 6.83:1  | AAA     |
+| Muted-2 `#849795` on page      | 5.75:1  | AA      |
 
 The raised surface sits only 1.13:1 above the page, which is tight: `--muted-2` clears 4.5:1
 on it by 0.6, so a dimmer floor would fail there. Keep the floor where it is.
@@ -532,7 +532,7 @@ Two rules the dark theme is built on, both learned the hard way:
    in one.
 2. **The ladder is shallower than light mode's, and that is deliberate.** Light runs
    14.14 → 10.05 → 6.30 → 5.19; dark runs 13.87 → 10.95 → 6.83 → 5.75. Copying light's
-   *ratio* (muted at ~45% of ink) would push the floor under 4.5:1 on the raised surface. The
+   _ratio_ (muted at ~45% of ink) would push the floor under 4.5:1 on the raised surface. The
    2026-12-21 revision pulled the whole ladder down from 14.8/9.9/8.3/11.9: every pair passed
    AAA, but at those levels secondary copy competed with the body text and the accents glowed,
    which read as flat and washed out. High contrast is not the same thing as hierarchy.
@@ -548,32 +548,32 @@ If you add a color, measure it in both themes before it becomes text.
 The site's argument is that claims are verified. Keep it that way. Headline figures and where
 to re-check them:
 
-| Claim                                    | Where                                                                                                                                                    |
-| ---------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 507 terms, 1,477 cross-links     | `marketplaceglossary-prototype-gelobaring/data/terms.js`                                                                                                 |
-| 21 paths / 269 steps                     | `.../data/learning-paths.js`                                                                                                                             |
-| 37 walkthroughs / 194 steps / 486 checks | `.../data/walkthroughs.js`                                                                                                                               |
-| 36 comparison rows                       | `.../app/compare-data.js` (derived from aliases)                                                                                                         |
-| 1,761 feed entries, 13 monitored sources | `.../data/whats-new.js`, `.../scripts/fetch-whats-new.js`                                                                                                |
-| 319 commits                              | `git -C marketplaceglossary-prototype-gelobaring rev-list --count HEAD`                                                                                  |
-| ~11k lines hand-written app code         | reference repo, excluding `data/`, `temp/`, and `scripts/`                                                                                               |
-| 5 editions, 43 topics, 15 published      | briefing-platform repo, `data/`                                                                                                                          |
-| 13 modules, 13 quizzes, 146 questions    | `lms-courses/training-modules/`, `lms-courses/quiz-content/`                                                                                             |
-| 246-row source map, weeks 1–6            | `lms-courses/contexts/source-map.md`                                                                                                              |
-| 108 commits                              | `git -C lms-courses rev-list --count HEAD`                                                                                                               |
-| 7 agent specs / 554 lines                | `cloud-marketplace-news-universal-guide/contexts/agents/`                                                                                         |
-| 777-line writing guide                   | `cloud-marketplace-news-universal-guide/contexts/writing-guide.md`                                                                                |
-| ~170-entry decision log                  | `cloud-marketplace-news-universal-guide/contexts/features.md`, `marketplaceglossary-prototype-gelobaring/TODOFORLATER.md`, and project changelogs |
-| 178-source inventory                     | `marketplaceglossary-prototype-gelobaring/info-sources.md` (unique URLs)                                                                                 |
-| 295-line project manual                  | `marketplaceglossary-prototype-gelobaring/AGENTS.md`                                                                                                     |
-| 23 lessons, 40 corrections + 3 gaps      | `aws-ccp-coursework/aws-clf-c02-flagged-content-and-changes.md`                                                                                          |
-| Furlinks capstone: 2023, six contributors | `WD20P-Capstone-Furlinks/composer.json`; `git -C WD20P-Capstone-Furlinks shortlog -sne`                                                                  |
-| Full-stack rebuilds: 65 tests            | `furlinks-adoption-project/` (31), `Voltec Projects/loopus-invoice-project/` (34)                                                                        |
-| Grounded assistant: ~1,100 docs, 8 tests | `bootdev-projs/ai-bot/` (`data/services.json`, `data/guides.json`, `tests/`)                                                                             |
-| Help-center migration                    | Staff work; no repo. Screenshot is the public help center (employer anonymized in copy)                                                                  |
-| Three Boot.dev builds                    | `bootdev-projs/static-site-gen/`, `bootdev-projs/asteroids-py/`, `bootdev-projs/bookbot/`                                                                 |
-| Gelo’s Toolkit: 24 tools, 67 tests       | `fun-projs/gelo-toolkit/js/registry.js` (`TOOLS`), `npm test` in `fun-projs/gelo-toolkit/`                                                                |
-| Gubat map: 4,508 buildings, 244 tests    | `fun-projs/gubat-interactive-map-proj/SITE-DETAILS.md` (data tables); `node --test tests/*.test.cjs tests/*.test.mjs tests/tools/*.test.mjs`             |
+| Claim                                     | Where                                                                                                                                             |
+| ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 507 terms, 1,477 cross-links              | `marketplaceglossary-prototype-gelobaring/data/terms.js`                                                                                          |
+| 21 paths / 269 steps                      | `.../data/learning-paths.js`                                                                                                                      |
+| 37 walkthroughs / 194 steps / 486 checks  | `.../data/walkthroughs.js`                                                                                                                        |
+| 36 comparison rows                        | `.../app/compare-data.js` (derived from aliases)                                                                                                  |
+| 1,761 feed entries, 13 monitored sources  | `.../data/whats-new.js`, `.../scripts/fetch-whats-new.js`                                                                                         |
+| 319 commits                               | `git -C marketplaceglossary-prototype-gelobaring rev-list --count HEAD`                                                                           |
+| ~11k lines hand-written app code          | reference repo, excluding `data/`, `temp/`, and `scripts/`                                                                                        |
+| 5 editions, 43 topics, 15 published       | briefing-platform repo, `data/`                                                                                                                   |
+| 13 modules, 13 quizzes, 146 questions     | `lms-courses/training-modules/`, `lms-courses/quiz-content/`                                                                                      |
+| 246-row source map, weeks 1–6             | `lms-courses/contexts/source-map.md`                                                                                                              |
+| 108 commits                               | `git -C lms-courses rev-list --count HEAD`                                                                                                        |
+| 7 agent specs / 554 lines                 | `cloud-marketplace-news-universal-guide/contexts/agents/`                                                                                         |
+| 777-line writing guide                    | `cloud-marketplace-news-universal-guide/contexts/writing-guide.md`                                                                                |
+| ~170-entry decision log                   | `cloud-marketplace-news-universal-guide/contexts/features.md`, `marketplaceglossary-prototype-gelobaring/TODOFORLATER.md`, and project changelogs |
+| 178-source inventory                      | `marketplaceglossary-prototype-gelobaring/info-sources.md` (unique URLs)                                                                          |
+| 295-line project manual                   | `marketplaceglossary-prototype-gelobaring/AGENTS.md`                                                                                              |
+| 23 lessons, 40 corrections + 3 gaps       | `aws-ccp-coursework/aws-clf-c02-flagged-content-and-changes.md`                                                                                   |
+| Furlinks capstone: 2023, six contributors | `WD20P-Capstone-Furlinks/composer.json`; `git -C WD20P-Capstone-Furlinks shortlog -sne`                                                           |
+| Full-stack rebuilds: 65 tests             | `furlinks-adoption-project/` (31), `Voltec Projects/loopus-invoice-project/` (34)                                                                 |
+| Grounded assistant: ~1,100 docs, 8 tests  | `bootdev-projs/ai-bot/` (`data/services.json`, `data/guides.json`, `tests/`)                                                                      |
+| Help-center migration                     | Staff work; no repo. Screenshot is the public help center (employer anonymized in copy)                                                           |
+| Three Boot.dev builds                     | `bootdev-projs/static-site-gen/`, `bootdev-projs/asteroids-py/`, `bootdev-projs/bookbot/`                                                         |
+| Gelo’s Toolkit: 24 tools, 67 tests        | `fun-projs/gelo-toolkit/js/registry.js` (`TOOLS`), `npm test` in `fun-projs/gelo-toolkit/`                                                        |
+| Gubat map: 4,508 buildings, 244 tests     | `fun-projs/gubat-interactive-map-proj/SITE-DETAILS.md` (data tables); `node --test tests/*.test.cjs tests/*.test.mjs tests/tools/*.test.mjs`      |
 
 Career claims come from the LinkedIn profile text, not from repository evidence. Re-check them
 against the profile before publishing:
@@ -850,8 +850,8 @@ Plate 09 (`40-daraga-church-mayon`) was copied from the LeaveNothing repo to cov
 - [x] Contrast measured for every text/background pair
 - [x] `prefers-reduced-motion` respected, and the page transition never flashes: the
       crossfade holds the paper tone instead of dipping to the desk colour, because a
-      full-screen luminance swing is a photosensitivity trigger (see *Newspaper
-      components* -> page transitions)
+      full-screen luminance swing is a photosensitivity trigger (see _Newspaper
+      components_ -> page transitions)
 - [x] All images have alt text (decorative signature and byline avatar use `alt=""`)
 - [x] Responsive from 320px to 1440px, no page-level horizontal scroll
 - [x] Press states use the independent `translate` property, never `transform`. Several
@@ -890,7 +890,7 @@ How the converter reads the page:
 
 - Headings keep their level; a section's `.section-num` is folded into its `h2` (`## 01 · …`).
 - `.pills` becomes one `**Skills:**` or `**Tags:**` line instead of a bullet list.
-- `.case-meta`, `.hl-card__meta`, and `.lead__byline` join their spans with ` · `, because
+- `.case-meta`, `.hl-card__meta`, and `.lead__byline` join their spans with `·`, because
   the site separates them with CSS rather than characters.
 - `.glance`, the standards tables, and the evidence table become GFM tables; `<pre>` becomes a
   fenced code block; `<dl>` becomes a `- **Term**: definition` list.

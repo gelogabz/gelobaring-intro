@@ -15,8 +15,7 @@ export const PAGES = [
     html: "index.html",
     out: "portfolio.md",
     edition: "Portfolio Edition",
-    description:
-      "Highlights, career, skills, toolkit, training, and contact.",
+    description: "Highlights, career, skills, toolkit, training, and contact.",
   },
   {
     html: "case-studies.html",
@@ -105,11 +104,19 @@ export function extractMarkdown(siteOrigin) {
       case "br":
         return " ";
       case "img":
-        return el.alt ? "![" + norm(el.alt).trim() + "](" + abs(el.getAttribute("src")) + ")" : "";
+        return el.alt
+          ? "![" +
+              norm(el.alt).trim() +
+              "](" +
+              abs(el.getAttribute("src")) +
+              ")"
+          : "";
       case "video": {
         var label = el.getAttribute("aria-label");
         var poster = el.getAttribute("poster");
-        return label ? "![" + norm(label).trim() + "](" + abs(poster) + ")" : "";
+        return label
+          ? "![" + norm(label).trim() + "](" + abs(poster) + ")"
+          : "";
       }
       case "a": {
         var href = el.getAttribute("href") || "";
@@ -155,11 +162,7 @@ export function extractMarkdown(siteOrigin) {
       lines.push("  ".repeat(depth) + marker + (text ? " " + text : ""));
       nested.forEach(function (child) {
         lines.push(
-          listMarkdown(
-            child,
-            depth + 1,
-            child.tagName.toLowerCase() === "ol",
-          ),
+          listMarkdown(child, depth + 1, child.tagName.toLowerCase() === "ol"),
         );
       });
     });
@@ -188,22 +191,27 @@ export function extractMarkdown(siteOrigin) {
     if (caption) lines.push("**" + inlineOf(caption) + "**", "");
 
     var head = table.querySelector("thead tr");
-    var header = head
-      ? Array.prototype.map.call(head.children, cell)
-      : [];
+    var header = head ? Array.prototype.map.call(head.children, cell) : [];
     var rows = Array.prototype.map.call(
       table.querySelectorAll("tbody tr"),
       function (tr) {
         return Array.prototype.map.call(tr.children, cell);
       },
     );
-    if (!header.length && rows.length) header = rows.shift().map(function () {
-      return "";
-    });
+    if (!header.length && rows.length)
+      header = rows.shift().map(function () {
+        return "";
+      });
     if (header.length) {
       lines.push(
         "| " + header.join(" | ") + " |",
-        "| " + header.map(function () { return "---"; }).join(" | ") + " |",
+        "| " +
+          header
+            .map(function () {
+              return "---";
+            })
+            .join(" | ") +
+          " |",
       );
     }
     rows.forEach(function (row) {
@@ -213,8 +221,10 @@ export function extractMarkdown(siteOrigin) {
   }
 
   /* Elements whose children are separate items the CSS spaces out. */
-  var JOINED = ".case-meta, .hl-card__meta, .lead__byline, .role-when, .site-when";
-  var BLOCKISH = /^(?:div|section|article|header|footer|aside|nav|main|figure|figcaption|picture|form|dl|table|ul|ol|blockquote|details|summary)$/;
+  var JOINED =
+    ".case-meta, .hl-card__meta, .lead__byline, .role-when, .site-when";
+  var BLOCKISH =
+    /^(?:div|section|article|header|footer|aside|nav|main|figure|figcaption|picture|form|dl|table|ul|ol|blockquote|details|summary)$/;
 
   function blocks(root, out) {
     var pendingNum = "";
@@ -245,13 +255,17 @@ export function extractMarkdown(siteOrigin) {
         return;
       }
       if (el.matches(JOINED)) {
-        var pieces = Array.prototype.map.call(el.children, inlineOf).filter(Boolean);
+        var pieces = Array.prototype.map
+          .call(el.children, inlineOf)
+          .filter(Boolean);
         var joined = pieces.length ? pieces.join(" · ") : inlineOf(el);
         if (joined) out.push(joined);
         return;
       }
       if (el.matches(".pills")) {
-        var tags = Array.prototype.map.call(el.children, inlineOf).filter(Boolean);
+        var tags = Array.prototype.map
+          .call(el.children, inlineOf)
+          .filter(Boolean);
         if (tags.length) {
           out.push(
             (el.closest(".case-head") ? "**Skills:** " : "**Tags:** ") +
@@ -263,7 +277,13 @@ export function extractMarkdown(siteOrigin) {
       if (el.matches(".shot__link, .plate__link")) {
         var img = el.querySelector("img");
         if (img && img.alt) {
-          out.push("![" + norm(img.alt).trim() + "](" + abs(el.getAttribute("href")) + ")");
+          out.push(
+            "![" +
+              norm(img.alt).trim() +
+              "](" +
+              abs(el.getAttribute("href")) +
+              ")",
+          );
         }
         return;
       }
@@ -330,9 +350,15 @@ export function extractMarkdown(siteOrigin) {
         var quote = [];
         blocks(el, quote);
         if (quote.length) {
-          out.push(quote.join("\n\n").split("\n").map(function (line) {
-            return "> " + line;
-          }).join("\n"));
+          out.push(
+            quote
+              .join("\n\n")
+              .split("\n")
+              .map(function (line) {
+                return "> " + line;
+              })
+              .join("\n"),
+          );
         }
         return;
       }
@@ -386,7 +412,9 @@ export function renderPage(page, extracted) {
   const contact = extracted.contact
     .map((item) => {
       const url =
-        item.href && !item.href.startsWith("mailto:") && item.href !== item.value
+        item.href &&
+        !item.href.startsWith("mailto:") &&
+        item.href !== item.value
           ? ` <${item.href}>`
           : "";
       return `- **${item.label}**: ${item.value}${url}`;
@@ -415,7 +443,9 @@ export function renderPage(page, extracted) {
    their own lifecycle (the test reuses the suite's server). */
 export async function buildMarkdown({ origin, browser }) {
   const files = {};
-  const context = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+  const context = await browser.newContext({
+    viewport: { width: 1280, height: 900 },
+  });
   try {
     const page = await context.newPage();
     for (const entry of PAGES) {

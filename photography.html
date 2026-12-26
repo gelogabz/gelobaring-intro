@@ -109,7 +109,7 @@
                     stored === "light" || stored === "dark"
                         ? stored
                         : window.matchMedia("(prefers-color-scheme: dark)")
-                              .matches
+                                .matches
                           ? "dark"
                           : "light";
                 document.documentElement.setAttribute("data-theme", theme);
@@ -363,7 +363,6 @@
                 <p class="toc__foot" data-toc-foot></p>
             </div>
         </dialog>
-
 
         <script src="data/contents.js" defer></script>
         <script src="data/photography.js" defer></script>

@@ -110,7 +110,7 @@
                     stored === "light" || stored === "dark"
                         ? stored
                         : window.matchMedia("(prefers-color-scheme: dark)")
-                              .matches
+                                .matches
                           ? "dark"
                           : "light";
                 document.documentElement.setAttribute("data-theme", theme);

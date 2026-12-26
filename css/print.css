@@ -258,7 +258,7 @@
         background: #ffffff;
     }
 
-        .site__shot img {
+    .site__shot img {
         height: 150px;
         object-fit: cover;
         object-position: top;
@@ -322,7 +322,7 @@
         background: #ffffff;
     }
 
-        .principles li {
+    .principles li {
         margin-bottom: 0.5rem;
     }
 
@@ -360,7 +360,8 @@
     }
 
     /* ---- Picture desk --------------------------------------------------- */
-    .plates-grid {        grid-template-columns: repeat(3, minmax(0, 1fr));
+    .plates-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 6mm;
     }
 

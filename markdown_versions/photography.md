@@ -37,39 +37,39 @@ One photograph from each of nine of the journal's subjects: mountains, forest, c
 
 ![A ridge line rising out of a sea of clouds at dawn, with grass in the foreground.](https://gelogabz.github.io/gelobaring-intro/assets/photography/01-sea-of-clouds.jpg)
 
-**P. 01 · Sea of clouds** — Mountains · Philippines · 2017. *The reason for the 4 a.m. start.*
+**P. 01 · Sea of clouds** — Mountains · Philippines · 2017. _The reason for the 4 a.m. start._
 
 ![Pine trees emerging from fog above a grassy slope.](https://gelogabz.github.io/gelobaring-intro/assets/photography/05-pines-in-fog.jpg)
 
-**P. 02 · Pines in fog** — Forest · Philippines · 2018. *The mountain kept its own weather.*
+**P. 02 · Pines in fog** — Forest · Philippines · 2018. _The mountain kept its own weather._
 
 ![Terraced fields stepping down a mountainside under a beam of morning light.](https://gelogabz.github.io/gelobaring-intro/assets/photography/06-terraces.jpg)
 
-**P. 03 · Terraces** — People · Philippines · 2018. *Morning light on the steps.*
+**P. 03 · Terraces** — People · Philippines · 2018. _Morning light on the steps._
 
 ![A person sitting on a grassy slope above a green crater lake ringed by mountains.](https://gelogabz.github.io/gelobaring-intro/assets/photography/08-crater-lake.jpg)
 
-**P. 04 · Crater lake** — Water · Philippines · 2018. *A long way down, a longer way out.*
+**P. 04 · Crater lake** — Water · Philippines · 2018. _A long way down, a longer way out._
 
 ![The sun setting over a wide tidal flat, with dark clouds above and orange light reflected in the shallow water.](https://gelogabz.github.io/gelobaring-intro/assets/photography/23-low-tide.jpg)
 
-**P. 05 · Low tide, last light** — Coast · Philippines · 2025. *The clouds did most of the work.*
+**P. 05 · Low tide, last light** — Coast · Philippines · 2025. _The clouds did most of the work._
 
 ![A row of white rain lilies with yellow centers growing along a stone path.](https://gelogabz.github.io/gelobaring-intro/assets/photography/27-rain-lilies.jpg)
 
-**P. 06 · Rain lilies** — Plants · Philippines · 2025. *A whole border of them, just off the path.*
+**P. 06 · Rain lilies** — Plants · Philippines · 2025. _A whole border of them, just off the path._
 
 ![The curved facade of the Sorsogon Sports Arena, with arches and columns under heavy clouds.](https://gelogabz.github.io/gelobaring-intro/assets/photography/28-sorsogon-capitol.jpg)
 
-**P. 07 · Sorsogon Sports Arena** — Built · Philippines · 2025. *Suddenly nostalgic for Gladiator.*
+**P. 07 · Sorsogon Sports Arena** — Built · Philippines · 2025. _Suddenly nostalgic for Gladiator._
 
 ![Dark branches silhouetted against a dusk sky, with pink and orange clouds behind them.](https://gelogabz.github.io/gelobaring-intro/assets/photography/34-branches-at-dusk.jpg)
 
-**P. 08 · Branches at dusk** — Sky · Philippines · 2026. *The tree did the framing.*
+**P. 08 · Branches at dusk** — Sky · Philippines · 2026. _The tree did the framing._
 
 ![The dark volcanic-stone facade and bell tower of Daraga Church on the left, with Mayon volcano rising under heavy cloud on the right.](https://gelogabz.github.io/gelobaring-intro/assets/photography/40-daraga-church-mayon.jpg)
 
-**P. 09 · Daraga Church and Mayon** — Churches · Philippines · 2025. *Stone, and the mountain it was built under.*
+**P. 09 · Daraga Church and Mayon** — Churches · Philippines · 2025. _Stone, and the mountain it was built under._
 
 ## 02 · The rest live in the field journal.
 

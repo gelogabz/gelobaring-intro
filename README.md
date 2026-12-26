@@ -10,12 +10,12 @@ Live site: <https://gelogabz.github.io/gelobaring-intro/>
 
 ## Pages
 
-| Page                                        | What it covers                                                                                    |
-| ------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| [Portfolio](index.html)                     | Highlights, career, skills, toolkit, training, and contact                                        |
+| Page                                        | What it covers                                                                                                                                                 |
+| ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Portfolio](index.html)                     | Highlights, career, skills, toolkit, training, and contact                                                                                                     |
 | [Case Studies](case-studies.html)           | Seven case studies (the 2026 knowledge system, a help-center migration, two Laravel apps, and a grounded AI assistant), plus client work, evidence, and limits |
-| [KM Standards](km-standards-alignment.html) | ISO 30401, CKM/MCKM, ITIL 4, KCS, and APQC mapped against the work, with limits stated up front   |
-| [Off the Clock](photography.html)           | Nine photographs, one from each of nine subjects, plus a handoff to the field journal and an after-hours essay |
+| [KM Standards](km-standards-alignment.html) | ISO 30401, CKM/MCKM, ITIL 4, KCS, and APQC mapped against the work, with limits stated up front                                                                |
+| [Off the Clock](photography.html)           | Nine photographs, one from each of nine subjects, plus a handoff to the field journal and an after-hours essay                                                 |
 
 ## Run it
 
