@@ -75,9 +75,9 @@ One photograph from each of nine of the journal's subjects: mountains, forest, c
 
 LeaveNothing is where the full collection lives: the whole archive, filterable by subject, alongside essays about Philippine forests, coasts, wildlife, and the people looking after them.
 
-The journal runs on the same photographs on this page and then some, plus writing that the portfolio has no room for. It is built with Astro and TypeScript: content collections with a validated schema, responsive WebP through Sharp, an RSS feed, a sitemap, and a GitHub Actions deploy.
+The journal uses the same photographs as this page, along with the rest of the archive and writing the portfolio has no room for. It is built with Astro and TypeScript: content collections with a validated schema, responsive WebP through Sharp, an RSS feed, a sitemap, and a GitHub Actions deploy.
 
-The journal links back here from its footer. The journal is the photo and essay home; the portfolio is the work.
+The journal links back here from its footer. It is the photo and essay home; the portfolio is the work.
 
 **Open the journal**
 

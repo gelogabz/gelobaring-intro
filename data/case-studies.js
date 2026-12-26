@@ -110,7 +110,7 @@ window.PAGES["case-studies"] = {
                     <div class="measure">
                         <p class="lede">
                             The knowledge that runs a business is usually
-                            real, load-bearing, and scattered across six
+                            load-bearing and scattered across six
                             documentation sites, three internal docs, and one
                             person who happens to know. I have spent eleven
                             years making that knowledge legible, teachable,
@@ -203,7 +203,7 @@ window.PAGES["case-studies"] = {
                         mediums, one method: find where the truth
                         lives, decide what a reader needs, make it usable, and
                         keep it current. What changes between projects is the
-                        format. The discipline does not.
+                        format, not the discipline.
                     </p>
 
                     <ol class="flow" aria-label="The method: find the truth, decide what matters, make it usable, keep it current">
@@ -238,7 +238,7 @@ window.PAGES["case-studies"] = {
                             <p>
                                 Sources are watched, claims carry citations,
                                 and a review gate stands between a draft and a
-                                reader. Nothing ships on its own.
+                                reader, so nothing ships on its own.
                             </p>
                         </li>
                     </ol>
@@ -327,8 +327,8 @@ window.PAGES["case-studies"] = {
                             </li>
                             <li>
                                 <strong>Check the source.</strong> If a
-                                claim cannot be traced, it does not ship. It
-                                gets flagged and checked.
+                                claim cannot be traced, it does not ship until
+                                someone can trace it.
                             </li>
                         </ol>
                     </div>
@@ -1030,8 +1030,7 @@ window.PAGES["case-studies"] = {
                                             structural.</strong>
                                         Every module folder has a matching quiz
                                         folder, and a module without a quiz
-                                        fails review. No orphan modules or
-                                        quizzes.
+                                        fails review.
                                     </p>
                                     <p class="decision">
                                         <strong>Keep answers out of the quiz
@@ -1212,11 +1211,11 @@ window.PAGES["case-studies"] = {
                                     <h4>Decisions</h4>
                                     <p class="decision">
                                         <strong>Review the reasoning first.</strong>
-                                        Reviewing the reasoning report first
-                                        makes rejection cheap and turns the
-                                        alternatives list into a swap mechanism.
-                                        This was the most useful idea in the
-                                        system.
+                                        Rejecting a topic costs one read of its
+                                        reasoning report instead of a draft
+                                        rewrite, and the alternatives list
+                                        becomes a swap mechanism. This was the
+                                        most useful idea in the system.
                                     </p>
                                     <p class="decision">
                                         <strong>Define every handoff.</strong>
@@ -1285,7 +1284,7 @@ window.PAGES["case-studies"] = {
                                 A Japanese billing workspace and a dog-adoption platform.
                                 Server-rendered Laravel with Blade, a relational schema, PHP enums
                                 for every state, money handled as integers, and a test suite on
-                                each. No single-page app.
+                                each.
                             </p>
                             <p class="case-meta">
                                 <span>Sole developer (2026 rebuilds)</span>
@@ -1378,7 +1377,7 @@ window.PAGES["case-studies"] = {
                                         easier to test and to hand over.
                                     </p>
                                     <p class="decision">
-                                        <strong>Money is an integer.</strong> Yen, in integers, with
+                                        <strong>Money is an integer.</strong> All amounts are yen, with
                                         tax computed server-side in one service class and mirrored
                                         in the form, so the live preview never disagrees with the
                                         saved record.
@@ -2315,9 +2314,8 @@ window.PAGES["case-studies"] = {
                         framework, no bundler, no server. The Laravel
                         applications and the Python assistant take the other
                         path: a real runtime, a schema, and tests. Same
-                        instinct either way: solve the problem in the smallest
-                        surface that works, and derive state from one
-                        source.
+                        instinct either way: pick the smallest tool that does
+                        the job, and derive state from one source.
                     </p>
 
                     <div class="case-grid mt-5">
@@ -2606,10 +2604,8 @@ Rules:
                     </div>
 
                     <p class="small muted mt-2 measure-wide">
-                        Seven samples, one habit: keep the logic in the smallest
-                        surface that works and derive state from one
-                        source. The comparison table is generated from the alias
-                        graph at runtime; the adoption cascade runs in one
+                        The comparison table is generated from the alias graph
+                        at runtime; the adoption cascade runs in one
                         transaction; the assistant answers only from what it
                         retrieved.
                     </p>
@@ -2623,8 +2619,9 @@ Rules:
                     <h2>What the repositories show.</h2>
                     <p class="lede mt-2">
                         Every figure on this page traces to a repository or a
-                        document. Grouped here by what produced it, with the
-                        source for each. A tilde (~) marks an approximation.
+                        document. They are grouped here by what produced it,
+                        with the source for each. A tilde (~) marks an
+                        approximation.
                     </p>
 
                     <div class="table-wrap" tabindex="0" role="region" aria-labelledby="evidence-caption">
@@ -2842,8 +2839,7 @@ Rules:
                                 would have been clearer (All and Tracker produce
                                 the same order), 28 drafted topic objects were left
                                 orphaned, and dark-mode print did not reset the
-                                colors. Those are prototype costs, listed here
-                                on purpose.
+                                colors.
                             </li>
                             <li>
                                 <strong>Documentation drifted.</strong> A few

@@ -42,7 +42,7 @@ Seven cases, current and earlier work, training, and the evidence behind them.
 
 ## 01 · Complex work, badly documented.
 
-The knowledge that runs a business is usually real, load-bearing, and scattered across six documentation sites, three internal docs, and one person who happens to know. I have spent eleven years making that knowledge legible, teachable, and current.
+The knowledge that runs a business is usually load-bearing and scattered across six documentation sites, three internal docs, and one person who happens to know. I have spent eleven years making that knowledge legible, teachable, and current.
 
 The clearest example is cloud marketplaces. They are where software companies list, price, and sell through AWS, Microsoft, Google, Snowflake, and Oracle, and the rules are contractual, regional, and different on every platform. A sales team has to answer *“can this customer pay from their committed cloud spend?”* or *“who authorizes a channel resale in EMEA?”* and the same concept is called a **CPPO** on AWS, an **MPO** on Azure, and an **MCPO** on Google. Searching any of those acronyms returns marketing pages, not definitions.
 
@@ -58,12 +58,12 @@ That is one instance of a pattern I keep meeting: a help center organized around
 
 ## 02 · How the work fits together.
 
-A glossary, a help center, a curriculum, two Laravel applications, a 3D map of my hometown. Different mediums, one method: find where the truth lives, decide what a reader needs, make it usable, and keep it current. What changes between projects is the format. The discipline does not.
+A glossary, a help center, a curriculum, two Laravel applications, a 3D map of my hometown. Different mediums, one method: find where the truth lives, decide what a reader needs, make it usable, and keep it current. What changes between projects is the format, not the discipline.
 
 1. **Find the truth** — Every project starts from the source that decides things: the platform contracts behind a marketplace term, the tickets behind a help center, the official blueprint behind a course, the real street network behind a map.
 2. **Decide what matters** — Knowing a thing and publishing it are different calls. Candidates get scored, most of them are cut, and the reason is written down.
 3. **Make it usable** — The reader ends up with one place where the vocabulary, the mechanics, and the next action live together: a search, a path, a walkthrough, a working form, or a map.
-4. **Keep it current** — Sources are watched, claims carry citations, and a review gate stands between a draft and a reader. Nothing ships on its own.
+4. **Keep it current** — Sources are watched, claims carry citations, and a review gate stands between a draft and a reader, so nothing ships on its own.
 
 ### Where it shows up
 
@@ -79,7 +79,7 @@ Four capabilities, and the work that proves each one.
 1. **Start with the decision.** Write down what the reader needs to do differently before choosing a format or a tool.
 2. **Ship something reviewable.** Deliver in phases a collaborator can inspect, so progress never waits on one big reveal.
 3. **Record the trade-off.** Every choice gets its rationale and the alternative I rejected.
-4. **Check the source.** If a claim cannot be traced, it does not ship. It gets flagged and checked.
+4. **Check the source.** If a claim cannot be traced, it does not ship until someone can trace it.
 
 ## 03 · Seven projects, from a reference to a full-stack app.
 
@@ -253,7 +253,7 @@ New hires were expected to learn a contractual, regional, multi-platform product
 
 **Source map before prose.** The first artifact was a two-column source map. If a topic had no authoritative source, it was marked as a gap and left blank.
 
-**Make the pairing rule structural.** Every module folder has a matching quiz folder, and a module without a quiz fails review. No orphan modules or quizzes.
+**Make the pairing rule structural.** Every module folder has a matching quiz folder, and a module without a quiz fails review.
 
 **Keep answers out of the quiz files.** Week 1–2 keys live as SHA-256 hashes in a separate file, which states plainly that the hash only stops casual reading. It keeps plain-text answers out of the quiz source.
 
@@ -307,7 +307,7 @@ Research-heavy content has two failure modes: it is slow, or it is confidently w
 
 #### Decisions
 
-**Review the reasoning first.** Reviewing the reasoning report first makes rejection cheap and turns the alternatives list into a swap mechanism. This was the most useful idea in the system.
+**Review the reasoning first.** Rejecting a topic costs one read of its reasoning report instead of a draft rewrite, and the alternatives list becomes a swap mechanism. This was the most useful idea in the system.
 
 **Define every handoff.** Every handoff has a JSON schema, a confidence level, and a defined failure mode. “Never output `unchanged` if the hash comparison was skipped” is the kind of rule that prevents silent corruption.
 
@@ -331,7 +331,7 @@ This was a designed and piloted operating model. Nothing ran automatically: agen
 
 ### Two Laravel applications, built end to end.
 
-A Japanese billing workspace and a dog-adoption platform. Server-rendered Laravel with Blade, a relational schema, PHP enums for every state, money handled as integers, and a test suite on each. No single-page app.
+A Japanese billing workspace and a dog-adoption platform. Server-rendered Laravel with Blade, a relational schema, PHP enums for every state, money handled as integers, and a test suite on each.
 
 Sole developer (2026 rebuilds) · 2026
 
@@ -358,7 +358,7 @@ The rest of this site shows front ends. The harder half of the work lives behind
 
 **Server-rendered pages.** Blade and Tailwind, with Alpine only where a form needed live arithmetic. Two apps with no shared client state did not need a JavaScript framework, and the simpler stack is easier to test and to hand over.
 
-**Money is an integer.** Yen, in integers, with tax computed server-side in one service class and mirrored in the form, so the live preview never disagrees with the saved record.
+**Money is an integer.** All amounts are yen, with tax computed server-side in one service class and mirrored in the form, so the live preview never disagrees with the saved record.
 
 **Approving one applicant closes the rest.** The cascade runs in a transaction: one approval marks the dog adopted and closes every other pending application for it, so two fosters can never promise the same dog twice.
 
@@ -696,7 +696,7 @@ Two years of engineering coursework.
 
 ## 07 · How the work is built.
 
-The reference and briefing sites are static: no framework, no bundler, no server. The Laravel applications and the Python assistant take the other path: a real runtime, a schema, and tests. Same instinct either way: solve the problem in the smallest surface that works, and derive state from one source.
+The reference and briefing sites are static: no framework, no bundler, no server. The Laravel applications and the Python assistant take the other path: a real runtime, a schema, and tests. Same instinct either way: pick the smallest tool that does the job, and derive state from one source.
 
 ### Derive, don’t duplicate
 
@@ -897,13 +897,13 @@ def build_user_prompt(question, passages):
     )
 ```
 
-Seven samples, one habit: keep the logic in the smallest surface that works and derive state from one source. The comparison table is generated from the alias graph at runtime; the adoption cascade runs in one transaction; the assistant answers only from what it retrieved.
+The comparison table is generated from the alias graph at runtime; the adoption cascade runs in one transaction; the assistant answers only from what it retrieved.
 
 [Back to the case studies ↑](#work)
 
 ## 08 · What the repositories show.
 
-Every figure on this page traces to a repository or a document. Grouped here by what produced it, with the source for each. A tilde (~) marks an approximation.
+Every figure on this page traces to a repository or a document. They are grouped here by what produced it, with the source for each. A tilde (~) marks an approximation.
 
 **Measured output, by project**
 
@@ -942,7 +942,7 @@ These are the gaps I would fix first and the things a reviewer should not assume
 - **The reference loads all of its data up front.** `terms.js` is ~795 KB and `whats-new.js` is ~842 KB. Both load before first paint on their pages, with no code-splitting or prerender. It is optimized for authoring speed, at the cost of first-load performance.
 - **I did not measure impact.** There is no usage analytics, completion data, or before/after count of repeat questions. The evidence is qualitative: the reference was embedded in the enablement flow, requests came through the glossary, and defects were reported and fixed. If I rebuilt it, I would instrument zero-result searches, term-detail views, path completion, and repeat-question volume from day one.
 - **The AI pipeline was a pilot.** Agents ran as prompted sessions. There was no orchestration code or evaluation harness, and no output reached publication without a human gate.
-- **The briefing prototype still has rough edges.** The persona control reorders cards where filtering would have been clearer (All and Tracker produce the same order), 28 drafted topic objects were left orphaned, and dark-mode print did not reset the colors. Those are prototype costs, listed here on purpose.
+- **The briefing prototype still has rough edges.** The persona control reorders cards where filtering would have been clearer (All and Tracker produce the same order), 28 drafted topic objects were left orphaned, and dark-mode print did not reset the colors.
 - **Documentation drifted.** A few counts and claims in the docs fell behind the code. That is a real maintenance cost of writing ~15,000 lines of process documentation.
 - **Some accessibility work is incomplete.** No reduced-motion support in one product, incomplete focus management in two modals, and contrast claims that were partly aspirational.
 - **The evergreen guide was structured but never populated.** 23 sections defined with verification semantics; zero sections verified before the project ended.
