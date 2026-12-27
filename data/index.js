@@ -43,7 +43,7 @@ window.PAGES.index = {
           value: "11",
           label: "Years in support, knowledge, and web",
         },
-        { value: "7", label: "Projects with case studies" },
+        { value: "8", label: "Projects with case studies" },
         { value: "6", label: "Client sites shipped" },
         { value: "507", label: "Reference terms" },
       ],
@@ -59,7 +59,7 @@ window.PAGES.index = {
       id: "highlights",
       num: "01",
       title: "Projects from eleven years of knowledge and web work.",
-      lede: "Seven projects have full case studies. The rest are summarized here, with more detail on the case studies page.",
+      lede: "Eight projects have full case studies. The rest are summarized here, with more detail on the case studies page.",
       type: "highlights",
       items: [
         {
@@ -142,19 +142,6 @@ window.PAGES.index = {
           },
         },
         {
-          meta: ["Self-directed", "Course"],
-          title: "AWS exam prep course",
-          body: "23 lessons across four exam domains, weighted to the official blueprint, with a 40-entry corrections register and a service audit.",
-          pills: [
-            { label: "Instructional design", accent: true },
-            { label: "AWS" },
-          ],
-          link: {
-            href: "case-studies.html#current",
-            label: "Read more",
-          },
-        },
-        {
           meta: ["2026", "Case study"],
           title: "AI content operations",
           body: "Seven agent specs and a two-gate review model for research-heavy content, piloted with a human in the loop.",
@@ -178,6 +165,20 @@ window.PAGES.index = {
           ],
           link: {
             href: "case-studies.html#case-g",
+            label: "Read the case",
+          },
+        },
+        {
+          meta: ["2026", "Case study"],
+          title: "Learning libraries",
+          body: "A generator and two standalone libraries, BetterGov and daily.dev, that turn a source snapshot into 20 published topics: a lesson, a custom learning path, a five-question quiz, a local glossary, and chat that cites its sources. Independent fan projects, unaffiliated with either source.",
+          pills: [
+            { label: "Instructional design", accent: true },
+            { label: "Python" },
+            { label: "Retrieval" },
+          ],
+          link: {
+            href: "case-studies.html#case-h",
             label: "Read the case",
           },
         },

@@ -374,8 +374,8 @@ test("case-study clips play in view, pause on request, and pause off screen", as
   const clips = page.locator("[data-case-video]");
   assert.equal(
     await clips.count(),
-    7,
-    "a clip on each of cases A–E and G, plus the Asteroids card",
+    8,
+    "a clip on each of cases A–E, G, and H, plus the Asteroids card",
   );
 
   const first = clips.first();

@@ -38,13 +38,13 @@ I am not CKM, MCKM, ITIL 4, KCS, or APQC certified. Formal certification is the 
 
 **Five frameworks, in one view**
 
-| Framework          | What it is                                                                             | Strongest evidence                                            | Match                                        |
-| ------------------ | -------------------------------------------------------------------------------------- | ------------------------------------------------------------- | -------------------------------------------- |
-| ISO 30401:2018     | The international management-system standard for KM, built like ISO 9001.              | Documented information, operations, improvement.              | Strong on systems; no executive mandate.     |
-| CKM / MCKM         | KM Institute credentials for strategy, design, and implementation.                     | Taxonomy, capture methods, solo delivery.                     | Strong on practice; no credential.           |
-| ITIL 4 KM practice | KM treated as a formal practice inside service management.                             | Tooling transitions, structuring, editorial standards.        | Strong on tooling; culture change partial.   |
-| KCS                | A support methodology: capture in the solve loop, improve in the evolve loop.          | Case-driven capture, review gates, guideline-backed adoption. | Strongest match.                             |
-| APQC KM framework  | Four levers (strategy, process, content & IT, people & culture) plus a maturity model. | Content & IT, process.                                        | Strong on content; people & culture partial. |
+| Framework | What it is | Strongest evidence | Match |
+| --- | --- | --- | --- |
+| ISO 30401:2018 | The international management-system standard for KM, built like ISO 9001. | Documented information, operations, improvement. | Strong on systems; no executive mandate. |
+| CKM / MCKM | KM Institute credentials for strategy, design, and implementation. | Taxonomy, capture methods, solo delivery. | Strong on practice; no credential. |
+| ITIL 4 KM practice | KM treated as a formal practice inside service management. | Tooling transitions, structuring, editorial standards. | Strong on tooling; culture change partial. |
+| KCS | A support methodology: capture in the solve loop, improve in the evolve loop. | Case-driven capture, review gates, guideline-backed adoption. | Strongest match. |
+| APQC KM framework | Four levers (strategy, process, content & IT, people & culture) plus a maturity model. | Content & IT, process. | Strong on content; people & culture partial. |
 
 Match means evidence on this site. It is not a score. Where a row says partial, section 07 explains why.
 
@@ -54,14 +54,14 @@ The first global management-system standard for knowledge management, structured
 
 **ISO 30401 areas against the work**
 
-| Area                   | What the standard asks for                                                                           | What I have done                                                                                                                                                                                                                                                                           |
-| ---------------------- | ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Context and scope      | Understand the organization's knowledge needs and what falls in or out of scope.                     | Built KM from zero at two companies with no prior program, which meant defining the scope both times. [Career →](https://gelogabz.github.io/gelobaring-intro/index.html#career)                                                                                                            |
-| Planning               | Identify knowledge risks: tribal knowledge, single points of failure, content that cannot be traced. | Diagnosed AI hallucinations down to their structural cause before patching individual answers. [AI content operations →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-d)                                                                                             |
-| Support                | Defined, governed, version-controlled documented information.                                        | A 507-term reference with source attribution and cross-links, built to a written schema. [Reference platform →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-a)                                                                                                      |
-| Operation              | Knowledge creation, capture, sharing, and application embedded in real workflows.                    | A two-gate AI content pipeline and a 13-module onboarding curriculum, both running as documented systems. [Pipeline →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-d) [Curriculum →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-curriculum) |
-| Performance evaluation | Measuring whether knowledge management is working.                                                   | Monitored article usage and performance data in an earlier regional support role and used it to prioritize revisions. [Career →](https://gelogabz.github.io/gelobaring-intro/index.html#career)                                                                                            |
-| Improvement            | Continual, evidence-based refinement.                                                                | Restructured a bot's source layer after catching a hallucination; fixing the bad answer alone would have left the cause in place. [Pipeline →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-d)                                                                       |
+| Area | What the standard asks for | What I have done |
+| --- | --- | --- |
+| Context and scope | Understand the organization's knowledge needs and what falls in or out of scope. | Built KM from zero at two companies with no prior program, which meant defining the scope both times. [Career →](https://gelogabz.github.io/gelobaring-intro/index.html#career) |
+| Planning | Identify knowledge risks: tribal knowledge, single points of failure, content that cannot be traced. | Diagnosed AI hallucinations down to their structural cause before patching individual answers. [AI content operations →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-d) |
+| Support | Defined, governed, version-controlled documented information. | A 507-term reference with source attribution and cross-links, built to a written schema. [Reference platform →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-a) |
+| Operation | Knowledge creation, capture, sharing, and application embedded in real workflows. | A two-gate AI content pipeline and a 13-module onboarding curriculum, both running as documented systems. [Pipeline →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-d) [Curriculum →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-curriculum) |
+| Performance evaluation | Measuring whether knowledge management is working. | Monitored article usage and performance data in an earlier regional support role and used it to prioritize revisions. [Career →](https://gelogabz.github.io/gelobaring-intro/index.html#career) |
+| Improvement | Continual, evidence-based refinement. | Restructured a bot's source layer after catching a hallucination; fixing the bad answer alone would have left the cause in place. [Pipeline →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-d) |
 
 ## 03 · CKM and MCKM: strategy and design work.
 
@@ -69,13 +69,13 @@ CKM is the KM Institute's flagship certification; MCKM is its master tier, which
 
 **CKM and MCKM coverage against the work**
 
-| What it covers                        | What I have done                                                                                                                                                                                                    |
-| ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| KM strategy design                    | Defined KM scope and approach from scratch at two companies with no prior program. [Career →](https://gelogabz.github.io/gelobaring-intro/index.html#career)                                                        |
-| Knowledge capture and transfer        | Source-mapped every lesson in a 13-module curriculum before writing it, so each claim traces to a source. [Curriculum →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-curriculum)             |
-| Taxonomy and information architecture | Built a 507-term reference with a taxonomy, aliases, and 1,477 cross-links. [Reference platform →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-a)                                            |
-| Agile, iterative implementation       | Built and revised the AI content pipeline across production runs, changing the process when a review gate caught a real failure. [Pipeline →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-d) |
-| Leading KM implementation (MCKM)      | Led and delivered full KM builds solo, end to end. Close to the MCKM leadership bar in substance, short of it in credential and in leading a team through the work. [Limits →](#limits)                             |
+| What it covers | What I have done |
+| --- | --- |
+| KM strategy design | Defined KM scope and approach from scratch at two companies with no prior program. [Career →](https://gelogabz.github.io/gelobaring-intro/index.html#career) |
+| Knowledge capture and transfer | Source-mapped every lesson in a 13-module curriculum before writing it, so each claim traces to a source. [Curriculum →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-curriculum) |
+| Taxonomy and information architecture | Built a 507-term reference with a taxonomy, aliases, and 1,477 cross-links. [Reference platform →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-a) |
+| Agile, iterative implementation | Built and revised the AI content pipeline across production runs, changing the process when a review gate caught a real failure. [Pipeline →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-d) |
+| Leading KM implementation (MCKM) | Led and delivered full KM builds solo, end to end. Close to the MCKM leadership bar in substance, short of it in credential and in leading a team through the work. [Limits →](#limits) |
 
 ## 04 · ITIL 4: knowledge as a practice.
 
@@ -83,11 +83,11 @@ ITIL 4 treats knowledge management as a formal practice inside service managemen
 
 **ITIL 4 KM activities against the work**
 
-| Activity                                 | What I have done                                                                                                                                                                                                                                                                              |
-| ---------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| KM strategy and policy                   | Set documentation standards and editorial quality bars from scratch at more than one company. [Help-center migration →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-f) [Reference platform →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-a)    |
+| Activity | What I have done |
+| --- | --- |
+| KM strategy and policy | Set documentation standards and editorial quality bars from scratch at more than one company. [Help-center migration →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-f) [Reference platform →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-a) |
 | Knowledge identification and structuring | Reference taxonomy, source-mapped curriculum modules, and a schema that rejects malformed entries. [Reference platform →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-a) [Curriculum →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-curriculum) |
-| Tooling for knowledge flow               | Zendesk Knowledge, Salesforce Knowledge, Intercom, Pylon, and AI-assisted tooling, including a full help center migration from Salesforce Knowledge to Intercom. [Help center migration →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-f)                              |
+| Tooling for knowledge flow | Zendesk Knowledge, Salesforce Knowledge, Intercom, Pylon, and AI-assisted tooling, including a full help center migration from Salesforce Knowledge to Intercom. [Help center migration →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-f) |
 
 ## 05 · KCS: the closest match.
 
@@ -95,12 +95,12 @@ KCS is built for support organizations: capture knowledge while solving real cas
 
 **KCS concepts against the work**
 
-| Concept                  | What I have done                                                                                                                                                                                             |
-| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Capture from real cases  | Content and fixes came out of real support patterns. [Example below →](#kcs-example)                                                                                                                         |
-| Structure for reuse      | A 507-term platform, cross-linked and sourced, so one answer does not have to be re-derived for every question. [Reference platform →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-a) |
-| Evolve loop              | Tracked article usage and performance data to decide what to revise. [Career →](https://gelogabz.github.io/gelobaring-intro/index.html#career)                                                               |
-| Review before publishing | A two-gate review process (reasoning check, then source verification) before anything reaches a reader. [Pipeline →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-d)                   |
+| Concept | What I have done |
+| --- | --- |
+| Capture from real cases | Content and fixes came out of real support patterns. [Example below →](#kcs-example) |
+| Structure for reuse | A 507-term platform, cross-linked and sourced, so one answer does not have to be re-derived for every question. [Reference platform →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-a) |
+| Evolve loop | Tracked article usage and performance data to decide what to revise. [Career →](https://gelogabz.github.io/gelobaring-intro/index.html#career) |
+| Review before publishing | A two-gate review process (reasoning check, then source verification) before anything reaches a reader. [Pipeline →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-d) |
 
 ### The clearest example: a knowledge base built from zero.
 
@@ -116,12 +116,12 @@ APQC frames KM as four levers (strategy, process, content and IT, and people and
 
 **APQC levers against the work**
 
-| Lever              | What I have done                                                                                                                                                                                                                                                                               |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Strategy           | Defined the KM approach and scope from zero at two companies. [Career →](https://gelogabz.github.io/gelobaring-intro/index.html#career)                                                                                                                                                        |
-| Process            | Editorial review, standardized templates, and a two-gate AI content review. [Pipeline →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-d)                                                                                                                                 |
-| Content and IT     | Built the systems (reference platform, AI pipeline, custom GPT) as well as operating tools someone else chose. [Reference platform →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-a) [Pipeline →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-d) |
-| People and culture | Partial. The Zendesk knowledge base became part of Customer Experience quality guidelines, which drove adoption through process. [See the example →](#kcs-example)                                                                                                                             |
+| Lever | What I have done |
+| --- | --- |
+| Strategy | Defined the KM approach and scope from zero at two companies. [Career →](https://gelogabz.github.io/gelobaring-intro/index.html#career) |
+| Process | Editorial review, standardized templates, and a two-gate AI content review. [Pipeline →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-d) |
+| Content and IT | Built the systems (reference platform, AI pipeline, custom GPT) as well as operating tools someone else chose. [Reference platform →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-a) [Pipeline →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-d) |
+| People and culture | Partial. The Zendesk knowledge base became part of Customer Experience quality guidelines, which drove adoption through process. [See the example →](#kcs-example) |
 
 ## 07 · Limits, stated plainly.
 

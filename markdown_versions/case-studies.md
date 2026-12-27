@@ -1,6 +1,6 @@
 <!-- Generated from https://gelogabz.github.io/gelobaring-intro/case-studies.html by tools/build-markdown.mjs. Do not edit by hand: run `npm run markdown` after any content change. -->
 
-_Seven case studies, current and earlier work, training, engineering, evidence, and limits._
+_Eight case studies, current and earlier work, training, engineering, evidence, and limits._
 
 _The AGB Gazette · Case Studies Edition · <https://gelogabz.github.io/gelobaring-intro/case-studies.html>_
 
@@ -8,7 +8,7 @@ _The AGB Gazette · Case Studies Edition · <https://gelogabz.github.io/gelobari
 
 # The work in detail.
 
-Seven projects, from a knowledge-system reference to two full-stack applications and a grounded AI assistant. Each case covers the problem, what I built, the decisions behind it, and the limits of the evidence.
+Eight projects, from a knowledge-system reference to two full-stack applications, a grounded assistant, and two source-grounded learning libraries. Each case covers the problem, what I built, the decisions behind it, and the limits of the evidence.
 
 Every number on this page is one I can point at. Where a figure comes from a prototype and not from production use, the case says so. Anything I could not verify stayed off the page, and the Limits section collects what the work does not prove.
 
@@ -34,7 +34,7 @@ By Gelo Baring · Philippines · UTC+8 · 2015–2026
 
 **Scope**
 
-Seven cases, current and earlier work, training, and the evidence behind them.
+Eight cases, current and earlier work, training, and the evidence behind them.
 
 [Back to the portfolio →](https://gelogabz.github.io/gelobaring-intro/index.html)
 
@@ -44,17 +44,17 @@ Seven cases, current and earlier work, training, and the evidence behind them.
 
 The knowledge that runs a business is usually load-bearing and scattered across six documentation sites, three internal docs, and one person who happens to know. I have spent eleven years making that knowledge legible, teachable, and current.
 
-The clearest example is cloud marketplaces. They are where software companies list, price, and sell through AWS, Microsoft, Google, Snowflake, and Oracle, and the rules are contractual, regional, and different on every platform. A sales team has to answer _“can this customer pay from their committed cloud spend?”_ or _“who authorizes a channel resale in EMEA?”_ and the same concept is called a **CPPO** on AWS, an **MPO** on Azure, and an **MCPO** on Google. Searching any of those acronyms returns marketing pages, not definitions.
+The clearest example is cloud marketplaces. They are where software companies list, price, and sell through AWS, Microsoft, Google, Snowflake, and Oracle, and the rules are contractual, regional, and different on every platform. A sales team has to answer *“can this customer pay from their committed cloud spend?”* or *“who authorizes a channel resale in EMEA?”* and the same concept is called a **CPPO** on AWS, an **MPO** on Azure, and an **MCPO** on Google. Searching any of those acronyms returns marketing pages, not definitions.
 
 **One concept, five vocabularies**
 
-| Concept                  | AWS                                  | Microsoft                      | Google Cloud                             |
-| ------------------------ | ------------------------------------ | ------------------------------ | ---------------------------------------- |
+| Concept | AWS | Microsoft | Google Cloud |
+| --- | --- | --- | --- |
 | **Channel resale offer** | Channel Partner Private Offer (CPPO) | Multiparty Private Offer (MPO) | Marketplace Channel Private Offer (MCPO) |
-| **Contract of record**   | Agreement                            | Entitlement                    | Subscription                             |
-| **Committed spend**      | Enterprise Discount Program (EDP)    | MACC                           | Committed Use Discount                   |
+| **Contract of record** | Agreement | Entitlement | Subscription |
+| **Committed spend** | Enterprise Discount Program (EDP) | MACC | Committed Use Discount |
 
-That is one instance of a pattern I keep meeting: a help center organized around the ticketing queue, a curriculum that does not exist, an internal tool nobody maintains. The fix is never more documentation. It is _one place_ where the vocabulary, the mechanics, and the next action live together and stay current.
+That is one instance of a pattern I keep meeting: a help center organized around the ticketing queue, a curriculum that does not exist, an internal tool nobody maintains. The fix is never more documentation. It is *one place* where the vocabulary, the mechanics, and the next action live together and stay current.
 
 ## 02 · How the work fits together.
 
@@ -81,21 +81,22 @@ Four capabilities, and the work that proves each one.
 3. **Record the trade-off.** Every choice gets its rationale and the alternative I rejected.
 4. **Check the source.** If a claim cannot be traced, it does not ship until someone can trace it.
 
-## 03 · Seven projects, from a reference to a full-stack app.
+## 03 · Eight projects, from a reference to a full-stack app.
 
-Four are the 2026 knowledge system: a reference, a briefing, a curriculum, and an AI content model. Three more show the rest of the range: a help center moved between platforms, two Laravel applications built end to end, and a grounded assistant that answers only from its sources.
+Four are the 2026 knowledge system: a reference, a briefing, a curriculum, and an AI content model. Three more show the rest of the range: a help center moved between platforms, two Laravel applications built end to end, and a grounded assistant that answers only from its sources. The last turns the same machinery on learning: a generator and two source-grounded libraries that turn a snapshot into lessons, paths, quizzes, a glossary, and cited chat.
 
-**The seven cases at a glance**
+**The eight cases at a glance**
 
-| Case                                   | What it is                                                                                                         | Skills                              | Span           |
-| -------------------------------------- | ------------------------------------------------------------------------------------------------------------------ | ----------------------------------- | -------------- |
-| [A · Reference platform](#case-a)      | A 507-term marketplace glossary with learning paths, guided walkthroughs, and a cross-platform comparison map.     | Knowledge architecture · Vanilla JS | Mar – Oct 2026 |
-| [B · Monthly briefing](#case-b)        | Five editions comparing AWS, Microsoft, Google, and Snowflake on the same themes, with a source under every claim. | Editorial · Data rendering          | May 2026       |
-| [C · Onboarding curriculum](#case-c)   | A seven-week path from marketplace concepts to co-sell judgment, assessed at every module.                         | Instructional design · Assessment   | Aug – Sep 2026 |
-| [D · AI content model](#case-d)        | Seven agent specs and a two-gate review model for research-heavy content, piloted with a human in the loop.        | AI operations · Review gates        | May – Jun 2026 |
-| [E · Full-stack applications](#case-e) | Two Laravel applications built end to end: a Japanese billing workspace and a dog-adoption platform.               | Laravel · PHP · Testing             | 2026           |
-| [F · Help-center migration](#case-f)   | A live support knowledge base moved from Salesforce Knowledge to Intercom, every article rewritten.                | Migration · Content governance      | 2023 – 2025    |
-| [G · Grounded assistant](#case-g)      | An assistant that answers questions about a public services portal from retrieved pages only, citing every claim.  | Retrieval · Python · Citations      | 2026           |
+| Case | What it is | Skills | Span |
+| --- | --- | --- | --- |
+| [A · Reference platform](#case-a) | A 507-term marketplace glossary with learning paths, guided walkthroughs, and a cross-platform comparison map. | Knowledge architecture · Vanilla JS | Mar – Oct 2026 |
+| [B · Monthly briefing](#case-b) | Five editions comparing AWS, Microsoft, Google, and Snowflake on the same themes, with a source under every claim. | Editorial · Data rendering | May 2026 |
+| [C · Onboarding curriculum](#case-c) | A seven-week path from marketplace concepts to co-sell judgment, assessed at every module. | Instructional design · Assessment | Aug – Sep 2026 |
+| [D · AI content model](#case-d) | Seven agent specs and a two-gate review model for research-heavy content, piloted with a human in the loop. | AI operations · Review gates | May – Jun 2026 |
+| [E · Full-stack applications](#case-e) | Two Laravel applications built end to end: a Japanese billing workspace and a dog-adoption platform. | Laravel · PHP · Testing | 2026 |
+| [F · Help-center migration](#case-f) | A live support knowledge base moved from Salesforce Knowledge to Intercom, every article rewritten. | Migration · Content governance | 2023 – 2025 |
+| [G · Grounded assistant](#case-g) | An assistant that answers questions about a public services portal from retrieved pages only, citing every claim. | Retrieval · Python · Citations | 2026 |
+| [H · Learning libraries](#case-h) | A generator and two standalone libraries that turn a source snapshot into a lesson, a learning path, a quiz, a glossary, and cited chat. | Instructional design · Pipelines · Python | 2026 |
 
 **Case A · Reference platform**
 
@@ -111,11 +112,11 @@ Sole designer, engineer, editor · Mar – Oct 2026
 
 ![A ten-second loop of the glossary being searched and opened.](https://gelogabz.github.io/gelobaring-intro/assets/video/case-a-poster.webp)
 
-_**Search, in motion.** A typo with no hyphen (`privte offer`) finds no exact match, so the subsequence fallback runs and lands on **Private Offer — AWS** anyway ([code ↓](#code-snippets)). Ten-second loop, no sound._
+***Search, in motion.** A typo with no hyphen (`privte offer`) finds no exact match, so the subsequence fallback runs and lands on **Private Offer — AWS** anyway ([code ↓](#code-snippets)). Ten-second loop, no sound.*
 
 #### Problem
 
-New hires, sales engineers, and partner managers kept asking the same twenty questions. Existing docs described features; nobody described the _mechanics_: how money, contracts, and authorization move through a marketplace deal.
+New hires, sales engineers, and partner managers kept asking the same twenty questions. Existing docs described features; nobody described the *mechanics*: how money, contracts, and authorization move through a marketplace deal.
 
 #### What I built
 
@@ -129,7 +130,7 @@ New hires, sales engineers, and partner managers kept asking the same twenty que
 
 **No framework, no build.** Vanilla ES modules and one CSS file. A content site with no state to manage did not need a bundler, and the constraint kept deployment to a push to `main`.
 
-**One data layer, eight pages.** Terms, tags, paths, and walkthroughs live in plain JS modules. The comparison view is _derived_ from alias syntax with a union-find pass, so adding a term can improve three pages at once.
+**One data layer, eight pages.** Terms, tags, paths, and walkthroughs live in plain JS modules. The comparison view is *derived* from alias syntax with a union-find pass, so adding a term can improve three pages at once.
 
 **Do not guess.** Every term carries a source URL. If a claim had no authoritative source, it stayed out, even when a stakeholder asked for it twice.
 
@@ -149,15 +150,15 @@ A static, solo-built prototype. There is no server, auth, analytics pipeline, or
 
 ![Cross-platform comparison table with a concept column and one column per platform, showing equivalent product names or a dash where no equivalent exists.](https://gelogabz.github.io/gelobaring-intro/assets/02-compare.png)
 
-_**Comparison.** The same concept across seven platforms, with explicit gaps where platforms have no equivalent._
+***Comparison.** The same concept across seven platforms, with explicit gaps where platforms have no equivalent.*
 
 ![Learning paths hub with a role selector at the top and path cards showing difficulty, term count, estimated time, and prerequisite chips.](https://gelogabz.github.io/gelobaring-intro/assets/03-paths.png)
 
-_**Learning paths.** Role-based entry points, difficulty labels, and prerequisite hints. A curriculum with an order to it._
+***Learning paths.** Role-based entry points, difficulty labels, and prerequisite hints. A curriculum with an order to it.*
 
 ![What's New feed with platform and type filters, entries grouped by month, and a second column listing monitored documentation sources.](https://gelogabz.github.io/gelobaring-intro/assets/04-whats-new.png)
 
-_**What’s New.** A scheduled ingestion job normalizes 13 sources into one filterable feed, with a hard guard against overwriting the archive on a failed parse._
+***What’s New.** A scheduled ingestion job normalizes 13 sources into one filterable feed, with a hard guard against overwriting the archive on a failed parse.*
 
 **Case B · Publishing**
 
@@ -173,19 +174,19 @@ Publishing, topic discovery, frontend · 9 days to working prototype
 
 ![A ten-second loop of the briefing feed reordering when the reader changes.](https://gelogabz.github.io/gelobaring-intro/assets/video/case-b-poster.webp)
 
-_**The same feed, two readers.** Switching the reader from **All** to **Explorer** moves the deep-dive section above what's new. Same edition, same cards, different order. Ten-second loop, no sound._
+***The same feed, two readers.** Switching the reader from **All** to **Explorer** moves the deep-dive section above what's new. Same edition, same cards, different order. Ten-second loop, no sound.*
 
 ![Newsletter feed page with an edition title, persona filter pills, a What's New section of cards, a Deep Dive section, and quick links.](https://gelogabz.github.io/gelobaring-intro/assets/05-feed.png)
 
-_**Feed.** Discovery layer: edition summary, persona toggle, and cards grouped by “what changed” and “deep dive.”_
+***Feed.** Discovery layer: edition summary, persona toggle, and cards grouped by “what changed” and “deep dive.”*
 
 ![Edition page showing a full topic with a numbered heading, platform tags, an intro, and per-platform analysis sections with source links.](https://gelogabz.github.io/gelobaring-intro/assets/06-edition.png)
 
-_**Edition.** Reading layer: topic-first, with the same theme analyzed per hyperscaler and a source link under each claim._
+***Edition.** Reading layer: topic-first, with the same theme analyzed per hyperscaler and a source link under each claim.*
 
 #### Problem
 
-Marketplace rules change constantly: fee structures, co-sell eligibility, committed-spend rules. A weekly changelog was accurate and useless. It told people _what happened_ without telling them _whether to care_.
+Marketplace rules change constantly: fee structures, co-sell eligibility, committed-spend rules. A weekly changelog was accurate and useless. It told people *what happened* without telling them *whether to care*.
 
 #### What I built
 
@@ -231,11 +232,11 @@ Curriculum design, drafting, assessment, source mapping · Aug – Sep 2026
 
 ![A ten-second loop of the curriculum map and drafting process being drawn.](https://gelogabz.github.io/gelobaring-intro/assets/video/case-c-poster.webp)
 
-_**The map, drawn in order.** Seven weeks, then the eight steps each module is drafted through. Thirteen modules and thirteen quizzes, 146 questions between them. Ten-second loop, no sound._
+***The map, drawn in order.** Seven weeks, then the eight steps each module is drafted through. Thirteen modules and thirteen quizzes, 146 questions between them. Ten-second loop, no sound.*
 
 ![Curriculum map: six content weeks moving from marketplace concepts through integrations, CRM, co-sell, customer success, and BizOps case studies, followed by a graduation week and a skills-verification capstone. Weeks 1 to 4 are drafted; weeks 5 and 6 are mapped.](https://gelogabz.github.io/gelobaring-intro/assets/curriculum-map.svg)
 
-_**Curriculum map.** Six content weeks, a graduation week, and a capstone. Drafted modules are filled; mapped-only weeks are outlined._
+***Curriculum map.** Six content weeks, a graduation week, and a capstone. Drafted modules are filled; mapped-only weeks are outlined.*
 
 #### Problem
 
@@ -287,11 +288,11 @@ Discovery and orchestration; integrated two collaborators’ skill docs · May �
 
 ![A ten-second loop of a pipeline run report, an agent's reasoning, and the writing guide.](https://gelogabz.github.io/gelobaring-intro/assets/video/case-d-poster.webp)
 
-_**A run leaves a paper trail.** Six sources scanned, 72 entries fetched, five candidates kept, then every agent's reasoning is written down, because that is what the first gate reads. Ten-second loop, no sound._
+***A run leaves a paper trail.** Six sources scanned, 72 entries fetched, five candidates kept, then every agent's reasoning is written down, because that is what the first gate reads. Ten-second loop, no sound.*
 
 ![Pipeline diagram: sources feed a discovery agent, which writes a reasoning report. Gate 1 is a human review of the reasoning before a draft is opened. The draft then goes through Gate 2, which verifies claims and sources before publishing.](https://gelogabz.github.io/gelobaring-intro/assets/agent-gate.svg)
 
-_**Review gates.** The reasoning report is reviewed before the draft is opened; a rejected topic costs one read; a bad draft would have cost a rewrite._
+***Review gates.** The reasoning report is reviewed before the draft is opened; a rejected topic costs one read; a bad draft would have cost a rewrite.*
 
 #### Problem
 
@@ -301,7 +302,7 @@ Research-heavy content has two failure modes: it is slow, or it is confidently w
 
 - **Seven agent specs** (554 lines), each with a typed output schema, confidence field, and explicit failure behavior.
 - **Three skill documents**: topic discovery (198 lines), UX outline (263), and a writing guide (777) with six content types, worked examples, and persona reframings.
-- A **two-gate review model**: the reasoning report is reviewed _before_ the draft is opened, so a bad topic is rejected in one read.
+- A **two-gate review model**: the reasoning report is reviewed *before* the draft is opened, so a bad topic is rejected in one read.
 - An **anti-approximation rule** in the writing guide: if you cannot cite an exact number, you do not publish. You flag it `[VERIFY]`.
 - **Two documented pipeline runs** producing 3 drafts and 10 topics, including a verification pass that caught a bad CAGR figure, a press release from the wrong year, and two wrong product versions.
 
@@ -341,7 +342,7 @@ Sole developer (2026 rebuilds) · 2026
 
 ![A ten-second loop of the billing dashboard, an invoice's live tax total, and a foster's approval page.](https://gelogabz.github.io/gelobaring-intro/assets/video/case-e-poster.webp)
 
-_**Money that rounds the same way twice.** Raising a line item from 4 to 9 recomputes the invoice's tax (¥143,000 → ¥280,500) before the record is saved. Then a foster's approval page. Ten-second loop, no sound._
+***Money that rounds the same way twice.** Raising a line item from 4 to 9 recomputes the invoice's tax (¥143,000 → ¥280,500) before the record is saved. Then a foster's approval page. Ten-second loop, no sound.*
 
 #### Problem
 
@@ -379,19 +380,19 @@ Both are portfolio rebuilds, and neither has been deployed. SQLite is the defaul
 
 ![Billing dashboard with billed, collected, outstanding and overdue totals for the month, a twelve-month billing chart, an overdue queue, and an open estimate pipeline.](https://gelogabz.github.io/gelobaring-intro/assets/projects/billing-dashboard-1200.jpg)
 
-_**The billing workspace.** Billed, collected, outstanding, and overdue for the month, a twelve-month chart, and an overdue queue._
+***The billing workspace.** Billed, collected, outstanding, and overdue for the month, a twelve-month chart, and an overdue queue.*
 
 ![Invoice ledger with status and issue-month filters and a row per invoice showing client, number, amount, and status.](https://gelogabz.github.io/gelobaring-intro/assets/projects/billing-invoices-1200.jpg)
 
-_**Invoices.** Filter by status or issue month; mark paid; download the A4 PDF._
+***Invoices.** Filter by status or issue month; mark paid; download the A4 PDF.*
 
 ![Adoption search page with filters for sex, size, and color and a grid of dog cards.](https://gelogabz.github.io/gelobaring-intro/assets/projects/adoption-search-1200.jpg)
 
-_**Adoption search.** Filter by sex, size, color, or a text term; adopted and closed dogs drop out automatically._
+***Adoption search.** Filter by sex, size, color, or a text term; adopted and closed dogs drop out automatically.*
 
 ![A public dog profile showing breed, size, color, age, location, fee, the foster's profile, and other dogs from the same foster.](https://gelogabz.github.io/gelobaring-intro/assets/projects/adoption-detail-1200.jpg)
 
-_**A dog's profile.** The foster's details, the fee, and other dogs from the same foster._
+***A dog's profile.** The foster's details, the fee, and other dogs from the same foster.*
 
 **Case F · Knowledge management**
 
@@ -439,7 +440,7 @@ This was staff work inside a company, so the detail here is the public part: the
 
 ![The public help center home page: a search field over a headline asking how the team can help, a getting-started row, and category cards for products and guides.](https://gelogabz.github.io/gelobaring-intro/assets/projects/help-center-1200.jpg)
 
-_**The help center.** A search-first home page with getting-started paths and category cards, rebuilt on Intercom._
+***The help center.** A search-first home page with getting-started paths and category cards, rebuilt on Intercom.*
 
 **Case G · AI operations**
 
@@ -455,7 +456,7 @@ Sole developer · 2026
 
 ![A ten-second loop of Bayan taking a passport question and answering it with numbered citations.](https://gelogabz.github.io/gelobaring-intro/assets/video/case-g-poster.webp)
 
-_**Grounded, and cited.** A passport question is answered from a 1,134-document snapshot, every step carrying a numbered chip that links back to its source page. Ten-second loop, no sound._
+***Grounded, and cited.** A passport question is answered from a 1,134-document snapshot, every step carrying a numbered chip that links back to its source page. Ten-second loop, no sound.*
 
 #### Problem
 
@@ -492,11 +493,74 @@ Built out from a Boot.dev function-calling exercise into a standalone tool: guid
 
 ![The Bayan web interface answering a question, with the answer text and a numbered list of source pages below it.](https://gelogabz.github.io/gelobaring-intro/assets/projects/bayan-ui-1200.jpg)
 
-_**The web interface.** A question answered from retrieved pages, with numbered citations that link to the source._
+***The web interface.** A question answered from retrieved pages, with numbered citations that link to the source.*
 
 ![The same assistant on the command line: the question, the ranked passages with their retrieval scores, then the answer.](https://gelogabz.github.io/gelobaring-intro/assets/projects/bayan-cli-1200.jpg)
 
-_**The same engine on the command line.** The ranked passages and their scores, then the grounded answer._
+***The same engine on the command line.** The ranked passages and their scores, then the grounded answer.*
+
+**Case H · Learning libraries**
+
+### A pipeline that turns a source snapshot into a lesson, a path, and a quiz.
+
+A generator and two standalone libraries. Each takes a source snapshot — public-service guides for BetterGov, developer posts for daily.dev — and produces a Markdown lesson, a custom learning path, a five-question quiz, a local glossary, a static site, and a chat assistant that answers from the library's own pages. Nothing publishes until two review gates pass.
+
+Sole developer · 2026
+
+**Skills:** Python · Instructional design · Retrieval · Static site
+
+**What it shows** Pipeline and product design: knowledge management for the vault and citations, instructional design for objectives and practice, and review gates between a draft and a published library.
+
+**Fan project.** Both libraries are independent, unaffiliated builds from public source material. They are not affiliated with, endorsed by, or operated by BetterGov.ph or daily.dev. Details can change; the official source is always the guide.
+
+![A twelve-second loop of the library shelf, a BetterGov library page, a generated passport learning path, and a chat answer with numbered sources.](https://gelogabz.github.io/gelobaring-intro/assets/video/case-h-poster.webp)
+
+***Two libraries, one pipeline.** The shelf lists both libraries and their twenty published topics. The passport path is built from the source's own steps; the chat answers from retrieved passages and lists six numbered sources. Twelve-second loop, no sound.*
+
+#### Problem
+
+Source-grounded learning usually breaks in one of two places. Drafts drift into generic summaries that no longer match the source, or they quietly reuse a canned course with the source's own steps stripped out. Public-service guides and developer posts also change; a library built by hand goes stale. The other risk is publishing generated material unchecked. A wrong step in a passport guide or a permit checklist sends someone to the wrong office, and a lesson still needs objectives, practice, and feedback before it teaches anything.
+
+#### What I built
+
+- **Two standalone libraries.** BetterGov holds 10 published guides, 68 site pages, and 36 glossary concepts, built from a public-service snapshot of guides and directory records. daily.dev holds 10 published posts across web development and AI agents, 63 site pages, and 31 glossary concepts. Each library folder carries its own pipeline, snapshot, site builder, chat bot, and tests.
+- **Three products per topic.** A Markdown lesson with objectives, key concepts, a practice task, and sources; a custom learning path built from the source's own steps; and a five-question quiz — four single-choice, one ordering — with explanatory feedback and an objective behind each item.
+- **Two human gates.** Discovery writes a Gate 1 report. Approval generates drafts and a Gate 2 report whose checklist covers source metadata, objectives, practice, path structure, local glossary links, quiz mix, feedback, and parsing. Rejection stops the run and leaves the library unchanged.
+- **A local glossary and sourced chat.** Publishing rebuilds glossary pages for published concepts only and updates the bot index. Chat uses hand-written BM25 over the vault and published content, streams answers with a source list, and works with local Ollama or OpenRouter. Quiz pages stay out of the bot index.
+- **A generator for new libraries.** `main/generate.py --spec` stamps a standalone boilerplate into `libraries/<name>-library/`, writes the workspace config, adds a refresh script and workflow, and runs ingest. A sync check catches drift between the shared boilerplate files and the libraries.
+- **Tests for the whole flow.** 11 tests per library and 3 for the generator cover the two-gate flow, rejection paths, site build, glossary rebuild, chat config, and generating a new library from a sample spec.
+
+#### Decisions
+
+**Copy lives in config, not in code.** One shared template and one site script; `workspace.json` supplies the library labels — guides or posts, *How-to guide* or *Explainer*, *Key services and agencies* or *Key concepts* — so two different libraries run the same code without a fork.
+
+**Paths come from the source's own steps.** A learning path is generated per topic from the source's sections: numbered steps, a pause-and-check prompt after each step, preparation from the source, and an application task. No LMS import, and no reused course.
+
+**Ground the answer, then cite it.** Retrieval is hand-written BM25 over committed JSONL snapshots. The chat model only sees retrieved passages, and the reply lists its sources. Quiz pages are excluded so practice questions cannot leak into answers.
+
+**Two gates are cheaper than one retraction.** Gate 1 checks the topic and writing plan; Gate 2 checks the finished drafts against instructional criteria. Nothing reaches `content/` or `site/` until a person approves, and every run leaves its reports behind.
+
+#### Scope and limits
+
+Two proof-of-concept libraries, not a production service. Drafts are deterministic and extractive; a person chooses and approves each topic at both gates. The generator consumes a normalized `source.json`, while raw-source parsing stays in each library's ingest adapter. Snapshots are point-in-time, so live details still belong to the official source. There is no auth, database, admin UI, scheduler, or multi-tenant hosting, and impact was not measured; the evidence is the published sites, the run reports, and the tests.
+
+[See the full limits list ↓](#limits)
+
+#### At a glance
+
+- **Stack**: Python standard library, static HTML/CSS/JS
+- **Libraries**: BetterGov (10 guides) · daily.dev (10 posts)
+- **Published**: 20 topics · 131 site pages
+- **Products**: Lesson, learning path, 5-question quiz, glossary
+- **Tests**: 11 per library, 3 generator
+
+![A generated learning path for a Philippine passport, showing audience, persona, estimated time, grounded services and agencies, and the learning objectives above the first numbered step.](https://gelogabz.github.io/gelobaring-intro/assets/projects/km-pipeline-path-1200.jpg)
+
+***A path for a Philippine passport.** Audience, estimated time, the services and agencies the source names, and objectives before the first step.*
+
+![The library chat panel open over the passport learning path, showing an answer about passport requirements with six numbered sources listed below it.](https://gelogabz.github.io/gelobaring-intro/assets/projects/km-pipeline-chat-1200.jpg)
+
+***Ask the library.** The answer is built from retrieved passages; six numbered sources sit under it, linked to their source pages.*
 
 ## 04 · Current work.
 
@@ -558,7 +622,7 @@ A Markdown-to-HTML generator in plain Python. It reads a folder of Markdown, ren
 
 ![A ten-second loop of Deep Field being played: the ship firing, asteroids splitting, and the score climbing.](https://gelogabz.github.io/gelobaring-intro/assets/video/asteroids-poster.webp)
 
-_**Play, captured.** Waves that speed up, rocks that split into smaller and faster pieces. Ten-second loop, no sound._
+***Play, captured.** Waves that speed up, rocks that split into smaller and faster pieces. Ten-second loop, no sound.*
 
 **2026 · Boot.dev**
 
@@ -696,7 +760,7 @@ Two years of engineering coursework.
 
 ## 07 · How the work is built.
 
-The reference and briefing sites are static: no framework, no bundler, no server. The Laravel applications and the Python assistant take the other path: a real runtime, a schema, and tests. Same instinct either way: pick the smallest tool that does the job, and derive state from one source.
+The reference, briefing, and toolkit are static: no framework, no bundler, no server. The Laravel applications, the library pipeline, and the Python assistant take the other path: a runtime, a schema, and tests. Same instinct either way: pick the smallest tool that does the job, and derive state from one source.
 
 ### Derive, don’t duplicate
 
@@ -704,7 +768,7 @@ Terms, paths, and case content live in plain data modules; the applications keep
 
 ### Solve it in the smallest surface
 
-Exact substring search runs first; a subsequence scorer backs it up, so _“cppp”_ still finds _CPPO_ with no search index and no dependency. The assistant ranks its corpus with hand-written BM25 and no embeddings service. Both reach for the smallest tool that does the job.
+Exact substring search runs first; a subsequence scorer backs it up, so *“cppp”* still finds *CPPO* with no search index and no dependency. The assistant ranks its corpus with hand-written BM25 and no embeddings service. The toolkit's calculator and Markdown reader are written from scratch for the same reason. None of them needs a search index, an embeddings service, or a parser library.
 
 ### Accessibility is a constraint
 
@@ -712,19 +776,19 @@ Keyboard-operable cards, focus trapping in modals, `aria-live` regions for filte
 
 ### Make failure modes explicit
 
-The ingestion job aborts when a source parses to zero entries, leaving the archive untouched. The guard went in after a near-miss that would have deleted 1,607 records. The adoption cascade runs in one transaction, so two fosters cannot promise the same dog twice. An illegal state change fails as a type error before it can become a bad row.
+The ingestion job aborts when a source parses to zero entries, leaving the archive untouched. The guard went in after a near-miss that would have deleted 1,607 records. The adoption cascade runs in one transaction, so two fosters cannot promise the same dog twice. An illegal state change fails as a type error before it can become a bad row. The library pipeline publishes only after an explicit Gate 2 approval, and the toolkit registry rejects malformed tools before the page renders.
 
 ### Stack
 
 - **Static sites**: Browser ES modules, hand-written CSS, no build
 - **Applications**: Laravel 13, Blade, SQLite, Vite
-- **Assistant**: Python, standard-library HTTP
-- **Data**: JS modules + CSV mirrors; SQLite
+- **Python**: Standard library: library pipeline, BM25 chat
+- **Data**: JS modules + CSV mirrors; SQLite, JSONL vaults
 - **Automation**: Node scripts, GitHub Actions cron
-- **Tests**: PHPUnit, pytest, Playwright
+- **Tests**: PHPUnit, pytest, node:test, Playwright
 - **Hosting**: GitHub Pages
 
-_app/search.js — subsequence scoring vanilla JS, no dependencies_
+*app/search.js — subsequence scoring vanilla JS, no dependencies*
 
 ```
 // Subsequence fuzzy match — returns a score > 0 if all query chars appear
@@ -748,7 +812,7 @@ function fuzzyScore(text, query) {
 }
 ```
 
-_app/compare-data.js — alias-graph derivation union-find, no second mapping table_
+*app/compare-data.js — alias-graph derivation union-find, no second mapping table*
 
 ```
 // Union-find: each term starts in its own set; union() merges sets.
@@ -780,7 +844,7 @@ export const rows = Object.values(groups)
   .sort((a, b) => conceptLabel(a).localeCompare(conceptLabel(b)));
 ```
 
-_app/Enums/DogStatus.php — a dog's lifecycle Laravel · PHP 8.6 enums for typed state_
+*app/Enums/DogStatus.php — a dog's lifecycle Laravel · PHP 8.6 enums for typed state*
 
 ```
 // An illegal transition fails before it can become a row with a wrong status.
@@ -804,7 +868,7 @@ enum DogStatus: string
 }
 ```
 
-_app/Actions/ApproveApplication.php — one approval, one dog a transaction closes every rival application_
+*app/Actions/ApproveApplication.php — one approval, one dog a transaction closes every rival application*
 
 ```
 // Approve one application: the dog is claimed, and every other pending
@@ -824,7 +888,7 @@ public function handle(Application $application): void
 }
 ```
 
-_app/Services/BillingCalculator.php — tax, server-side yen as integers; the form mirrors the same maths_
+*app/Services/BillingCalculator.php — tax, server-side yen as integers; the form mirrors the same maths*
 
 ```
 // One place computes tax, so the live preview can never disagree with the
@@ -850,7 +914,7 @@ public static function totals(array $lines, TaxMode $taxMode, int $taxRate): arr
 }
 ```
 
-_retrieval.py — ranking without a dependency Python · hand-written BM25, no embeddings service_
+*retrieval.py — ranking without a dependency Python · hand-written BM25, no embeddings service*
 
 ```
 # BM25 scores each document against the query using term frequency,
@@ -872,7 +936,7 @@ class BM25Index:
         return score
 ```
 
-_prompts.py — answer only from context Python · citations, or an honest “I don't know”_
+*prompts.py — answer only from context Python · citations, or an honest “I don't know”*
 
 ```
 SYSTEM_PROMPT = """\
@@ -897,7 +961,113 @@ def build_user_prompt(question, passages):
     )
 ```
 
-The comparison table is generated from the alias graph at runtime; the adoption cascade runs in one transaction; the assistant answers only from what it retrieved.
+*pipeline/flow.py — Gate 2 and a staged site swap Python · rejected drafts leave the library unchanged*
+
+```
+# Gate 2 refuses any run that is not awaiting review.
+if run["status"] != "awaiting_products_review":
+    raise SystemExit(f"run {run['run_id']} is {run['status']}, not awaiting_products_review")
+
+if args.decision == "reject":
+    _append_history(run, "gate_2_products", "rejected", args.note or "Final products rejected by reviewer.")
+    run["status"] = "products_rejected"
+    write_json(run_dir / "run.json", run)
+    print("site/bot   unchanged — nothing published")
+    return
+
+pages, vault_units, published_runs = publish_run(run_dir, run)
+run["status"] = "published"
+
+# Inside publish_run: build into .site-next, then swap it in whole.
+next_site = POC_ROOT / ".site-next"
+if next_site.exists():
+    shutil.rmtree(next_site)
+try:
+    pages = sitegen_build.build_site(
+        content_dir=CONTENT_DIR,
+        output_dir=next_site,
+        base_path="/",
+        site_title=workspace.get("site_title", "KM AI Pipeline — Library"),
+    )
+    if SITE_DIR.exists():
+        shutil.rmtree(SITE_DIR)
+    next_site.rename(SITE_DIR)
+except Exception:
+    shutil.rmtree(next_site, ignore_errors=True)
+    raise
+```
+
+*js/lib/misc.js — recursive descent, no eval vanilla JS · implicit multiplication at * and / precedence*
+
+```
+const parseTerm = () => {
+  let value = parseFactor();
+
+  for (;;) {
+    const token = peek();
+    if (!token) break;
+
+    if (token.value === "*" || token.value === "/") {
+      next();
+      const right = parseFactor();
+      if (token.value === "/") {
+        if (right === 0) throw new Error("Division by zero.");
+        value /= right;
+      } else {
+        value *= right;
+      }
+      continue;
+    }
+
+    /* Juxtaposition means multiplication: 2(3+4) and (2)(3) and (2)3.
+       Two bare numbers ("2 3") stay an error; that reads as a typo. */
+    const previous = tokens[position - 1];
+    const implicit =
+      token.value === "(" ||
+      (token.type === "num" && previous && previous.value === ")");
+    if (!implicit) break;
+
+    value *= parseFactor();
+  }
+
+  return value;
+};
+```
+
+*js/registry.js — validate the catalogue at load vanilla JS · one contract, no framework*
+
+```
+export const TOOLS = rawTools.map((tool) => {
+  if (!Array.isArray(tool.roles) || tool.roles.length === 0) {
+    throw new Error(`Tool “${tool.id}” has no roles.`);
+  }
+
+  const categories = tool.roles.map((id) => {
+    const category = CATEGORIES.find((item) => item.id === id);
+    if (!category)
+      throw new Error(`Unknown category “${id}” on tool “${tool.id}”.`);
+    return category;
+  });
+
+  return {
+    ...tool,
+    primaryCategory: categories[0],
+    roleLabels: categories.map((category) => category.navLabel),
+    searchText: categories
+      .map((category) => `${category.navLabel} ${category.label}`)
+      .join(" "),
+  };
+});
+
+const seen = new Set();
+for (const tool of TOOLS) {
+  if (seen.has(tool.id))
+    throw new Error(`Duplicate tool id “${tool.id}”.`);
+  seen.add(tool.id);
+}
+```
+
+The comparison table is generated from the alias graph at runtime; the adoption cascade runs in one transaction; the assistant answers only from what it retrieved. The library pipeline stops at each review gate until a person approves; the toolkit's calculator parses input without `eval`, and its registry rejects unknown roles and duplicate ids at load.
 
 [Back to the case studies ↑](#work)
 
@@ -907,15 +1077,15 @@ Every figure on this page traces to a repository or a document. They are grouped
 
 **Measured output, by project**
 
-| What was built        | Measured output                                                                                                  | Where to check                           |
-| --------------------- | ---------------------------------------------------------------------------------------------------------------- | ---------------------------------------- |
-| Reference platform    | 507 terms · 1,477 cross-links · 21 learning paths (269 steps) · 37 walkthroughs (194 steps) · 36 comparison rows | the glossary repo’s `data/` modules      |
-| Monthly briefing      | 5 editions · 43 topics drafted, 15 published · 1,761 feed entries from 13 sources                                | the briefing repo’s `data/`              |
-| Onboarding curriculum | 13 modules · 13 quizzes · 146 questions · a 246-row source map                                                   | `lms-courses/`                           |
-| AI content model      | 7 agent specs (554 lines) · 3 skill documents (~1,240 lines)                                                     | the universal-guide repo                 |
-| Laravel applications  | 65 tests across two apps                                                                                         | the two application repos                |
-| Grounded assistant    | ~1,100 documents in a hand-written BM25 index · 8 tests                                                          | the assistant repo                       |
-| Across all of it      | ~11,000 lines of application code · ~15,000 lines of process docs · 454 commits                                  | the repositories and their decision logs |
+| What was built | Measured output | Where to check |
+| --- | --- | --- |
+| Reference platform | 507 terms · 1,477 cross-links · 21 learning paths (269 steps) · 37 walkthroughs (194 steps) · 36 comparison rows | the glossary repo’s `data/` modules |
+| Monthly briefing | 5 editions · 43 topics drafted, 15 published · 1,761 feed entries from 13 sources | the briefing repo’s `data/` |
+| Onboarding curriculum | 13 modules · 13 quizzes · 146 questions · a 246-row source map | `lms-courses/` |
+| AI content model | 7 agent specs (554 lines) · 3 skill documents (~1,240 lines) | the universal-guide repo |
+| Laravel applications | 65 tests across two apps | the two application repos |
+| Grounded assistant | ~1,100 documents in a hand-written BM25 index · 8 tests | the assistant repo |
+| Across all of it | ~11,000 lines of application code · ~15,000 lines of process docs · 454 commits | the repositories and their decision logs |
 
 These are output counts. None of them is an impact metric, and I did not instrument usage, completion, or repeat-question volume. See [Limits](#limits) for what that means and what I would measure next.
 

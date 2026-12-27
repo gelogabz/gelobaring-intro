@@ -12,9 +12,10 @@ window.PAGES["case-studies"] = {
                     <header class="lead__main">
                         <h1 id="lead-headline">The work in detail.</h1>
                         <p class="hero-deck">
-                            Seven projects, from a knowledge-system reference to
-                            two full-stack applications and a grounded AI
-                            assistant. Each case covers the problem, what I
+                            Eight projects, from a knowledge-system reference
+                            to two full-stack applications, a grounded
+                            assistant, and two source-grounded learning
+                            libraries. Each case covers the problem, what I
                             built, the decisions behind it, and the limits of
                             the evidence.
                         </p>
@@ -92,7 +93,7 @@ window.PAGES["case-studies"] = {
                         <div class="notice-box">
                             <p class="box-label">Scope</p>
                             <p>
-                                Seven cases, current and earlier work, training,
+                                Eight cases, current and earlier work, training,
                                 and the evidence behind them.
                             </p>
                             <div class="notice-box__links">
@@ -336,21 +337,24 @@ window.PAGES["case-studies"] = {
 
     `<section class="section" id="work">
                     <span class="section-num">03</span>
-                    <h2>Seven projects, from a reference to a full-stack app.</h2>
+                    <h2>Eight projects, from a reference to a full-stack app.</h2>
                     <p class="lede mb-4">
                         Four are the 2026 knowledge system: a reference, a
                         briefing, a curriculum, and an AI content model. Three
                         more show the rest of the range: a help center moved
                         between platforms, two Laravel applications built end to
                         end, and a grounded assistant that answers only from its
-                        sources.
+                        sources. The last turns the same machinery on learning: a
+                        generator and two source-grounded libraries that turn a
+                        snapshot into lessons, paths, quizzes, a glossary, and
+                        cited chat.
                     </p>
 
 
                     <div class="table-wrap" tabindex="0" role="region" aria-labelledby="glance-caption">
                         <table class="glance">
                             <caption id="glance-caption">
-                                The seven cases at a glance
+                                The eight cases at a glance
                             </caption>
                             <thead>
                                 <tr>
@@ -430,6 +434,17 @@ window.PAGES["case-studies"] = {
                                         claim.
                                     </td>
                                     <td>Retrieval · Python · Citations</td>
+                                    <td>2026</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row"><a href="#case-h">H · Learning libraries</a></th>
+                                    <td>
+                                        A generator and two standalone
+                                        libraries that turn a source snapshot
+                                        into a lesson, a learning path, a
+                                        quiz, a glossary, and cited chat.
+                                    </td>
+                                    <td>Instructional design · Pipelines · Python</td>
                                     <td>2026</td>
                                 </tr>
                             </tbody>
@@ -1845,6 +1860,280 @@ window.PAGES["case-studies"] = {
                     </figure>
                             </div>
                         </div>
+
+                    <!-- CASE H -->
+                    <article class="case" id="case-h" aria-labelledby="case-libraries">
+                        <header class="case-head">
+                            <span class="case-kicker">Case H · Learning libraries</span>
+                            <h3 id="case-libraries">
+                                A pipeline that turns a source snapshot into a
+                                lesson, a path, and a quiz.
+                            </h3>
+                            <p class="case-summary">
+                                A generator and two standalone libraries. Each takes a
+                                source snapshot — public-service guides for BetterGov,
+                                developer posts for daily.dev — and produces a Markdown
+                                lesson, a custom learning path, a five-question quiz, a
+                                local glossary, a static site, and a chat assistant that
+                                answers from the library's own pages. Nothing publishes
+                                until two review gates pass.
+                            </p>
+                            <p class="case-meta">
+                                <span>Sole developer</span>
+                                <span>2026</span>
+                            </p>
+                            <ul class="pills">
+                                <li class="pill pill--accent">Python</li>
+                                <li class="pill">Instructional design</li>
+                                <li class="pill">Retrieval</li>
+                                <li class="pill">Static site</li>
+                            </ul>
+                            <p class="case-shows">
+                                <b>What it shows</b> Pipeline and product design: knowledge management for the vault and citations, instructional design for objectives and practice, and review gates between a draft and a published library.
+                            </p>
+                            <p class="case-note">
+                                <b>Fan project.</b> Both libraries are independent, unaffiliated builds from public source material. They are not affiliated with, endorsed by, or operated by BetterGov.ph or daily.dev. Details can change; the official source is always the guide.
+                            </p>
+                        </header>
+
+                        <figure class="case-video" data-case-video>
+                            <div class="case-video__frame">
+                                <video class="case-video__media" poster="assets/video/case-h-poster.webp" width="1600" height="900" muted loop playsinline preload="none" aria-label="A twelve-second loop of the library shelf, a BetterGov library page, a generated passport learning path, and a chat answer with numbered sources.">
+                                    <source src="assets/video/case-h.webm" type="video/webm">
+                                    <source src="assets/video/case-h.mp4" type="video/mp4">
+                                </video>
+                                <img class="case-video__still" src="assets/video/case-h-poster.webp" width="1600" height="900" alt="" loading="eager" decoding="async">
+                            </div>
+                            <figcaption>
+                                <span class="case-video__text">
+                                    <b>Two libraries, one pipeline.</b> The shelf
+                                    lists both libraries and their twenty published
+                                    topics. The passport path is built from the
+                                    source's own steps; the chat answers from
+                                    retrieved passages and lists six numbered
+                                    sources. Twelve-second loop, no sound.
+                                </span>
+                                <button class="case-video__toggle" type="button" data-video-toggle aria-label="Pause the clip">
+                                    <span class="case-video__icon" data-video-icon aria-hidden="true"></span>
+                                    <span data-video-label>Pause</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+
+                        <div class="case-grid">
+                            <div class="blocks">
+                                <section class="block">
+                                    <h4>Problem</h4>
+                                    <p>
+                                        Source-grounded learning usually breaks in
+                                        one of two places. Drafts drift into
+                                        generic summaries that no longer match the
+                                        source, or they quietly reuse a canned
+                                        course with the source's own steps
+                                        stripped out. Public-service guides and
+                                        developer posts also change; a library
+                                        built by hand goes stale. The other risk
+                                        is publishing generated material
+                                        unchecked. A wrong step in a passport
+                                        guide or a permit checklist sends someone
+                                        to the wrong office, and a lesson still
+                                        needs objectives, practice, and feedback
+                                        before it teaches anything.
+                                    </p>
+                                </section>
+
+                                <section class="block">
+                                    <h4>What I built</h4>
+                                    <ul>
+                                        <li>
+                                            <strong>Two standalone libraries.</strong>
+                                            BetterGov holds 10 published guides, 68
+                                            site pages, and 36 glossary concepts,
+                                            built from a public-service snapshot of
+                                            guides and directory records. daily.dev
+                                            holds 10 published posts across web
+                                            development and AI agents, 63 site
+                                            pages, and 31 glossary concepts. Each
+                                            library folder carries its own
+                                            pipeline, snapshot, site builder,
+                                            chat bot, and tests.
+                                        </li>
+                                        <li>
+                                            <strong>Three products per topic.</strong>
+                                            A Markdown lesson with objectives, key
+                                            concepts, a practice task, and sources;
+                                            a custom learning path built from the
+                                            source's own steps; and a five-question
+                                            quiz — four single-choice, one ordering
+                                            — with explanatory feedback and an
+                                            objective behind each item.
+                                        </li>
+                                        <li>
+                                            <strong>Two human gates.</strong>
+                                            Discovery writes a Gate 1 report.
+                                            Approval generates drafts and a Gate 2
+                                            report whose checklist covers source
+                                            metadata, objectives, practice, path
+                                            structure, local glossary links, quiz
+                                            mix, feedback, and parsing. Rejection
+                                            stops the run and leaves the library
+                                            unchanged.
+                                        </li>
+                                        <li>
+                                            <strong>A local glossary and sourced chat.</strong>
+                                            Publishing rebuilds glossary pages for
+                                            published concepts only and updates the
+                                            bot index. Chat uses hand-written BM25
+                                            over the vault and published content,
+                                            streams answers with a source list, and
+                                            works with local Ollama or OpenRouter.
+                                            Quiz pages stay out of the bot index.
+                                        </li>
+                                        <li>
+                                            <strong>A generator for new libraries.</strong>
+                                            <code>main/generate.py --spec</code>
+                                            stamps a standalone boilerplate into
+                                            <code>libraries/&lt;name&gt;-library/</code>,
+                                            writes the workspace config, adds a
+                                            refresh script and workflow, and runs
+                                            ingest. A sync check catches drift
+                                            between the shared boilerplate files and
+                                            the libraries.
+                                        </li>
+                                        <li>
+                                            <strong>Tests for the whole flow.</strong>
+                                            11 tests per library and 3 for the
+                                            generator cover the two-gate flow,
+                                            rejection paths, site build, glossary
+                                            rebuild, chat config, and generating a
+                                            new library from a sample spec.
+                                        </li>
+                                    </ul>
+                                </section>
+
+                                <section class="block">
+                                    <h4>Decisions</h4>
+                                    <p class="decision">
+                                        <strong>Copy lives in config, not in code.</strong>
+                                        One shared template and one site script;
+                                        <code>workspace.json</code> supplies the
+                                        library labels — guides or posts,
+                                        <em>How-to guide</em> or <em>Explainer</em>,
+                                        <em>Key services and agencies</em> or
+                                        <em>Key concepts</em> — so two different
+                                        libraries run the same code without a fork.
+                                    </p>
+                                    <p class="decision">
+                                        <strong>Paths come from the source's own steps.</strong>
+                                        A learning path is generated per topic from
+                                        the source's sections: numbered steps, a
+                                        pause-and-check prompt after each step,
+                                        preparation from the source, and an
+                                        application task. No LMS import, and no
+                                        reused course.
+                                    </p>
+                                    <p class="decision">
+                                        <strong>Ground the answer, then cite it.</strong>
+                                        Retrieval is hand-written BM25 over committed
+                                        JSONL snapshots. The chat model only sees
+                                        retrieved passages, and the reply lists its
+                                        sources. Quiz pages are excluded so practice
+                                        questions cannot leak into answers.
+                                    </p>
+                                    <p class="decision">
+                                        <strong>Two gates are cheaper than one retraction.</strong>
+                                        Gate 1 checks the topic and writing plan;
+                                        Gate 2 checks the finished drafts against
+                                        instructional criteria. Nothing reaches
+                                        <code>content/</code> or <code>site/</code>
+                                        until a person approves, and every run
+                                        leaves its reports behind.
+                                    </p>
+                                </section>
+
+                                <section class="block">
+                                    <h4>Scope and limits</h4>
+                                    <p>
+                                        Two proof-of-concept libraries, not a
+                                        production service. Drafts are deterministic
+                                        and extractive; a person chooses and
+                                        approves each topic at both gates. The
+                                        generator consumes a normalized
+                                        <code>source.json</code>, while raw-source
+                                        parsing stays in each library's ingest
+                                        adapter. Snapshots are point-in-time, so
+                                        live details still belong to the official
+                                        source. There is no auth, database, admin
+                                        UI, scheduler, or multi-tenant hosting, and
+                                        impact was not measured; the evidence is
+                                        the published sites, the run reports, and
+                                        the tests.
+                                    </p>
+                                    <p class="small muted mb-0">
+                                        <a href="#limits">See the full limits list ↓</a>
+                                    </p>
+                                </section>
+                            </div>
+
+                            <aside class="sidebar" aria-label="Project facts: Learning libraries">
+                                <h4>At a glance</h4>
+                                <dl>
+                                    <dt>Stack</dt>
+                                    <dd>Python standard library, static HTML/CSS/JS</dd>
+                                    <dt>Libraries</dt>
+                                    <dd>BetterGov (10 guides) · daily.dev (10 posts)</dd>
+                                    <dt>Published</dt>
+                                    <dd>20 topics · 131 site pages</dd>
+                                    <dt>Products</dt>
+                                    <dd>Lesson, learning path, 5-question quiz, glossary</dd>
+                                    <dt>Tests</dt>
+                                    <dd>11 per library, 3 generator</dd>
+                                </dl>
+                            </aside>
+                        </div>
+
+                        <div class="stack">
+                            <div class="grid-2">
+                                <figure>
+                        <div class="shot">
+                            <a class="shot__link" data-lightbox data-lightbox-group="case-h" href="assets/projects/km-pipeline-path-1200.jpg">
+                                <picture>
+                                    <source srcset="
+                                            assets/projects/km-pipeline-path-600.webp 600w,
+                                            assets/projects/km-pipeline-path-1200.webp 1200w
+                                        " sizes="(min-width: 900px) 45vw, 100vw" type="image/webp">
+                                    <img src="assets/projects/km-pipeline-path-1200.jpg" srcset="
+                                            assets/projects/km-pipeline-path-600.jpg 600w,
+                                            assets/projects/km-pipeline-path-1200.jpg 1200w
+                                        " sizes="(min-width: 900px) 45vw, 100vw" width="1200" height="675" loading="lazy" decoding="async" alt="A generated learning path for a Philippine passport, showing audience, persona, estimated time, grounded services and agencies, and the learning objectives above the first numbered step.">
+                                </picture>
+                            </a>
+                        </div>
+                        <figcaption>
+                            <b>A path for a Philippine passport.</b> Audience, estimated time, the services and agencies the source names, and objectives before the first step.
+                        </figcaption>
+                    </figure>
+                                <figure>
+                        <div class="shot">
+                            <a class="shot__link" data-lightbox data-lightbox-group="case-h" href="assets/projects/km-pipeline-chat-1200.jpg">
+                                <picture>
+                                    <source srcset="
+                                            assets/projects/km-pipeline-chat-600.webp 600w,
+                                            assets/projects/km-pipeline-chat-1200.webp 1200w
+                                        " sizes="(min-width: 900px) 45vw, 100vw" type="image/webp">
+                                    <img src="assets/projects/km-pipeline-chat-1200.jpg" srcset="
+                                            assets/projects/km-pipeline-chat-600.jpg 600w,
+                                            assets/projects/km-pipeline-chat-1200.jpg 1200w
+                                        " sizes="(min-width: 900px) 45vw, 100vw" width="1200" height="675" loading="lazy" decoding="async" alt="The library chat panel open over the passport learning path, showing an answer about passport requirements with six numbered sources listed below it.">
+                                </picture>
+                            </a>
+                        </div>
+                        <figcaption>
+                            <b>Ask the library.</b> The answer is built from retrieved passages; six numbered sources sit under it, linked to their source pages.
+                        </figcaption>
+                    </figure>
+                            </div>
+                        </div>
                     </article>
                 </section>`,
 
@@ -2310,12 +2599,12 @@ window.PAGES["case-studies"] = {
                     <span class="section-num">07</span>
                     <h2>How the work is built.</h2>
                     <p class="lede">
-                        The reference and briefing sites are static: no
+                        The reference, briefing, and toolkit are static: no
                         framework, no bundler, no server. The Laravel
-                        applications and the Python assistant take the other
-                        path: a real runtime, a schema, and tests. Same
-                        instinct either way: pick the smallest tool that does
-                        the job, and derive state from one source.
+                        applications, the library pipeline, and the Python
+                        assistant take the other path: a runtime, a schema, and
+                        tests. Same instinct either way: pick the smallest tool
+                        that does the job, and derive state from one source.
                     </p>
 
                     <div class="case-grid mt-5">
@@ -2340,9 +2629,11 @@ window.PAGES["case-studies"] = {
                                     <em>“cppp”</em> still finds <em>CPPO</em>
                                     with no search index and no dependency. The
                                     assistant ranks its corpus with hand-written
-                                    BM25 and no embeddings service. Both
-                                    reach for the smallest tool that does the
-                                    job.
+                                    BM25 and no embeddings service. The toolkit's
+                                    calculator and Markdown reader are written
+                                    from scratch for the same reason. None of
+                                    them needs a search index, an embeddings
+                                    service, or a parser library.
                                 </p>
                             </section>
                             <section class="block">
@@ -2369,7 +2660,10 @@ window.PAGES["case-studies"] = {
                                     transaction, so two fosters cannot promise
                                     the same dog twice. An illegal state change
                                     fails as a type error before it can become a
-                                    bad row.
+                                    bad row. The library pipeline publishes only
+                                    after an explicit Gate 2 approval, and the
+                                    toolkit registry rejects malformed tools
+                                    before the page renders.
                                 </p>
                             </section>
                         </div>
@@ -2381,14 +2675,14 @@ window.PAGES["case-studies"] = {
                                 <dd>Browser ES modules, hand-written CSS, no build</dd>
                                 <dt>Applications</dt>
                                 <dd>Laravel 13, Blade, SQLite, Vite</dd>
-                                <dt>Assistant</dt>
-                                <dd>Python, standard-library HTTP</dd>
+                                <dt>Python</dt>
+                                <dd>Standard library: library pipeline, BM25 chat</dd>
                                 <dt>Data</dt>
-                                <dd>JS modules + CSV mirrors; SQLite</dd>
+                                <dd>JS modules + CSV mirrors; SQLite, JSONL vaults</dd>
                                 <dt>Automation</dt>
                                 <dd>Node scripts, GitHub Actions cron</dd>
                                 <dt>Tests</dt>
-                                <dd>PHPUnit, pytest, Playwright</dd>
+                                <dd>PHPUnit, pytest, node:test, Playwright</dd>
                                 <dt>Hosting</dt>
                                 <dd>GitHub Pages</dd>
                             </dl>
@@ -2404,6 +2698,9 @@ window.PAGES["case-studies"] = {
                                 <button class="code-tabs__tab" type="button" role="tab" id="tab-code-money-in-integers" aria-controls="panel-code-money-in-integers" aria-selected="false" tabindex="-1">Money in integers</button>
                                 <button class="code-tabs__tab" type="button" role="tab" id="tab-code-bm25-retriever" aria-controls="panel-code-bm25-retriever" aria-selected="false" tabindex="-1">BM25 retriever</button>
                                 <button class="code-tabs__tab" type="button" role="tab" id="tab-code-grounded-prompt" aria-controls="panel-code-grounded-prompt" aria-selected="false" tabindex="-1">Grounded prompt</button>
+                                <button class="code-tabs__tab" type="button" role="tab" id="tab-code-two-gate" aria-controls="panel-code-two-gate" aria-selected="false" tabindex="-1">Two-gate publish</button>
+                                <button class="code-tabs__tab" type="button" role="tab" id="tab-code-calculator-parser" aria-controls="panel-code-calculator-parser" aria-selected="false" tabindex="-1">Calculator parser</button>
+                                <button class="code-tabs__tab" type="button" role="tab" id="tab-code-tool-registry" aria-controls="panel-code-tool-registry" aria-selected="false" tabindex="-1">Tool registry</button>
                         </div>
                         <div class="code-tabs__panels">
                             <div class="code-tabs__panel" role="tabpanel" id="panel-code-fuzzy-search" aria-labelledby="tab-code-fuzzy-search">
@@ -2600,6 +2897,121 @@ Rules:
     )</code></pre>
                                 </figure>
                             </div>
+                            <div class="code-tabs__panel" role="tabpanel" id="panel-code-two-gate" aria-labelledby="tab-code-two-gate" hidden>
+                                <figure class="code-wrap">
+                                    <figcaption class="code-head">
+                                        <span>pipeline/flow.py — Gate 2 and a staged site swap</span>
+                                        <span>Python · rejected drafts leave the library unchanged</span>
+                                    </figcaption>
+                                    <pre tabindex="0" aria-label="Code sample: Two-gate publish"><code><span class="c-com"># Gate 2 refuses any run that is not awaiting review.</span>
+<span class="c-key">if</span> run[<span class="c-str">"status"</span>] != <span class="c-str">"awaiting_products_review"</span>:
+    <span class="c-key">raise</span> SystemExit(<span class="c-str">f"run {run['run_id']} is {run['status']}, not awaiting_products_review"</span>)
+
+<span class="c-key">if</span> args.decision == <span class="c-str">"reject"</span>:
+    _append_history(run, <span class="c-str">"gate_2_products"</span>, <span class="c-str">"rejected"</span>, args.note <span class="c-key">or</span> <span class="c-str">"Final products rejected by reviewer."</span>)
+    run[<span class="c-str">"status"</span>] = <span class="c-str">"products_rejected"</span>
+    write_json(run_dir / <span class="c-str">"run.json"</span>, run)
+    print(<span class="c-str">"site/bot   unchanged — nothing published"</span>)
+    <span class="c-key">return</span>
+
+pages, vault_units, published_runs = <span class="c-fn">publish_run</span>(run_dir, run)
+run[<span class="c-str">"status"</span>] = <span class="c-str">"published"</span>
+
+<span class="c-com"># Inside publish_run: build into .site-next, then swap it in whole.</span>
+next_site = POC_ROOT / <span class="c-str">".site-next"</span>
+<span class="c-key">if</span> next_site.exists():
+    shutil.<span class="c-fn">rmtree</span>(next_site)
+<span class="c-key">try</span>:
+    pages = sitegen_build.<span class="c-fn">build_site</span>(
+        content_dir=CONTENT_DIR,
+        output_dir=next_site,
+        base_path=<span class="c-str">"/"</span>,
+        site_title=workspace.<span class="c-fn">get</span>(<span class="c-str">"site_title"</span>, <span class="c-str">"KM AI Pipeline — Library"</span>),
+    )
+    <span class="c-key">if</span> SITE_DIR.exists():
+        shutil.<span class="c-fn">rmtree</span>(SITE_DIR)
+    next_site.<span class="c-fn">rename</span>(SITE_DIR)
+<span class="c-key">except</span> Exception:
+    shutil.<span class="c-fn">rmtree</span>(next_site, ignore_errors=<span class="c-key">True</span>)
+    <span class="c-key">raise</span></code></pre>
+                                </figure>
+                            </div>
+                            <div class="code-tabs__panel" role="tabpanel" id="panel-code-calculator-parser" aria-labelledby="tab-code-calculator-parser" hidden>
+                                <figure class="code-wrap">
+                                    <figcaption class="code-head">
+                                        <span>js/lib/misc.js — recursive descent, no eval</span>
+                                        <span>vanilla JS · implicit multiplication at * and / precedence</span>
+                                    </figcaption>
+                                    <pre tabindex="0" aria-label="Code sample: Calculator parser"><code><span class="c-key">const</span> <span class="c-fn">parseTerm</span> = () =&gt; {
+  <span class="c-key">let</span> value = <span class="c-fn">parseFactor</span>();
+
+  <span class="c-key">for</span> (;;) {
+    <span class="c-key">const</span> token = <span class="c-fn">peek</span>();
+    <span class="c-key">if</span> (!token) <span class="c-key">break</span>;
+
+    <span class="c-key">if</span> (token.value === <span class="c-str">"*"</span> || token.value === <span class="c-str">"/"</span>) {
+      <span class="c-fn">next</span>();
+      <span class="c-key">const</span> right = <span class="c-fn">parseFactor</span>();
+      <span class="c-key">if</span> (token.value === <span class="c-str">"/"</span>) {
+        <span class="c-key">if</span> (right === <span class="c-str">0</span>) <span class="c-key">throw new</span> Error(<span class="c-str">"Division by zero."</span>);
+        value /= right;
+      } <span class="c-key">else</span> {
+        value *= right;
+      }
+      <span class="c-key">continue</span>;
+    }
+
+    <span class="c-com">/* Juxtaposition means multiplication: 2(3+4) and (2)(3) and (2)3.
+       Two bare numbers ("2 3") stay an error; that reads as a typo. */</span>
+    <span class="c-key">const</span> previous = tokens[position - <span class="c-str">1</span>];
+    <span class="c-key">const</span> implicit =
+      token.value === <span class="c-str">"("</span> ||
+      (token.type === <span class="c-str">"num"</span> &amp;&amp; previous &amp;&amp; previous.value === <span class="c-str">")"</span>);
+    <span class="c-key">if</span> (!implicit) <span class="c-key">break</span>;
+
+    value *= <span class="c-fn">parseFactor</span>();
+  }
+
+  <span class="c-key">return</span> value;
+};</code></pre>
+                                </figure>
+                            </div>
+                            <div class="code-tabs__panel" role="tabpanel" id="panel-code-tool-registry" aria-labelledby="tab-code-tool-registry" hidden>
+                                <figure class="code-wrap">
+                                    <figcaption class="code-head">
+                                        <span>js/registry.js — validate the catalogue at load</span>
+                                        <span>vanilla JS · one contract, no framework</span>
+                                    </figcaption>
+                                    <pre tabindex="0" aria-label="Code sample: Tool registry"><code><span class="c-key">export const</span> TOOLS = rawTools.<span class="c-fn">map</span>((tool) =&gt; {
+  <span class="c-key">if</span> (!Array.<span class="c-fn">isArray</span>(tool.roles) || tool.roles.length === <span class="c-str">0</span>) {
+    <span class="c-key">throw new</span> Error(<span class="c-str">\`Tool “\${tool.id}” has no roles.\`</span>);
+  }
+
+  <span class="c-key">const</span> categories = tool.roles.<span class="c-fn">map</span>((id) =&gt; {
+    <span class="c-key">const</span> category = CATEGORIES.<span class="c-fn">find</span>((item) =&gt; item.id === id);
+    <span class="c-key">if</span> (!category)
+      <span class="c-key">throw new</span> Error(<span class="c-str">\`Unknown category “\${id}” on tool “\${tool.id}”.\`</span>);
+    <span class="c-key">return</span> category;
+  });
+
+  <span class="c-key">return</span> {
+    ...tool,
+    primaryCategory: categories[<span class="c-str">0</span>],
+    roleLabels: categories.<span class="c-fn">map</span>((category) =&gt; category.navLabel),
+    searchText: categories
+      .<span class="c-fn">map</span>((category) =&gt; <span class="c-str">\`\${category.navLabel} \${category.label}\`</span>)
+      .<span class="c-fn">join</span>(<span class="c-str">" "</span>),
+  };
+});
+
+<span class="c-key">const</span> seen = <span class="c-key">new</span> Set();
+<span class="c-key">for</span> (<span class="c-key">const</span> tool <span class="c-key">of</span> TOOLS) {
+  <span class="c-key">if</span> (seen.<span class="c-fn">has</span>(tool.id))
+    <span class="c-key">throw new</span> Error(<span class="c-str">\`Duplicate tool id “\${tool.id}”.\`</span>);
+  seen.<span class="c-fn">add</span>(tool.id);
+}</code></pre>
+                                </figure>
+                            </div>
                         </div>
                     </div>
 
@@ -2607,7 +3019,10 @@ Rules:
                         The comparison table is generated from the alias graph
                         at runtime; the adoption cascade runs in one
                         transaction; the assistant answers only from what it
-                        retrieved.
+                        retrieved. The library pipeline stops at each review
+                        gate until a person approves; the toolkit's calculator
+                        parses input without <code>eval</code>, and its registry
+                        rejects unknown roles and duplicate ids at load.
                     </p>
                     <p class="small muted mt-2 mb-0">
                         <a href="#work">Back to the case studies ↑</a>

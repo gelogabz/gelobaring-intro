@@ -22,7 +22,7 @@ export const PAGES = [
     out: "case-studies.md",
     edition: "Case Studies Edition",
     description:
-      "Seven case studies, current and earlier work, training, engineering, evidence, and limits.",
+      "Eight case studies, current and earlier work, training, engineering, evidence, and limits.",
   },
   {
     html: "km-standards-alignment.html",

@@ -10,9 +10,10 @@ project kept out of the repo.
 
 - `index.html` is the portfolio: nine highlights, a five-role career timeline, skills,
   a toolkit, training, and contact.
-- `case-studies.html` is the detail page, in nine sections: context, how the work fits, seven
+- `case-studies.html` is the detail page, in nine sections: context, how the work fits, eight
   case studies (the four 2026 knowledge-system projects, a help-center migration, two
-  full-stack Laravel applications, and a grounded AI assistant), current work (two side
+  full-stack Laravel applications, a grounded AI assistant, and two source-grounded learning
+  libraries), current work (two side
   projects and the study builds), earlier work (six client sites), training, engineering,
   evidence, and limits. Current and earlier work are separate sections on purpose: the
   self-directed builds are live and ongoing, the client sites are finished 2023 work.
@@ -42,7 +43,7 @@ the journal's to serve.
 ```
 gelobaring-intro/
 ├── index.html              portfolio: highlights, career, skills, toolkit, training, contact
-├── case-studies.html       detail: seven case studies, current and earlier work, training, engineering, limits
+├── case-studies.html       detail: eight case studies, current and earlier work, training, engineering, limits
 ├── km-standards-alignment.html  mapping: ISO 30401, CKM/MCKM, ITIL 4, KCS, APQC, limits
 ├── photography.html        Off the Clock: 9 plates in a 3×3 grid, journal handoff, after-hours notes
 ├── robots.txt              crawler policy; points to the sitemap
@@ -79,14 +80,14 @@ gelobaring-intro/
 │   ├── 02–06-720.*         responsive 720w variants used by srcset
 │   ├── curriculum-map.svg  Case C curriculum map
 │   ├── agent-gate.svg      Case D review-gate diagram
-│   ├── video/              seven clips: cases A–E and G, plus the Asteroids card: MP4 + WebM + WebP poster at 1600×900
+│   ├── video/              eight clips: cases A–E, G, and H, plus the Asteroids card: MP4 + WebM + WebP poster at 1600×900
 │   ├── og-card.png         1200×630 social card
 │   ├── og-card.svg         social-card source
 │   ├── og-photography.png  1200×630 picture-desk social card
 │   ├── fleuron-gb.png      the GB brush mark, 240×151, used as a CSS mask for the page fleuron
 │   ├── photography/        9 plates as JPEG + WebP at 1600w, 800w, plus 1200w for the two portraits
 │   ├── sites/              six client home-page screenshots, JPEG + WebP at 800w and 400w
-│   ├── projects/           project screenshots (cases E–G and earlier cards), JPEG + WebP at 1200w and 600w
+│   ├── projects/           project screenshots (cases E–H and earlier cards), JPEG + WebP at 1200w and 600w
 │   ├── favicon-32.png      white GB monogram, ink background
 │   ├── favicon-180.png     apple-touch icon
 │   ├── favicon-512.png     high-resolution favicon
@@ -165,9 +166,9 @@ and compares; `npm run markdown` is the only thing that writes).
 | Photo files                         | `assets/photography/`: nine plates, resized from `old/assets/images/`                             |
 | LeaveNothing journal URL            | `data/photography.js`, in three places (hero CTA, notice box, journal section)                    |
 | Lightbox                            | `js/lightbox.js` (stills, diagrams, and picture-desk plates)                                      |
-| Case-study clips                    | `data/case-studies.js`: the seven `case-video` figures (cases A–E and G, plus the Asteroids card) |
+| Case-study clips                    | `data/case-studies.js`: the eight `case-video` figures (cases A–E, G, and H, plus the Asteroids card) |
 | Clip playback                       | `js/video.js`: play in view, pause off screen, honour reduced motion                              |
-| Clip files                          | `assets/video/`: seven clips, MP4 + WebM + WebP poster                                            |
+| Clip files                          | `assets/video/`: eight clips, MP4 + WebM + WebP poster                                            |
 | Clip source project                 | `video/`: the gitignored HyperFrames project that renders them                                    |
 | Favicon                             | `assets/favicon-32.png`, `favicon-180.png`, `favicon-512.png`                                     |
 | Colors, fonts, spacing              | `css/tokens.css` only                                                                             |
@@ -197,7 +198,7 @@ and compares; `npm run markdown` is the only thing that writes).
 | --- | ------------ | -------------- | --------------------------------------------------------- |
 | 01  | Context      | `#problem`     | The documentation problem and its cost                    |
 | 02  | How it fits  | `#system`      | The method, four capabilities, working principles         |
-| 03  | Case studies | `#work`        | Seven cases, with an at-a-glance index above them         |
+| 03  | Case studies | `#work`        | Eight cases, with an at-a-glance index above them         |
 | 04  | Current work | `#current`     | Two side projects plus the AWS course and Boot.dev builds |
 | 05  | Earlier work | `#earlier`     | Six client sites, 2023                                    |
 | 06  | Training     | `#training`    | Courses, awards, and education                            |
@@ -455,11 +456,13 @@ plus-lighter` on the incoming snapshot so the two alphas sum to 1 on every frame
 - `.case` / `.case-grid`: each case study is a feature with a ruled head, a body column, and
   a sidebar for facts and links. The head carries the kicker, headline, summary, a `.case-meta`
   line (role and span), the skill pills, and a `.case-shows` takeaway; the measured numbers
-  stay in the sidebar. **Every case opens with a `3px double` rule**, including the first:
+  stay in the sidebar. A case can add a `.case-note` under the takeaway for a ruled disclaimer
+  (used by Case H to mark the libraries as unaffiliated fan projects). **Every case opens with
+  a `3px double` rule**, including the first:
   `#work` now starts with the lede and the `.glance` index, so Case A needs the separator as
   much as the rest. (The old `.case:first-of-type { border-top: 0 }` was written when Case A
   sat directly under the section head; it is gone.)
-- `.glance`: the seven-case index table at the top of `#work`: case, one-line purpose, skills,
+- `.glance`: the eight-case index table at the top of `#work`: case, one-line purpose, skills,
   span, each row linking to its case. It replaces the old `.paths` jump list.
 - `.flow`: the four-step method grid (find the truth, decide what matters, make it usable,
   keep it current) in `#system`.
@@ -475,7 +478,7 @@ plus-lighter` on the incoming snapshot so the two alphas sum to 1 on every frame
   case-study stills and the picture-desk plates. Arrow keys move within a group; Escape and
   the close button dismiss it and return focus to the link that opened it. Each link points at
   the full-size file; the script intercepts the click. Groups come from `data-lightbox-group`
-  (`case-a` … `case-g`, `current`, `sites`).
+  (`case-a` … `case-h`, `current`, `sites`).
 - `.case-video`: a clip: a bordered frame holding the `<video>`, a `figcaption`
   row with the caption and a play/pause button, and a still that only shows in print. The
   button sits under the frame, never over the picture. It carries the case-study openings and
@@ -753,12 +756,12 @@ page changes, and keep the frame free of cookie banners, logged-in views, or per
 
 ### Case-study clips
 
-Each 2026 case study opens with a ten-second, silent, looping clip of the interface working,
-shot from the real prototypes. They live in `assets/video/`:
+Each 2026 case study opens with a silent, looping clip of the interface working, shot from the
+real prototypes (ten seconds each; Case H runs twelve). They live in `assets/video/`:
 
-- `case-{a,b,c,d}.mp4`: H.264, CRF 23, 1600×900
-- `case-{a,b,c,d}.webm`: VP9
-- `case-{a,b,c,d}-poster.webp`: the first-frame still, used as the `poster` and the print image
+- `case-{a,b,c,d,e,g,h}.mp4`: H.264, CRF 23, 1600×900
+- `case-{a,b,c,d,e,g,h}.webm`: VP9
+- `case-{a,b,c,d,e,g,h}-poster.webp`: the poster still, used as the `poster` and the print image
 
 The clips are muted and loop, so they may autoplay; `js/video.js` — not the markup — decides
 when. There is deliberately no `autoplay` attribute, so a reader with reduced motion (or no
@@ -770,12 +773,13 @@ screen, and a lazy image inside a hidden frame never loads, which would stall th
 test's image check. It is the same poster file, so it comes from cache.
 
 They are built from a HyperFrames project in `video/` (gitignored, not deployed). That folder
-holds seven films (`video/films/case-{a,b,c,d,e,g}/` and `video/films/asteroids/`), the capture
-and render helpers (`video/tools/`), the source plates (`video/plates/`), and the renders
-(`video/renders/`). `video/tools/render-all.sh` writes the MP4/WebM/poster set; copy the output
-into `assets/video/` after a re-render. Bloat is expected here — the seven clips are ~26 MB
-together. The Asteroids film is the only one built on real recorded gameplay rather than still
-plates: the game's motion is the point, so it plays a trimmed `<video>` clip instead.
+holds eight films (`video/films/case-{a,b,c,d,e,g,h}/` and `video/films/asteroids/`), the
+capture and render helpers (`video/tools/`), the source plates (`video/plates/`), and the
+renders (`video/renders/`). `video/tools/render-all.sh` writes the MP4/WebM/poster set; copy the
+output into `assets/video/` after a re-render. Bloat is expected here — the eight clips are
+~31 MB together. The Asteroids film is the only one built on real recorded gameplay rather
+than still plates: the game's motion is the point, so it plays a trimmed `<video>` clip
+instead.
 
 ### Author portrait assets
 
@@ -909,7 +913,7 @@ How the converter reads the page:
 - Panels invert to white; links print black and external URLs expand in parentheses.
 - Output is A4 with 16mm margins. Measured in Chrome at 2026-12-21: the portfolio is 8 pages,
   the detail page is 41, the standards page is 8, and the picture desk is 4. The detail page is
-  long by design (seven cases with clips and screenshots); the counts drift as content changes,
+  long by design (eight cases with clips and screenshots); the counts drift as content changes,
   so re-measure rather than trusting them.
 - The lead collapses to one column, with the stat/index and notice boxes side by side beneath.
 - Screenshots cap at 260px; tall screenshots at 340px; client-site captures cap at 150px and
@@ -937,7 +941,7 @@ How the converter reads the page:
 - The canonical URLs are defaults. Update them if the site moves.
 - The detail page is long by design. The contents drawer, the previous / next links at the end
   of each section, the edition index in the lead sidebar, the `.glance` index at the top of
-  `#work`, and per-case deep links (`#case-a` … `#case-g`) are the way through it.
+  `#work`, and per-case deep links (`#case-a` … `#case-h`) are the way through it.
 - Client sites link to live pages; the AWS course and the Boot.dev builds carry screenshots.
   The static site generator, Gelo’s Toolkit, and the Gubat map have hosted pages of their own,
   so those are the three current-work cards with an external link. The Gubat map needs a

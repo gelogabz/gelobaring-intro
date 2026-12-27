@@ -19,7 +19,7 @@ By Gelo Baring · Philippines · UTC+8 · 2015–2026
 **By the numbers**
 
 - **11** Years in support, knowledge, and web
-- **7** Projects with case studies
+- **8** Projects with case studies
 - **6** Client sites shipped
 - **507** Reference terms
 
@@ -31,7 +31,7 @@ Open to work in knowledge systems, enablement, or front-end development.
 
 ## 01 · Projects from eleven years of knowledge and web work.
 
-Seven projects have full case studies. The rest are summarized here, with more detail on the case studies page.
+Eight projects have full case studies. The rest are summarized here, with more detail on the case studies page.
 
 2026 · Case study
 
@@ -93,16 +93,6 @@ Five editions that compare AWS, Microsoft, Google, and Snowflake on the same the
 
 [Read the case →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-b)
 
-Self-directed · Course
-
-### AWS exam prep course
-
-23 lessons across four exam domains, weighted to the official blueprint, with a 40-entry corrections register and a service audit.
-
-**Tags:** Instructional design · AWS
-
-[Read more →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#current)
-
 2026 · Case study
 
 ### AI content operations
@@ -122,6 +112,16 @@ Bayan answers questions about a public services portal from retrieved pages only
 **Tags:** Python · BM25 retrieval · Citations
 
 [Read the case →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-g)
+
+2026 · Case study
+
+### Learning libraries
+
+A generator and two standalone libraries, BetterGov and daily.dev, that turn a source snapshot into 20 published topics: a lesson, a custom learning path, a five-question quiz, a local glossary, and chat that cites its sources. Independent fan projects, unaffiliated with either source.
+
+**Tags:** Instructional design · Python · Retrieval
+
+[Read the case →](https://gelogabz.github.io/gelobaring-intro/case-studies.html#case-h)
 
 ## 02 · Eleven years across support, knowledge, and the web.
 

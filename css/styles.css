@@ -1359,6 +1359,26 @@ main:focus {
     color: var(--teal-800);
 }
 
+.case-note {
+    max-width: 62ch;
+    margin: 0.6rem 0 0;
+    padding: 0.55rem 0 0 0.7rem;
+    border-left: 2px solid var(--rule-strong);
+    font-size: 0.84rem;
+    line-height: 1.55;
+    color: var(--muted);
+}
+
+.case-note b {
+    margin-right: 0.35rem;
+    font-family: var(--font-display);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-2);
+}
+
 .case-grid {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
@@ -2167,14 +2187,14 @@ td.num {
 }
 
 .code-tabs__tab {
-    padding: 0.55rem 0.8rem;
+    padding: 0.5rem 0.55rem;
     border: 0;
     border-right: 1px solid var(--rule-strong);
     background: transparent;
     font-family: var(--font-display);
-    font-size: 0.6875rem;
+    font-size: 0.625rem;
     font-weight: 600;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.04em;
     text-transform: uppercase;
     color: var(--muted);
     cursor: pointer;
