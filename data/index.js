@@ -171,7 +171,7 @@ window.PAGES.index = {
         {
           meta: ["2026", "Case study"],
           title: "Learning libraries",
-          body: "A generator and two standalone libraries, BetterGov and daily.dev, that turn a source snapshot into 20 published topics: a lesson, a custom learning path, a five-question quiz, a local glossary, and chat that cites its sources. Independent fan projects, unaffiliated with either source.",
+          body: "A generator and three standalone libraries — BetterGov, daily.dev, and Linux and FOSS — that turn a source snapshot into 32 published topics: a lesson, a custom learning path, a five-question quiz, a local glossary, and chat that cites its sources. Independent fan projects, unaffiliated with their sources.",
           pills: [
             { label: "Instructional design", accent: true },
             { label: "Python" },

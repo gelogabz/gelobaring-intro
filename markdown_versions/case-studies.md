@@ -8,7 +8,7 @@ _The AGB Gazette · Case Studies Edition · <https://gelogabz.github.io/gelobari
 
 # The work in detail.
 
-Eight projects, from a knowledge-system reference to two full-stack applications, a grounded assistant, and two source-grounded learning libraries. Each case covers the problem, what I built, the decisions behind it, and the limits of the evidence.
+Eight projects, from a knowledge-system reference to two full-stack applications, a grounded assistant, and a source-grounded learning-library pipeline. Each case covers the problem, what I built, the decisions behind it, and the limits of the evidence.
 
 Every number on this page is one I can point at. Where a figure comes from a prototype and not from production use, the case says so. Anything I could not verify stayed off the page, and the Limits section collects what the work does not prove.
 
@@ -96,7 +96,7 @@ Four are the 2026 knowledge system: a reference, a briefing, a curriculum, and a
 | [E · Full-stack applications](#case-e) | Two Laravel applications built end to end: a Japanese billing workspace and a dog-adoption platform. | Laravel · PHP · Testing | 2026 |
 | [F · Help-center migration](#case-f) | A live support knowledge base moved from Salesforce Knowledge to Intercom, every article rewritten. | Migration · Content governance | 2023 – 2025 |
 | [G · Grounded assistant](#case-g) | An assistant that answers questions about a public services portal from retrieved pages only, citing every claim. | Retrieval · Python · Citations | 2026 |
-| [H · Learning libraries](#case-h) | A generator and two standalone libraries that turn a source snapshot into a lesson, a learning path, a quiz, a glossary, and cited chat. | Instructional design · Pipelines · Python | 2026 |
+| [H · Learning libraries](#case-h) | A generator and three standalone libraries that turn a source snapshot into a lesson, a learning path, a quiz, a glossary, and cited chat. | Instructional design · Pipelines · Python | 2026 |
 
 **Case A · Reference platform**
 
@@ -503,7 +503,7 @@ Built out from a Boot.dev function-calling exercise into a standalone tool: guid
 
 ### A pipeline that turns a source snapshot into a lesson, a path, and a quiz.
 
-A generator and two standalone libraries. Each takes a source snapshot — public-service guides for BetterGov, developer posts for daily.dev — and produces a Markdown lesson, a custom learning path, a five-question quiz, a local glossary, a static site, and a chat assistant that answers from the library's own pages. Nothing publishes until two review gates pass.
+A generator and three standalone libraries. Each takes a source snapshot — public-service guides for BetterGov, developer posts for daily.dev, Linux and open source news from It's FOSS and DistroWatch — and produces a Markdown lesson, a custom learning path, a five-question quiz, a local glossary, a static site, and a chat assistant that answers from the library's own pages. Nothing publishes until two review gates pass.
 
 Sole developer · 2026
 
@@ -511,48 +511,50 @@ Sole developer · 2026
 
 **What it shows** Pipeline and product design: knowledge management for the vault and citations, instructional design for objectives and practice, and review gates between a draft and a published library.
 
-**Fan project.** Both libraries are independent, unaffiliated builds from public source material. They are not affiliated with, endorsed by, or operated by BetterGov.ph or daily.dev. Details can change; the official source is always the guide.
+**Fan project.** All three libraries are independent builds from public source material, not affiliated with, endorsed by, or operated by BetterGov.ph, daily.dev, It's FOSS, or DistroWatch. Details can change; the official source is always the guide.
 
-![A twelve-second loop of the library shelf, a BetterGov library page, a generated passport learning path, and a chat answer with numbered sources.](https://gelogabz.github.io/gelobaring-intro/assets/video/case-h-poster.webp)
+![A twelve-second loop of the library shelf, the Linux and FOSS library page, a generated passport learning path, and a chat answer with numbered sources.](https://gelogabz.github.io/gelobaring-intro/assets/video/case-h-poster.webp)
 
-***Two libraries, one pipeline.** The shelf lists both libraries and their twenty published topics. The passport path is built from the source's own steps; the chat answers from retrieved passages and lists six numbered sources. Twelve-second loop, no sound.*
+***Three libraries, one pipeline.** The shelf lists all three libraries and their thirty-two published topics. The Linux and FOSS hub groups entries by distribution; the passport path is built from the source's own steps; the chat answers from retrieved passages and lists six numbered sources. Twelve-second loop, no sound.*
 
 #### Problem
 
-Source-grounded learning usually breaks in one of two places. Drafts drift into generic summaries that no longer match the source, or they quietly reuse a canned course with the source's own steps stripped out. Public-service guides and developer posts also change; a library built by hand goes stale. The other risk is publishing generated material unchecked. A wrong step in a passport guide or a permit checklist sends someone to the wrong office, and a lesson still needs objectives, practice, and feedback before it teaches anything.
+Source-grounded learning usually breaks in one of two places. Drafts drift into generic summaries that no longer match the source, or they quietly reuse a canned course with the source's own steps stripped out. Public-service guides, developer posts, and news feeds also change; a library built by hand goes stale. The other risk is publishing generated material unchecked. A wrong step in a passport guide or a permit checklist sends someone to the wrong office, and a lesson still needs objectives, practice, and feedback before it teaches anything.
 
 #### What I built
 
-- **Two standalone libraries.** BetterGov holds 10 published guides, 68 site pages, and 36 glossary concepts, built from a public-service snapshot of guides and directory records. daily.dev holds 10 published posts across web development and AI agents, 63 site pages, and 31 glossary concepts. Each library folder carries its own pipeline, snapshot, site builder, chat bot, and tests.
+- **Three standalone libraries.** BetterGov holds 10 published guides, 68 site pages, and 36 glossary concepts, built from a public-service snapshot of guides and directory records. daily.dev holds 10 published posts across web development and AI agents, 63 site pages, and 31 glossary concepts. Linux and FOSS holds 12 published entries, 48 site pages, and 10 glossary concepts, built from It's FOSS and DistroWatch feeds and tagged by focus distribution: Fedora, Ubuntu, Linux Mint, Pop OS, and Debian. Each library folder carries its own pipeline, snapshot, site builder, chat bot, and tests.
 - **Three products per topic.** A Markdown lesson with objectives, key concepts, a practice task, and sources; a custom learning path built from the source's own steps; and a five-question quiz — four single-choice, one ordering — with explanatory feedback and an objective behind each item.
 - **Two human gates.** Discovery writes a Gate 1 report. Approval generates drafts and a Gate 2 report whose checklist covers source metadata, objectives, practice, path structure, local glossary links, quiz mix, feedback, and parsing. Rejection stops the run and leaves the library unchanged.
 - **A local glossary and sourced chat.** Publishing rebuilds glossary pages for published concepts only and updates the bot index. Chat uses hand-written BM25 over the vault and published content, streams answers with a source list, and works with local Ollama or OpenRouter. Quiz pages stay out of the bot index.
 - **A generator for new libraries.** `main/generate.py --spec` stamps a standalone boilerplate into `libraries/<name>-library/`, writes the workspace config, adds a refresh script and workflow, and runs ingest. A sync check catches drift between the shared boilerplate files and the libraries.
-- **Tests for the whole flow.** 11 tests per library and 3 for the generator cover the two-gate flow, rejection paths, site build, glossary rebuild, chat config, and generating a new library from a sample spec.
+- **Tests for the whole flow.** 11 tests per library and 4 for the generator cover the two-gate flow, rejection paths, site build, glossary rebuild, chat config, and generating a new library from a sample spec.
 
 #### Decisions
 
-**Copy lives in config, not in code.** One shared template and one site script; `workspace.json` supplies the library labels — guides or posts, *How-to guide* or *Explainer*, *Key services and agencies* or *Key concepts* — so two different libraries run the same code without a fork.
+**Copy lives in config, not in code.** One shared template and one site script; `workspace.json` supplies the library labels — guides, posts, or entries; *How-to guide*, *Explainer*, or *Briefing*; *Key services and agencies* or *Key concepts* — so three different libraries run the same code without a fork.
 
 **Paths come from the source's own steps.** A learning path is generated per topic from the source's sections: numbered steps, a pause-and-check prompt after each step, preparation from the source, and an application task. No LMS import, and no reused course.
 
 **Ground the answer, then cite it.** Retrieval is hand-written BM25 over committed JSONL snapshots. The chat model only sees retrieved passages, and the reply lists its sources. Quiz pages are excluded so practice questions cannot leak into answers.
 
+**New entries arrive through the same gates.** Each library has its own refresh script and a daily workflow that pulls its source and commits the snapshot. Refresh never publishes; a new entry still needs a topic choice, Gate 1, and Gate 2 before it reaches `content/`.
+
 **Two gates are cheaper than one retraction.** Gate 1 checks the topic and writing plan; Gate 2 checks the finished drafts against instructional criteria. Nothing reaches `content/` or `site/` until a person approves, and every run leaves its reports behind.
 
 #### Scope and limits
 
-Two proof-of-concept libraries, not a production service. Drafts are deterministic and extractive; a person chooses and approves each topic at both gates. The generator consumes a normalized `source.json`, while raw-source parsing stays in each library's ingest adapter. Snapshots are point-in-time, so live details still belong to the official source. There is no auth, database, admin UI, scheduler, or multi-tenant hosting, and impact was not measured; the evidence is the published sites, the run reports, and the tests.
+Three proof-of-concept libraries, not a production service. Drafts are deterministic and extractive; a person chooses and approves each topic at both gates. The generator consumes a normalized `source.json`, while raw-source parsing stays in each library's ingest adapter. Snapshots are point-in-time, so live details still belong to the official source. There is no auth, database, admin UI, or multi-tenant hosting, and impact was not measured; the evidence is the published sites, the run reports, and the tests.
 
 [See the full limits list ↓](#limits)
 
 #### At a glance
 
 - **Stack**: Python standard library, static HTML/CSS/JS
-- **Libraries**: BetterGov (10 guides) · daily.dev (10 posts)
-- **Published**: 20 topics · 131 site pages
+- **Libraries**: BetterGov (10 guides) · daily.dev (10 posts) · Linux and FOSS (12 entries)
+- **Published**: 32 topics · 179 site pages
 - **Products**: Lesson, learning path, 5-question quiz, glossary
-- **Tests**: 11 per library, 3 generator
+- **Tests**: 11 per library, 4 generator
 
 ![A generated learning path for a Philippine passport, showing audience, persona, estimated time, grounded services and agencies, and the learning objectives above the first numbered step.](https://gelogabz.github.io/gelobaring-intro/assets/projects/km-pipeline-path-1200.jpg)
 

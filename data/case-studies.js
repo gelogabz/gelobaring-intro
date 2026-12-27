@@ -14,8 +14,8 @@ window.PAGES["case-studies"] = {
                         <p class="hero-deck">
                             Eight projects, from a knowledge-system reference
                             to two full-stack applications, a grounded
-                            assistant, and two source-grounded learning
-                            libraries. Each case covers the problem, what I
+                            assistant, and a source-grounded learning-library
+                            pipeline. Each case covers the problem, what I
                             built, the decisions behind it, and the limits of
                             the evidence.
                         </p>
@@ -439,7 +439,7 @@ window.PAGES["case-studies"] = {
                                 <tr>
                                     <th scope="row"><a href="#case-h">H · Learning libraries</a></th>
                                     <td>
-                                        A generator and two standalone
+                                        A generator and three standalone
                                         libraries that turn a source snapshot
                                         into a lesson, a learning path, a
                                         quiz, a glossary, and cited chat.
@@ -1870,13 +1870,16 @@ window.PAGES["case-studies"] = {
                                 lesson, a path, and a quiz.
                             </h3>
                             <p class="case-summary">
-                                A generator and two standalone libraries. Each takes a
-                                source snapshot — public-service guides for BetterGov,
-                                developer posts for daily.dev — and produces a Markdown
-                                lesson, a custom learning path, a five-question quiz, a
-                                local glossary, a static site, and a chat assistant that
-                                answers from the library's own pages. Nothing publishes
-                                until two review gates pass.
+                                A generator and three standalone libraries. Each
+                                takes a source snapshot — public-service guides
+                                for BetterGov, developer posts for daily.dev,
+                                Linux and open source news from It's FOSS and
+                                DistroWatch — and produces a Markdown lesson, a
+                                custom learning path, a five-question quiz, a
+                                local glossary, a static site, and a chat
+                                assistant that answers from the library's own
+                                pages. Nothing publishes until two review gates
+                                pass.
                             </p>
                             <p class="case-meta">
                                 <span>Sole developer</span>
@@ -1892,13 +1895,13 @@ window.PAGES["case-studies"] = {
                                 <b>What it shows</b> Pipeline and product design: knowledge management for the vault and citations, instructional design for objectives and practice, and review gates between a draft and a published library.
                             </p>
                             <p class="case-note">
-                                <b>Fan project.</b> Both libraries are independent, unaffiliated builds from public source material. They are not affiliated with, endorsed by, or operated by BetterGov.ph or daily.dev. Details can change; the official source is always the guide.
+                                <b>Fan project.</b> All three libraries are independent builds from public source material, not affiliated with, endorsed by, or operated by BetterGov.ph, daily.dev, It's FOSS, or DistroWatch. Details can change; the official source is always the guide.
                             </p>
                         </header>
 
                         <figure class="case-video" data-case-video>
                             <div class="case-video__frame">
-                                <video class="case-video__media" poster="assets/video/case-h-poster.webp" width="1600" height="900" muted loop playsinline preload="none" aria-label="A twelve-second loop of the library shelf, a BetterGov library page, a generated passport learning path, and a chat answer with numbered sources.">
+                                <video class="case-video__media" poster="assets/video/case-h-poster.webp" width="1600" height="900" muted loop playsinline preload="none" aria-label="A twelve-second loop of the library shelf, the Linux and FOSS library page, a generated passport learning path, and a chat answer with numbered sources.">
                                     <source src="assets/video/case-h.webm" type="video/webm">
                                     <source src="assets/video/case-h.mp4" type="video/mp4">
                                 </video>
@@ -1906,12 +1909,14 @@ window.PAGES["case-studies"] = {
                             </div>
                             <figcaption>
                                 <span class="case-video__text">
-                                    <b>Two libraries, one pipeline.</b> The shelf
-                                    lists both libraries and their twenty published
-                                    topics. The passport path is built from the
-                                    source's own steps; the chat answers from
-                                    retrieved passages and lists six numbered
-                                    sources. Twelve-second loop, no sound.
+                                    <b>Three libraries, one pipeline.</b> The shelf
+                                    lists all three libraries and their
+                                    thirty-two published topics. The Linux and
+                                    FOSS hub groups entries by distribution; the
+                                    passport path is built from the source's own
+                                    steps; the chat answers from retrieved
+                                    passages and lists six numbered sources.
+                                    Twelve-second loop, no sound.
                                 </span>
                                 <button class="case-video__toggle" type="button" data-video-toggle aria-label="Pause the clip">
                                     <span class="case-video__icon" data-video-icon aria-hidden="true"></span>
@@ -1930,15 +1935,15 @@ window.PAGES["case-studies"] = {
                                         generic summaries that no longer match the
                                         source, or they quietly reuse a canned
                                         course with the source's own steps
-                                        stripped out. Public-service guides and
-                                        developer posts also change; a library
-                                        built by hand goes stale. The other risk
-                                        is publishing generated material
-                                        unchecked. A wrong step in a passport
-                                        guide or a permit checklist sends someone
-                                        to the wrong office, and a lesson still
-                                        needs objectives, practice, and feedback
-                                        before it teaches anything.
+                                        stripped out. Public-service guides,
+                                        developer posts, and news feeds also
+                                        change; a library built by hand goes
+                                        stale. The other risk is publishing
+                                        generated material unchecked. A wrong step
+                                        in a passport guide or a permit checklist
+                                        sends someone to the wrong office, and a
+                                        lesson still needs objectives, practice,
+                                        and feedback before it teaches anything.
                                     </p>
                                 </section>
 
@@ -1946,16 +1951,21 @@ window.PAGES["case-studies"] = {
                                     <h4>What I built</h4>
                                     <ul>
                                         <li>
-                                            <strong>Two standalone libraries.</strong>
+                                            <strong>Three standalone libraries.</strong>
                                             BetterGov holds 10 published guides, 68
                                             site pages, and 36 glossary concepts,
                                             built from a public-service snapshot of
                                             guides and directory records. daily.dev
                                             holds 10 published posts across web
                                             development and AI agents, 63 site
-                                            pages, and 31 glossary concepts. Each
-                                            library folder carries its own
-                                            pipeline, snapshot, site builder,
+                                            pages, and 31 glossary concepts. Linux
+                                            and FOSS holds 12 published entries, 48
+                                            site pages, and 10 glossary concepts,
+                                            built from It's FOSS and DistroWatch
+                                            feeds and tagged by focus distribution:
+                                            Fedora, Ubuntu, Linux Mint, Pop OS, and
+                                            Debian. Each library folder carries its
+                                            own pipeline, snapshot, site builder,
                                             chat bot, and tests.
                                         </li>
                                         <li>
@@ -2002,7 +2012,7 @@ window.PAGES["case-studies"] = {
                                         </li>
                                         <li>
                                             <strong>Tests for the whole flow.</strong>
-                                            11 tests per library and 3 for the
+                                            11 tests per library and 4 for the
                                             generator cover the two-gate flow,
                                             rejection paths, site build, glossary
                                             rebuild, chat config, and generating a
@@ -2017,10 +2027,11 @@ window.PAGES["case-studies"] = {
                                         <strong>Copy lives in config, not in code.</strong>
                                         One shared template and one site script;
                                         <code>workspace.json</code> supplies the
-                                        library labels — guides or posts,
-                                        <em>How-to guide</em> or <em>Explainer</em>,
+                                        library labels — guides, posts, or
+                                        entries; <em>How-to guide</em>,
+                                        <em>Explainer</em>, or <em>Briefing</em>;
                                         <em>Key services and agencies</em> or
-                                        <em>Key concepts</em> — so two different
+                                        <em>Key concepts</em> — so three different
                                         libraries run the same code without a fork.
                                     </p>
                                     <p class="decision">
@@ -2041,6 +2052,15 @@ window.PAGES["case-studies"] = {
                                         questions cannot leak into answers.
                                     </p>
                                     <p class="decision">
+                                        <strong>New entries arrive through the same gates.</strong>
+                                        Each library has its own refresh script and
+                                        a daily workflow that pulls its source and
+                                        commits the snapshot. Refresh never
+                                        publishes; a new entry still needs a topic
+                                        choice, Gate 1, and Gate 2 before it
+                                        reaches <code>content/</code>.
+                                    </p>
+                                    <p class="decision">
                                         <strong>Two gates are cheaper than one retraction.</strong>
                                         Gate 1 checks the topic and writing plan;
                                         Gate 2 checks the finished drafts against
@@ -2054,7 +2074,7 @@ window.PAGES["case-studies"] = {
                                 <section class="block">
                                     <h4>Scope and limits</h4>
                                     <p>
-                                        Two proof-of-concept libraries, not a
+                                        Three proof-of-concept libraries, not a
                                         production service. Drafts are deterministic
                                         and extractive; a person chooses and
                                         approves each topic at both gates. The
@@ -2064,7 +2084,7 @@ window.PAGES["case-studies"] = {
                                         adapter. Snapshots are point-in-time, so
                                         live details still belong to the official
                                         source. There is no auth, database, admin
-                                        UI, scheduler, or multi-tenant hosting, and
+                                        UI, or multi-tenant hosting, and
                                         impact was not measured; the evidence is
                                         the published sites, the run reports, and
                                         the tests.
@@ -2081,13 +2101,13 @@ window.PAGES["case-studies"] = {
                                     <dt>Stack</dt>
                                     <dd>Python standard library, static HTML/CSS/JS</dd>
                                     <dt>Libraries</dt>
-                                    <dd>BetterGov (10 guides) · daily.dev (10 posts)</dd>
+                                    <dd>BetterGov (10 guides) · daily.dev (10 posts) · Linux and FOSS (12 entries)</dd>
                                     <dt>Published</dt>
-                                    <dd>20 topics · 131 site pages</dd>
+                                    <dd>32 topics · 179 site pages</dd>
                                     <dt>Products</dt>
                                     <dd>Lesson, learning path, 5-question quiz, glossary</dd>
                                     <dt>Tests</dt>
-                                    <dd>11 per library, 3 generator</dd>
+                                    <dd>11 per library, 4 generator</dd>
                                 </dl>
                             </aside>
                         </div>

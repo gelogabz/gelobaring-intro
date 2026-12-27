@@ -12,8 +12,8 @@ project kept out of the repo.
   a toolkit, training, and contact.
 - `case-studies.html` is the detail page, in nine sections: context, how the work fits, eight
   case studies (the four 2026 knowledge-system projects, a help-center migration, two
-  full-stack Laravel applications, a grounded AI assistant, and two source-grounded learning
-  libraries), current work (two side
+  full-stack Laravel applications, a grounded AI assistant, and a source-grounded
+  learning-library pipeline), current work (two side
   projects and the study builds), earlier work (six client sites), training, engineering,
   evidence, and limits. Current and earlier work are separate sections on purpose: the
   self-directed builds are live and ongoing, the client sites are finished 2023 work.
